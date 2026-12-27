@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "run/x-long-jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png": "alpha.png"
+  },
+  "run_inputs": [
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "unable to open image 'C:\\users\\root\\Temp\\oracle\\run\\dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.jpg': No such file or directory @ error/blob.c/OpenBlob/3596",
+     "output": "%ROOT%\\dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.jpg",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-long-pdf",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "WriteBlob Failed `C:\\users\\root\\Temp\\oracle\\run\\dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png' @ error/png.c/MagickPNGError/1305",
+     "output": "%ROOT%\\dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.png",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-unicode-image",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "Blåbær 🎵 [1].png": "alpha.png"
+  },
+  "run_inputs": [
+   "Blåbær 🎵 [1].png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\Blåbær 🎵 [1].jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Blåbær 🎵 [1].jpg": {
+     "size": 2492,
+     "mtime_copied": true,
+     "sha256": "4F970A741CAD288075FC37B8D0ABA84C7C5407B4DBF609BFA050774007582912"
+    },
+    "Blåbær 🎵 [1].png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-unicode-pdf",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "Ünï [2] 🎵.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "Ünï [2] 🎵.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\Ünï [2] 🎵 (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Ünï [2] 🎵 (2).png": {
+     "size": 8817,
+     "mtime_copied": true,
+     "sha256": "CB0A67FEB5A95B123160A016BA6E10A01CAC9F13BC32F7BEF585B8BDCE1F1E11"
+    },
+    "Ünï [2] 🎵.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    },
+    "Ünï [2] 🎵.png": {
+     "size": 1244,
+     "mtime_copied": true,
+     "sha256": "BAEC21CE5EFAF6C61D30795B61499CF0C56948207CDFE286BEE8E672FFBAB684"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-percent-name",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "template": "(p)out%d",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\out%d.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "out0.png": {
+     "size": 13938,
+     "mtime_copied": false,
+     "sha256": "025C55904D3B77C9D7FC191857F4B6B149FE45E947364DC32DEF168D108A8BBC"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-upper-case",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "PHOTO.PNG": "photo.png"
+  },
+  "run_inputs": [
+   "PHOTO.PNG"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\PHOTO.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "PHOTO.PNG": {
+     "size": 1842,
+     "mtime_copied": true,
+     "sha256": "E2B44A2FD5F64329685383D55337EC4871141C033B4C20A7D621EC54BF963126"
+    },
+    "PHOTO.jpg": {
+     "size": 13773,
+     "mtime_copied": true,
+     "sha256": "E28BE5EDA4936DA409D73B083B7716B3C56E58E918454452BD53524B8DF1ABE8"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-upper-incompatible",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "TONE.WAV": "tone.wav"
+  },
+  "run_inputs": [
+   "TONE.WAV"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "no decode delegate for this image format `C:\\users\\root\\Temp\\oracle\\run\\TONE.WAV' @ error/constitute.c/ReadImage/752",
+     "output": "%ROOT%\\TONE.png",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "TONE.WAV": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-rotate-45",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {
+   "ImageRotation": "45"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).jpg": {
+     "size": 30038,
+     "mtime_copied": true,
+     "sha256": "9788B8C3D0F7866A0568E399E6327405EFD655E575DDAA612CE42CCA7E185E73"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-rotate-270",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageRotation": "270"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 14961,
+     "mtime_copied": true,
+     "sha256": "3B2D2F7B7C417D0B0BA6D37190D2061268F6E18B6F3B579DE3C94C3E9F954102"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-scale-small-tick",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageScale": "0.075"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 937,
+     "mtime_copied": true,
+     "sha256": "C77047DA14064B5F666632445B4977CE547F520C05102FC58737457B4AE994CD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-scale-up",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageScale": "1.5"
+  },
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha (2).png": {
+     "size": 1836,
+     "mtime_copied": true,
+     "sha256": "F89F892C72404F010CD214BAB7941112774157295D42FF8C13017AFFAE82EC96"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-webp-lossless",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {
+   "ImageQuality": "100"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.webp": {
+     "size": 10790,
+     "mtime_copied": true,
+     "sha256": "85E7D890AE56EE7E99A721FC35309E86B5B2EA88D06D57FE1ED113AB83274093"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-quality-zero",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {
+   "ImageQuality": "0"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).jpg": {
+     "size": 2460,
+     "mtime_copied": true,
+     "sha256": "C1259F144004292FB1181E7F097F00068D96480E7EA27EF32F46D0D1D914CE2A"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-all-operations",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageScale": "2",
+   "ImageRotation": "90",
+   "ImageClampSizePowerOf2": "True",
+   "ImageMaximumSize": "100"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 3373,
+     "mtime_copied": true,
+     "sha256": "910D7233574A1B2039DD8E8472E726E5140E16ABE5C381B74D144A8ECEDC66BC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-pdf-rotate-max",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {
+   "ImageRotation": "90",
+   "ImageMaximumSize": "200"
+  },
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages (2).jpg": {
+     "size": 2341,
+     "mtime_copied": true,
+     "sha256": "C1D8BD93DA5E1596D1259303E75958D1598354A4B96C644B12ACF43214DA0A28"
+    },
+    "pages.jpg": {
+     "size": 670,
+     "mtime_copied": true,
+     "sha256": "8A95C11DE2A5BADBBD63F97B979B3EE0848FC1E59D6CEB6AF1E14315F9F2FB20"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    },
+    "anim.ico": {
+     "size": 1312,
+     "mtime_copied": true,
+     "sha256": "579B5E1BC4DAF3AFD63C9653550CFC964619B94582420A7C419A464D70015B38"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-pdf-gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Failed",
+     "state": "Failed",
+     "error": "The input file type is not compatible with the selected output file type.",
+     "output": "",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-jpg-archive",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "post_action": "MoveInArchiveFolder",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Conversion Archives\\photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.gif": {
+     "size": 13960,
+     "mtime_copied": true,
+     "sha256": "1E106D8803FA6BE32576FF8A40C8C1525B1419AF67E273CA1AD0A5C8E8A9CBF6"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-jpg-delete",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.gif": {
+     "size": 13960,
+     "mtime_copied": true,
+     "sha256": "1E106D8803FA6BE32576FF8A40C8C1525B1419AF67E273CA1AD0A5C8E8A9CBF6"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-png-delete",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.gif": {
+     "size": 1142,
+     "mtime_copied": true,
+     "sha256": "7EE2EC2F41E8195F04AA91157BF2645E83370246F5AADE38BB28604F34E83569"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-gif-delete",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 1200,
+     "mtime_copied": true,
+     "sha256": "4E4383DA5B5D828A2FD054C99A62541E9496CD2F037BDA40A9E7178AD6B8266E"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-gif-video-scaled",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {
+   "VideoScale": "0.5",
+   "VideoRotation": "180",
+   "VideoFramesPerSecond": "5"
+  },
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.gif": {
+     "size": 3361,
+     "mtime_copied": true,
+     "sha256": "787CB0CEAA5AA64DB2026199DB4BC9930C06570A1E9BC515AEB78883ED119BBF"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-ico-delete",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.ico": {
+     "size": 30929,
+     "mtime_copied": true,
+     "sha256": "C6FF5A5506519A3B4EE457B82FC7529B2E0A3F12C7A1E17859586DC53117432D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-temp-kept",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "a.jpg": "broken.png"
+  },
+  "run_inputs": [
+   "a.jpg"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "insufficient image data in file `C:\\users\\root\\Temp\\oracle\\run\\a_TEMP.jpg' @ error/jpeg.c/ReadOneJPEGImage/1145",
+     "output": "%ROOT%\\a.jpg",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "a_TEMP.jpg": {
+     "size": 12,
+     "mtime_copied": true,
+     "sha256": "5464533C9647B67EB320C40CCC5959537C09102AE75388F6A7675B433E745C9D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-bmp-image-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.bmp": "..\\..\\differential\\fixtures\\image.bmp"
+  },
+  "run_inputs": [
+   "image.bmp"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.bmp": {
+     "size": 18486,
+     "mtime_copied": true,
+     "sha256": "45AD662A4FA54FB4E81F47E5763CFBC07839225EC685B08E582050A2539C1793"
+    },
+    "image.png": {
+     "size": 3233,
+     "mtime_copied": true,
+     "sha256": "5CB74728F244FF3627EED4AD77FC4DFA9788EFFF0A9EAD82094EEEE841BFBE69"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-tga-image-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.tga": "..\\..\\differential\\fixtures\\image.tga"
+  },
+  "run_inputs": [
+   "image.tga"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.png": {
+     "size": 3279,
+     "mtime_copied": true,
+     "sha256": "89BE20ABABE8D6CFCCBA5A9E5E3A10708EA068556279695447F8E050BEDF51E8"
+    },
+    "image.tga": {
+     "size": 18450,
+     "mtime_copied": true,
+     "sha256": "58622454DE96A7EDACCFA90C46EEE52A6F74FB0E9140A3C650CE1D47E886C55C"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-webp-image-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.webp": "..\\..\\differential\\fixtures\\image.webp"
+  },
+  "run_inputs": [
+   "image.webp"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.png": {
+     "size": 5630,
+     "mtime_copied": true,
+     "sha256": "7435752C1FBAA25BAD672711AB5003BE291629C79EB8362CA348A03DFDC24038"
+    },
+    "image.webp": {
+     "size": 952,
+     "mtime_copied": true,
+     "sha256": "350F2F02DFB9A1A6FEFA3214A4DE13A9C0B06B63D232909E71753AA57E65877A"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-avif-image-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.avif": "..\\..\\differential\\fixtures\\image.avif"
+  },
+  "run_inputs": [
+   "image.avif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.avif": {
+     "size": 1611,
+     "mtime_copied": true,
+     "sha256": "6B432C7C7FA445362ECD1EA78CD32CC5B280431FD591AF71EBEEB50F4C253ED2"
+    },
+    "image.png": {
+     "size": 6277,
+     "mtime_copied": true,
+     "sha256": "C97E5D214B4589E5B25D562A9412340C2E3FA6C1A43B0D39321C0F4985BD1A91"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-tif-pages-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.tif": "..\\..\\differential\\fixtures\\pages.tif"
+  },
+  "run_inputs": [
+   "pages.tif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages.png": {
+     "size": 3372,
+     "mtime_copied": true,
+     "sha256": "63E21A23082E7BED06EAEBFE2103DE867C6C69F886A4A9780174B7F462365237"
+    },
+    "pages.tif": {
+     "size": 5788,
+     "mtime_copied": true,
+     "sha256": "991DE0BDFC2D56765F8428695B13D7D3944F98364493396EED098CD160BB1143"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-psd-layers-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "layers.psd": "..\\..\\differential\\fixtures\\layers.psd"
+  },
+  "run_inputs": [
+   "layers.psd"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\layers.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "layers.png": {
+     "size": 3339,
+     "mtime_copied": true,
+     "sha256": "CCB0E98312A1354D8C71B5277A69EB2BEB8C8BA8467F9D1733A7759847CC7DE1"
+    },
+    "layers.psd": {
+     "size": 13870,
+     "mtime_copied": true,
+     "sha256": "57210C1255C7BE046A265DB579608C39417CDAD0BE97B736ED2BF7BDE4782F40"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-ico-icon-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "icon.ico": "..\\..\\differential\\fixtures\\icon.ico"
+  },
+  "run_inputs": [
+   "icon.ico"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\icon.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "icon.ico": {
+     "size": 36206,
+     "mtime_copied": true,
+     "sha256": "EDB6CDA08C66F94EE37DCFCD8C57F91F1B2EFCCB6944F88DFDD00FD4D43BBCED"
+    },
+    "icon.png": {
+     "size": 3523,
+     "mtime_copied": true,
+     "sha256": "3EA56D5A5ADFB2110783085953D63B0C0D69745311A4A8B260F75ED3667DB413"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-svg-drawing-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "drawing.svg": "..\\..\\differential\\fixtures\\drawing.svg"
+  },
+  "run_inputs": [
+   "drawing.svg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\drawing.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "drawing.png": {
+     "size": 829,
+     "mtime_copied": true,
+     "sha256": "8D8145E514C2C6F0A8D65FFF7B82E8C677E4AB4F31F4A10A1FC9B86CCB43D931"
+    },
+    "drawing.svg": {
+     "size": 223,
+     "mtime_copied": true,
+     "sha256": "C4D55AD6ED343F0661880EE3E6AF621AF9C503EBB6CF24570FE0C708811B8542"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-cmyk-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "cmyk.jpg": "..\\..\\differential\\fixtures\\cmyk.jpg"
+  },
+  "run_inputs": [
+   "cmyk.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\cmyk.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "cmyk.jpg": {
+     "size": 4515,
+     "mtime_copied": true,
+     "sha256": "0DCB4E69D0D3666A6B822AACB9CD56DCE990D5CD8910E49BCB6E00BD3BA7243D"
+    },
+    "cmyk.png": {
+     "size": 6091,
+     "mtime_copied": true,
+     "sha256": "168B5022FBAABDB349E23378E3C8A082014B31B15F394FCE0DD6DA1B98C079BB"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-cmyk-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "cmyk.jpg": "..\\..\\differential\\fixtures\\cmyk.jpg"
+  },
+  "run_inputs": [
+   "cmyk.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\cmyk (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "cmyk (2).jpg": {
+     "size": 4479,
+     "mtime_copied": true,
+     "sha256": "85D40FA07DFDB62D66F628B42D15EB93D09BCD87D4E5E64957971F315C84DF05"
+    },
+    "cmyk.jpg": {
+     "size": 4515,
+     "mtime_copied": true,
+     "sha256": "0DCB4E69D0D3666A6B822AACB9CD56DCE990D5CD8910E49BCB6E00BD3BA7243D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-png-deep-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "deep.png": "..\\..\\differential\\fixtures\\deep.png"
+  },
+  "run_inputs": [
+   "deep.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\deep (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "deep (2).png": {
+     "size": 3252,
+     "mtime_copied": true,
+     "sha256": "C78F23099E50308666F7D0D2FFC139E967A9442B66ADD4C113AF6B7371CE0615"
+    },
+    "deep.png": {
+     "size": 3160,
+     "mtime_copied": true,
+     "sha256": "071848DF25DEC5F3E1B6B42B0A7414BBCC8BE947C604D7397D467D02930AF565"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-tif-alpha-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.tif": "..\\..\\differential\\fixtures\\alpha.tif"
+  },
+  "run_inputs": [
+   "alpha.tif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.jpg": {
+     "size": 2492,
+     "mtime_copied": true,
+     "sha256": "4F970A741CAD288075FC37B8D0ABA84C7C5407B4DBF609BFA050774007582912"
+    },
+    "alpha.tif": {
+     "size": 1236,
+     "mtime_copied": true,
+     "sha256": "EB85429381B09D5B0AAD95C564B6311A599DE9DA4F0E6DEA725B5E90AD932328"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-rotated-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "rotated.jpg": "..\\..\\differential\\fixtures\\rotated.jpg"
+  },
+  "run_inputs": [
+   "rotated.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\rotated (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "rotated (2).jpg": {
+     "size": 2394,
+     "mtime_copied": true,
+     "sha256": "60930BD8986780589ED156F5198D6DE37BC834DB2ED70F5A407581ED5FDC2B64"
+    },
+    "rotated.jpg": {
+     "size": 2937,
+     "mtime_copied": true,
+     "sha256": "483C23D4DE77FBDCC356806369891CDB4258E84F5CE97CB69AC7D2F67EB9702D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-rotated-Webp",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "rotated.jpg": "..\\..\\differential\\fixtures\\rotated.jpg"
+  },
+  "run_inputs": [
+   "rotated.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\rotated.webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "rotated.jpg": {
+     "size": 2937,
+     "mtime_copied": true,
+     "sha256": "483C23D4DE77FBDCC356806369891CDB4258E84F5CE97CB69AC7D2F67EB9702D"
+    },
+    "rotated.webp": {
+     "size": 816,
+     "mtime_copied": true,
+     "sha256": "53CE2187AF62D066CBA877B468CA84978790E80A20296B9381AD53651C292BF2"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-bmp-image-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.bmp": "..\\..\\differential\\fixtures\\image.bmp"
+  },
+  "run_inputs": [
+   "image.bmp"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.bmp": {
+     "size": 18486,
+     "mtime_copied": true,
+     "sha256": "45AD662A4FA54FB4E81F47E5763CFBC07839225EC685B08E582050A2539C1793"
+    },
+    "image.pdf": {
+     "size": 23686,
+     "mtime_copied": true,
+     "sha256": "6DCA526254F56440EFF56D0A9AB3B1D24F5A98906E80C51E68BB5DDE6AC50D03"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-avif-image-Avif",
+  "op": "run",
+  "output_type": "Avif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.avif": "..\\..\\differential\\fixtures\\image.avif"
+  },
+  "run_inputs": [
+   "image.avif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image (2).avif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image (2).avif": {
+     "size": 1616,
+     "mtime_copied": true,
+     "sha256": "18F513CA12B30C8325C3725FE971EEE605CF311D0BAB66F6EF337E431A8A5349"
+    },
+    "image.avif": {
+     "size": 1611,
+     "mtime_copied": true,
+     "sha256": "6B432C7C7FA445362ECD1EA78CD32CC5B280431FD591AF71EBEEB50F4C253ED2"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-bmp-image-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.bmp": "..\\..\\differential\\fixtures\\image.bmp"
+  },
+  "run_inputs": [
+   "image.bmp"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.bmp": {
+     "size": 18486,
+     "mtime_copied": true,
+     "sha256": "45AD662A4FA54FB4E81F47E5763CFBC07839225EC685B08E582050A2539C1793"
+    },
+    "image.gif": {
+     "size": 4171,
+     "mtime_copied": true,
+     "sha256": "AEEA78BB9A3BD00973442500916ADE349C455F751ED3CA5D220D39F344428875"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-avif-image-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.avif": "..\\..\\differential\\fixtures\\image.avif"
+  },
+  "run_inputs": [
+   "image.avif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.avif": {
+     "size": 1611,
+     "mtime_copied": true,
+     "sha256": "6B432C7C7FA445362ECD1EA78CD32CC5B280431FD591AF71EBEEB50F4C253ED2"
+    },
+    "image.gif": {
+     "size": 11607,
+     "mtime_copied": true,
+     "sha256": "E10FED82B17DDF9CD78FB3CA70F8830904BE0BD73193A3EBCF9B827180880F8A"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-ico-icon-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "icon.ico": "..\\..\\differential\\fixtures\\icon.ico"
+  },
+  "run_inputs": [
+   "icon.ico"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\icon (2).ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "icon (2).ico": {
+     "size": 11451,
+     "mtime_copied": true,
+     "sha256": "F13215D4233FFFFCDE3B0536746B415ED78718697DE59649C6B7F240A741062E"
+    },
+    "icon.ico": {
+     "size": 36206,
+     "mtime_copied": true,
+     "sha256": "EDB6CDA08C66F94EE37DCFCD8C57F91F1B2EFCCB6944F88DFDD00FD4D43BBCED"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-svg-drawing-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "drawing.svg": "..\\..\\differential\\fixtures\\drawing.svg"
+  },
+  "run_inputs": [
+   "drawing.svg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\drawing.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "drawing.ico": {
+     "size": 1978,
+     "mtime_copied": true,
+     "sha256": "5480EE15F8439EBF6D023EB3280ECDAB708E6DCA78A6A2149644B44C5245649C"
+    },
+    "drawing.svg": {
+     "size": 223,
+     "mtime_copied": true,
+     "sha256": "C4D55AD6ED343F0661880EE3E6AF621AF9C503EBB6CF24570FE0C708811B8542"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-metric-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "metric.jpg": "..\\..\\differential\\fixtures\\metric.jpg"
+  },
+  "run_inputs": [
+   "metric.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\metric.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "metric.jpg": {
+     "size": 3369,
+     "mtime_copied": true,
+     "sha256": "CD5DED44DA5FE0546D0222F97BF437825BDF27976C12B064C361DC68F8E0D2F6"
+    },
+    "metric.pdf": {
+     "size": 5477,
+     "mtime_copied": true,
+     "sha256": "2257292873893A7594A305E535116CD9D2D82D4C91A7C5C238CFB2326C22C0D4"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-jpg-metric-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "metric.jpg": "..\\..\\differential\\fixtures\\metric.jpg"
+  },
+  "run_inputs": [
+   "metric.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\metric (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "metric (2).jpg": {
+     "size": 3239,
+     "mtime_copied": true,
+     "sha256": "2255CC905078A86A682195AE8C28103E3B8ECC12C3E3004838E91CDBB4366D60"
+    },
+    "metric.jpg": {
+     "size": 3369,
+     "mtime_copied": true,
+     "sha256": "CD5DED44DA5FE0546D0222F97BF437825BDF27976C12B064C361DC68F8E0D2F6"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-tga-image-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "image.tga": "..\\..\\differential\\fixtures\\image.tga"
+  },
+  "run_inputs": [
+   "image.tga"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\image.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "image.pdf": {
+     "size": 23686,
+     "mtime_copied": true,
+     "sha256": "730226940F594E95032061DD651E6C48B3A9D5B2FC89491F89B4E7076BDC575B"
+    },
+    "image.tga": {
+     "size": 18450,
+     "mtime_copied": true,
+     "sha256": "58622454DE96A7EDACCFA90C46EEE52A6F74FB0E9140A3C650CE1D47E886C55C"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-svg-drawing-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "drawing.svg": "..\\..\\differential\\fixtures\\drawing.svg"
+  },
+  "run_inputs": [
+   "drawing.svg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\drawing.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "drawing.pdf": {
+     "size": 11186,
+     "mtime_copied": true,
+     "sha256": "6204403229EF4948C6AFBF6BE9F38C37B1523ABE0E1B96644E4020726AADAB3F"
+    },
+    "drawing.svg": {
+     "size": 223,
+     "mtime_copied": true,
+     "sha256": "C4D55AD6ED343F0661880EE3E6AF621AF9C503EBB6CF24570FE0C708811B8542"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-mp4-muted",
+  "op": "run",
+  "output_type": "Mp4",
+  "inputs": [],
+  "settings": {
+   "EnableAudio": "False",
+   "VideoEncodingSpeed": "UltraFast"
+  },
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip (2).mp4",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip (2).mp4": {
+     "size": 5209,
+     "mtime_copied": true,
+     "sha256": "E383EC5091C94D4B25E51DBBD16E3B611A38B6316A1EEBFF91B210CFC6D5D0FF"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-webm-turned",
+  "op": "run",
+  "output_type": "Webm",
+  "inputs": [],
+  "settings": {
+   "VideoRotation": "270",
+   "VideoScale": "0.75"
+  },
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.webm",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    },
+    "clip.webm": {
+     "size": 9830,
+     "mtime_copied": true,
+     "sha256": "4CF2663075C5E5645BC61C01540FD3A1C636645DAF969D43728A545FD8AE68BD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-ogg-mono",
+  "op": "run",
+  "output_type": "Ogg",
+  "inputs": [],
+  "settings": {
+   "AudioChannelCount": "1",
+   "AudioBitrate": "64"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.ogg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.ogg": {
+     "size": 4339,
+     "mtime_copied": true,
+     "sha256": "24F385FA999B0DF6C90511BD60B82AD2F89FBD8F5B779A5F3109DD70E9B961EE"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-custom-command",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af volume=0.5 -ac 1"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.mp3": {
+     "size": 4614,
+     "mtime_copied": true,
+     "sha256": "FF922AB091EDB7AC4FEE8F1BAE5F31C72B2E69D1CA24EAED0E001B43AF8906D5"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-wav8",
+  "op": "run",
+  "output_type": "Wav",
+  "inputs": [],
+  "settings": {
+   "AudioEncodingMode": "Wav8"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "[aost#0:0 @ 00007fffff487a00] Error selecting an encoder",
+     "output": "%ROOT%\\tone (2).wav",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/x-bad-bitrate",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {
+   "AudioBitrate": "7"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Failed",
+     "state": "Failed",
+     "error": "Error during conversion job initialization.",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ }
+]

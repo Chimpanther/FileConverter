@@ -1,0 +1,29 @@
+[package]
+name = "fc-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+fc-core.workspace = true
+thiserror = "2"
+
+[dev-dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dev-dependencies]
+fc-queue.workspace = true
+fc-windows.workspace = true
+
+# Needs the Windows backends; run through tests/differential/run.sh.
+[[test]]
+name = "differential"
+path = "../../tests/differential/main.rs"
+harness = false
+test = false
+
+[lints]
+workspace = true

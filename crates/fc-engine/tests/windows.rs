@@ -1,0 +1,827 @@
+//! Behaviour the golden run cases do not reach, with the real FFmpeg and
+//! ImageMagick and a fake operating system.
+//!
+//! Windows only, and ignored unless asked for because the backends are needed:
+//!
+//! ```sh
+//! FC_BACKENDS=<dir> cargo test -p fc-engine --target x86_64-pc-windows-gnu -- --ignored
+//! ```
+//!
+//! `FC_BACKENDS` is read when the tests are built (the Wine launcher drops the
+//! environment); it defaults to `target/backends`.
+#![cfg(windows)]
+
+use std::fs::{self, File, FileTimes};
+use std::path::{Path, PathBuf};
+use std::process::Command;
+use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
+use std::sync::{Arc, Mutex};
+use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
+
+use fc_core::preset::keys;
+use fc_core::template::{DateLocale, KnownFolders, LocalTime, TemplateContext};
+use fc_core::{ConversionPreset, OfficeApp, OutputType, PostConversionAction};
+use fc_engine::platform::{CdError, Platform};
+use fc_engine::{Engine, Job, JobEvent, JobFailure, JobNotice, JobStage, JobState, JobStatus};
+use fc_queue::{QueueEvent, QueueOptions};
+
+fn backends() -> String {
+    let path = option_env!("FC_BACKENDS").map_or_else(
+        || format!("{}/../../target/backends", env!("CARGO_MANIFEST_DIR")),
+        str::to_owned,
+    );
+    // A Linux path when cross-compiled; Wine shows the root as `Z:`.
+    let path = if path.starts_with('/') {
+        format!("Z:{path}")
+    } else {
+        path
+    };
+    path.replace('/', "\\")
+}
+
+fn fixture(name: &str) -> PathBuf {
+    let path = format!(
+        "{}/../../tests/golden/fixtures/{name}",
+        env!("CARGO_MANIFEST_DIR")
+    );
+    let path = if path.starts_with('/') {
+        format!("Z:{path}")
+    } else {
+        path
+    };
+    PathBuf::from(path.replace('/', "\\"))
+}
+
+/// A disposable directory, removed on drop.
+struct Sandbox(PathBuf);
+
+impl Sandbox {
+    fn new(name: &str) -> Self {
+        static NEXT: AtomicUsize = AtomicUsize::new(0);
+        let path = std::env::temp_dir().join(format!(
+            "fc-engine-{}-{}-{name}",
+            std::process::id(),
+            NEXT.fetch_add(1, Ordering::Relaxed)
+        ));
+        let _ = fs::remove_dir_all(&path);
+        fs::create_dir_all(path.join("temp")).unwrap();
+        fs::create_dir_all(path.join("music")).unwrap();
+        Self(path)
+    }
+
+    fn path(&self, name: &str) -> String {
+        self.0.join(name).to_string_lossy().into_owned()
+    }
+
+    fn add(&self, name: &str, fixture_name: &str) -> String {
+        let path = self.path(name);
+        if let Some(parent) = Path::new(&path).parent() {
+            fs::create_dir_all(parent).unwrap();
+        }
+        fs::copy(fixture(fixture_name), &path).unwrap();
+        path
+    }
+
+    fn exists(&self, name: &str) -> bool {
+        self.0.join(name).is_file()
+    }
+
+    fn files_in(&self, folder: &str) -> Vec<String> {
+        let mut names: Vec<String> = fs::read_dir(self.0.join(folder))
+            .map(|entries| {
+                entries
+                    .map(|entry| entry.unwrap().file_name().to_string_lossy().into_owned())
+                    .collect()
+            })
+            .unwrap_or_default();
+        names.sort();
+        names
+    }
+
+    /// Runs `ffmpeg` to create a larger input than the fixtures.
+    fn ffmpeg(&self, arguments: &[&str]) {
+        let status = Command::new(format!("{}\\ffmpeg.exe", backends()))
+            .current_dir(&self.0)
+            .args(["-v", "error"])
+            .args(arguments)
+            .status()
+            .unwrap();
+        assert!(status.success());
+    }
+
+    fn magick(&self, arguments: &[&str]) {
+        let status = Command::new(format!("{}\\magick\\bin\\magick.exe", backends()))
+            .current_dir(&self.0)
+            .args(arguments)
+            .status()
+            .unwrap();
+        assert!(status.success());
+    }
+}
+
+impl Drop for Sandbox {
+    fn drop(&mut self) {
+        let _ = fs::remove_dir_all(&self.0);
+    }
+}
+
+/// What the fake CD drive does with a track.
+#[derive(Debug, Clone, Copy, PartialEq)]
+enum Disc {
+    Reads,
+    /// Waits for cancel, leaving a partial track.
+    Stalls,
+    ReadError,
+    NotReady,
+}
+
+#[derive(Debug)]
+struct FakePlatform {
+    music: String,
+    /// Upper-case root treated as a CD drive.
+    cd_drive: String,
+    disc: Disc,
+    office_installed: bool,
+    office_pages: usize,
+    /// PDF handed out by the export, or the error.
+    office_export: Result<PathBuf, String>,
+    reading: AtomicUsize,
+    most_reading: AtomicUsize,
+}
+
+impl FakePlatform {
+    fn new(sandbox: &Sandbox) -> Self {
+        Self {
+            music: sandbox.path("music"),
+            cd_drive: "Q:\\".to_owned(),
+            disc: Disc::Reads,
+            office_installed: true,
+            office_pages: 1,
+            office_export: Err(String::new()),
+            reading: AtomicUsize::new(0),
+            most_reading: AtomicUsize::new(0),
+        }
+    }
+}
+
+impl Platform for FakePlatform {
+    fn is_cd_drive(&self, drive_root: &str) -> bool {
+        drive_root == self.cd_drive
+    }
+
+    fn office_available(&self, _app: OfficeApp) -> bool {
+        self.office_installed
+    }
+
+    fn office_page_count(&self, _app: OfficeApp, _input: &str) -> Result<usize, String> {
+        Ok(self.office_pages)
+    }
+
+    fn office_export_pdf(&self, _app: OfficeApp, _input: &str, pdf: &str) -> Result<(), String> {
+        let source = self.office_export.clone()?;
+        fs::copy(source, pdf).map(drop).map_err(|e| e.to_string())
+    }
+
+    fn read_cd_track(
+        &self,
+        _drive_root: &str,
+        _track: u32,
+        output_wav: &str,
+        progress: &mut dyn FnMut(f32),
+        cancel: &AtomicBool,
+    ) -> Result<(), CdError> {
+        let now = self.reading.fetch_add(1, Ordering::SeqCst) + 1;
+        self.most_reading.fetch_max(now, Ordering::SeqCst);
+        std::thread::sleep(Duration::from_millis(300));
+        let result = match self.disc {
+            Disc::NotReady => Err(CdError::NotReady),
+            disc => {
+                fs::copy(fixture("tone.wav"), output_wav).unwrap();
+                progress(0.5);
+                match disc {
+                    Disc::Stalls => {
+                        while !cancel.load(Ordering::SeqCst) {
+                            std::thread::sleep(Duration::from_millis(10));
+                        }
+                        Err(CdError::Canceled)
+                    }
+                    Disc::ReadError => Err(CdError::Extraction("scratched".to_owned())),
+                    _ => Ok(()),
+                }
+            }
+        };
+        self.reading.fetch_sub(1, Ordering::SeqCst);
+        result
+    }
+
+    fn copy_file_times(&self, from: &str, to: &str) -> std::io::Result<()> {
+        let source = fs::metadata(from)?;
+        let times = FileTimes::new()
+            .set_accessed(source.accessed()?)
+            .set_modified(source.modified()?);
+        File::options().write(true).open(to)?.set_times(times)
+    }
+
+    fn template_context(&self, _culture: &str) -> TemplateContext {
+        TemplateContext {
+            folders: KnownFolders {
+                documents: self.music.clone(),
+                music: self.music.clone(),
+                videos: self.music.clone(),
+                pictures: self.music.clone(),
+            },
+            now: LocalTime {
+                year: 2026,
+                month: 12,
+                day: 27,
+                ..LocalTime::default()
+            },
+            locale: DateLocale::invariant(),
+        }
+    }
+}
+
+fn engine(sandbox: &Sandbox, platform: Arc<FakePlatform>) -> Arc<Engine> {
+    let mut engine = Engine::new(platform, backends());
+    engine.temp_dir = sandbox.path("temp\\");
+    Arc::new(engine)
+}
+
+fn plain_engine(sandbox: &Sandbox) -> Arc<Engine> {
+    engine(sandbox, Arc::new(FakePlatform::new(sandbox)))
+}
+
+fn preset(output: OutputType) -> ConversionPreset {
+    ConversionPreset::new("Test", output, &[])
+}
+
+fn with_action(output: OutputType, action: PostConversionAction) -> ConversionPreset {
+    let mut preset = preset(output);
+    preset.post_action = action;
+    preset
+}
+
+/// Prepares and runs one job on this thread.
+fn convert(
+    engine: &Arc<Engine>,
+    preset: ConversionPreset,
+    input: &str,
+) -> (JobStatus, Vec<JobNotice>) {
+    let mut job = Job::new(Arc::clone(engine), Arc::new(preset), input);
+    let notices = Arc::new(Mutex::new(Vec::new()));
+    let seen = Arc::clone(&notices);
+    job.handle().set_listener(Arc::new(move |event| {
+        if let JobEvent::Notice(notice) = event {
+            seen.lock().unwrap().push(notice);
+        }
+    }));
+    job.prepare();
+    job.run();
+    let notices = notices.lock().unwrap().clone();
+    (job.handle().status(), notices)
+}
+
+/// Runs one job and cancels it as soon as `when` holds. Returns how long the
+/// job took to stop after the cancel.
+fn cancel_when(
+    engine: &Arc<Engine>,
+    preset: ConversionPreset,
+    input: &str,
+    when: impl Fn(&JobStatus) -> bool,
+) -> (JobStatus, Duration) {
+    let mut job = Job::new(Arc::clone(engine), Arc::new(preset), input);
+    job.prepare();
+    let handle = job.handle();
+    assert_eq!(handle.state(), JobState::Ready, "{:?}", handle.status());
+    let worker = std::thread::spawn(move || job.run());
+    let started = Instant::now();
+    loop {
+        let status = handle.status();
+        if when(&status) {
+            break;
+        }
+        assert!(
+            !worker.is_finished() && started.elapsed() < Duration::from_secs(120),
+            "never reached the point to cancel: {status:?}"
+        );
+        std::thread::sleep(Duration::from_millis(5));
+    }
+    assert!(handle.status().cancelable);
+    let cancelled = Instant::now();
+    handle.cancel();
+    assert_eq!(handle.state(), JobState::Failed);
+    worker.join().unwrap();
+    (handle.status(), cancelled.elapsed())
+}
+
+fn assert_done(status: &JobStatus) {
+    assert_eq!(status.state, JobState::Done, "{status:?}");
+    assert_eq!(status.stage, JobStage::Done);
+    assert_eq!(status.progress, 1.0);
+}
+
+fn assert_failed(status: &JobStatus, failure: &JobFailure) {
+    assert_eq!(status.state, JobState::Failed, "{status:?}");
+    assert_eq!(status.failure.as_ref(), Some(failure), "{status:?}");
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn cancelling_ffmpeg_kills_it_and_deletes_the_output() {
+    let sandbox = Sandbox::new("cancel-ffmpeg");
+    sandbox.ffmpeg(&["-f", "lavfi", "-i", "sine=duration=900", "long.wav"]);
+    let input = sandbox.path("long.wav");
+    let (status, took) = cancel_when(
+        &plain_engine(&sandbox),
+        preset(OutputType::Mp3),
+        &input,
+        |status| status.progress > 0.0,
+    );
+    assert_failed(&status, &JobFailure::Canceled);
+    assert!(status.progress < 1.0);
+    assert!(took < Duration::from_secs(10), "{took:?}");
+    assert!(!sandbox.exists("long.mp3"));
+    assert!(sandbox.exists("long.wav"));
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn cancelling_a_gif_from_video_no_longer_crashes() {
+    let sandbox = Sandbox::new("cancel-gif");
+    sandbox.ffmpeg(&[
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc=duration=120:size=640x480:rate=30",
+        "-c:v",
+        "mpeg4",
+        "long.mp4",
+    ]);
+    let input = sandbox.path("long.mp4");
+    let preset = with_action(OutputType::Gif, PostConversionAction::Delete);
+    let (status, _) = cancel_when(&plain_engine(&sandbox), preset, &input, |status| {
+        status.stage == JobStage::Pass(fc_core::ffmpeg::PassName::IndexingColors)
+    });
+    assert_failed(&status, &JobFailure::Canceled);
+    assert!(!sandbox.exists("long.gif"));
+    assert!(
+        sandbox.exists("long.mp4"),
+        "a cancelled job keeps its input"
+    );
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn cancelling_between_pdf_pages_deletes_the_written_pages() {
+    let sandbox = Sandbox::new("cancel-pdf");
+    let mut arguments = vec!["-size", "600x800"];
+    arguments.extend(std::iter::repeat_n("xc:red", 8));
+    arguments.push("many.pdf");
+    sandbox.magick(&arguments);
+    let input = sandbox.path("many.pdf");
+    // More than one page done: the first output exists by now.
+    let (status, _) = cancel_when(
+        &plain_engine(&sandbox),
+        preset(OutputType::Png),
+        &input,
+        |status| status.progress > 0.2,
+    );
+    assert_failed(&status, &JobFailure::Canceled);
+    assert_eq!(sandbox.files_in(""), ["many.pdf", "music", "temp"]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_gif_from_png_with_archive_is_archived_once_and_done() {
+    let sandbox = Sandbox::new("gif-png-archive");
+    let input = sandbox.add("a.png", "alpha.png");
+    let preset = with_action(OutputType::Gif, PostConversionAction::MoveInArchiveFolder);
+    let (status, notices) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_done(&status);
+    assert_eq!(notices, []);
+    assert!(sandbox.exists("a.gif"));
+    assert!(!sandbox.exists("a.png"));
+    assert_eq!(sandbox.files_in("Conversion Archives"), ["a.png"]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_gif_from_jpeg_with_archive_also_archives_the_temporary_png() {
+    let sandbox = Sandbox::new("gif-jpg-archive");
+    let input = sandbox.add("a.jpg", "photo.jpg");
+    let preset = with_action(OutputType::Gif, PostConversionAction::MoveInArchiveFolder);
+    let (status, _) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_done(&status);
+    assert_eq!(sandbox.files_in("Conversion Archives"), ["a.jpg"]);
+    // The inner FFmpeg job applies the action to the intermediate, which stays.
+    assert_eq!(sandbox.files_in("temp\\Conversion Archives"), ["a.gif.png"]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_gif_from_a_gif_with_delete_leaves_only_the_new_file() {
+    let sandbox = Sandbox::new("gif-gif-delete");
+    let input = sandbox.add("a.gif", "anim.gif");
+    let preset = with_action(OutputType::Gif, PostConversionAction::Delete);
+    let (status, _) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_done(&status);
+    assert_eq!(status.input_path, sandbox.path("a_TEMP.gif"));
+    assert_eq!(status.output_path, sandbox.path("a.gif"));
+    assert_eq!(sandbox.files_in(""), ["a.gif", "music", "temp"]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_renamed_input_stays_renamed_when_the_job_fails() {
+    let sandbox = Sandbox::new("temp-kept");
+    let input = sandbox.add("a.jpg", "broken.png");
+    let preset = with_action(OutputType::Jpg, PostConversionAction::Delete);
+    let (status, _) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_eq!(status.state, JobState::Failed);
+    assert!(
+        matches!(status.failure, Some(JobFailure::Exception(_))),
+        "{status:?}"
+    );
+    assert_eq!(sandbox.files_in(""), ["a_TEMP.jpg", "music", "temp"]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_read_only_input_with_delete_fails_and_keeps_the_output() {
+    let sandbox = Sandbox::new("read-only");
+    let input = sandbox.add("a.wav", "tone.wav");
+    let mut permissions = fs::metadata(&input).unwrap().permissions();
+    permissions.set_readonly(true);
+    fs::set_permissions(&input, permissions.clone()).unwrap();
+    let preset = with_action(OutputType::Mp3, PostConversionAction::Delete);
+    let (status, _) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_eq!(status.state, JobState::Failed);
+    assert_eq!(status.stage, JobStage::Failed);
+    assert!(sandbox.exists("a.mp3") && sandbox.exists("a.wav"));
+    #[expect(clippy::permissions_set_readonly_false, reason = "Windows attribute")]
+    permissions.set_readonly(false);
+    fs::set_permissions(&input, permissions).unwrap();
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn preparation_problems_fail_the_job_instead_of_crashing() {
+    let sandbox = Sandbox::new("prepare");
+    let engine = plain_engine(&sandbox);
+    let wav = sandbox.add("a.wav", "tone.wav");
+
+    let mut bad_date = preset(OutputType::Mp3);
+    bad_date.output_file_name_template = Some("(p)(d:q)".to_owned());
+    let mut bad_bitrate = preset(OutputType::Mp3);
+    bad_bitrate.settings.set(keys::AUDIO_BITRATE, "7");
+    for preset in [bad_date, bad_bitrate] {
+        let (status, _) = convert(&engine, preset, &wav);
+        assert_failed(&status, &JobFailure::InitializationFailed);
+    }
+
+    let pdf = sandbox.add("broken.pdf", "broken.png");
+    let (status, _) = convert(&engine, preset(OutputType::Png), &pdf);
+    assert_failed(&status, &JobFailure::InitializationFailed);
+
+    let (status, _) = convert(&engine, preset(OutputType::Mp3), &sandbox.path("noext"));
+    assert_failed(&status, &JobFailure::InitializationFailed);
+
+    // A missing input is only noticed by FFmpeg.
+    let (status, _) = convert(&engine, preset(OutputType::Mp3), &sandbox.path("gone.wav"));
+    assert!(
+        matches!(status.failure, Some(JobFailure::Ffmpeg(_))),
+        "{status:?}"
+    );
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_missing_ffmpeg_is_reported_and_masked_inside_two_stage_jobs() {
+    let sandbox = Sandbox::new("no-ffmpeg");
+    let mut engine = Engine::new(
+        Arc::new(FakePlatform::new(&sandbox)),
+        sandbox.path("nowhere"),
+    );
+    engine.temp_dir = sandbox.path("temp\\");
+    let engine = Arc::new(engine);
+
+    let wav = sandbox.add("a.wav", "tone.wav");
+    let (status, _) = convert(&engine, preset(OutputType::Mp3), &wav);
+    assert_failed(&status, &JobFailure::FfmpegNotFound);
+    assert_eq!(status.output_path, sandbox.path("a.mp3"));
+
+    let gif = sandbox.add("b.gif", "anim.gif");
+    let (status, _) = convert(&engine, preset(OutputType::Gif), &gif);
+    assert_failed(&status, &JobFailure::InvalidState);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn an_unsupported_rotation_is_noticed_and_ignored() {
+    let sandbox = Sandbox::new("rotation");
+    let input = sandbox.add("a.mp4", "clip.mp4");
+    let mut preset = preset(OutputType::Mp4);
+    preset.settings.set(keys::VIDEO_ROTATION, "45");
+    let (status, notices) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_done(&status);
+    assert_eq!(notices, [JobNotice::UnsupportedRotation("45".to_owned())]);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn an_output_name_imagemagick_expands_is_reported_missing() {
+    let sandbox = Sandbox::new("percent");
+    let input = sandbox.add("a.jpg", "photo.jpg");
+    let mut preset = preset(OutputType::Png);
+    preset.output_file_name_template = Some("(p)out%d".to_owned());
+    let (status, notices) = convert(&plain_engine(&sandbox), preset, &input);
+    assert_eq!(status.state, JobState::Done);
+    assert_eq!(notices, [JobNotice::OutputFilesMissing]);
+    assert!(sandbox.exists("out0.png"));
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn image_conversions_handle_unicode_and_bracketed_names() {
+    let sandbox = Sandbox::new("names");
+    let engine = plain_engine(&sandbox);
+    let input = sandbox.add("Blåbær 🎵 [1].png", "alpha.png");
+    let (status, notices) = convert(&engine, preset(OutputType::Jpg), &input);
+    assert_done(&status);
+    assert_eq!(notices, []);
+    assert!(sandbox.exists("Blåbær 🎵 [1].jpg"));
+    let input = sandbox.add("Ünï [2] 🎵.pdf", "pages.pdf");
+    let (status, _) = convert(&engine, preset(OutputType::Png), &input);
+    assert_done(&status);
+    assert!(sandbox.exists("Ünï [2] 🎵.png") && sandbox.exists("Ünï [2] 🎵 (2).png"));
+}
+
+/// The original cannot write images beyond the path length limit either
+/// (`x-long-jpg` and `x-long-pdf` of the differential cases).
+#[test]
+#[ignore = "needs the Windows backends"]
+fn an_image_that_cannot_be_written_fails_even_if_magick_reports_success() {
+    let sandbox = Sandbox::new("long");
+    let engine = plain_engine(&sandbox);
+    let long = format!(
+        "{}\\{}\\{}.png",
+        "d".repeat(100),
+        "e".repeat(100),
+        "f".repeat(60)
+    );
+    let input = sandbox.add(&long, "alpha.png");
+    for output in [OutputType::Jpg, OutputType::Png] {
+        let (status, notices) = convert(&engine, preset(output), &input);
+        assert_eq!(status.state, JobState::Failed, "{output}: {status:?}");
+        assert!(matches!(status.failure, Some(JobFailure::Exception(_))));
+        assert_eq!(notices, []);
+    }
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn progress_advances_during_image_conversions() {
+    let sandbox = Sandbox::new("progress");
+    let input = sandbox.add("a.pdf", "pages.pdf");
+    let mut job = Job::new(
+        plain_engine(&sandbox),
+        Arc::new(preset(OutputType::Png)),
+        &input,
+    );
+    job.prepare();
+    let handle = job.handle();
+    let seen = Arc::new(Mutex::new(Vec::new()));
+    let (log, watched) = (Arc::clone(&seen), handle.clone());
+    handle.set_listener(Arc::new(move |_| {
+        let status = watched.status();
+        log.lock().unwrap().push((status.stage, status.progress));
+    }));
+    job.run();
+    let seen = seen.lock().unwrap();
+    let stages: Vec<JobStage> = seen.iter().map(|&(stage, _)| stage).collect();
+    assert!(stages.contains(&JobStage::ReadDocument));
+    assert!(stages.contains(&JobStage::Conversion));
+    // Both halves of a two page document are visible.
+    assert!(seen.iter().any(|&(_, p)| p > 0.1 && p <= 0.5));
+    assert!(seen.iter().any(|&(_, p)| p > 0.6 && p < 1.0));
+}
+
+fn three_page_pdf(sandbox: &Sandbox) -> PathBuf {
+    sandbox.magick(&[
+        "-size",
+        "200x100",
+        "xc:red",
+        "xc:green",
+        "xc:blue",
+        "three.pdf",
+    ]);
+    sandbox.0.join("three.pdf")
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn office_documents_are_exported_and_then_converted_page_by_page() {
+    let sandbox = Sandbox::new("office");
+    let mut platform = FakePlatform::new(&sandbox);
+    platform.office_pages = 3;
+    platform.office_export = Ok(three_page_pdf(&sandbox));
+    let engine = engine(&sandbox, Arc::new(platform));
+    fs::write(sandbox.path("doc.docx"), "not read by the fake").unwrap();
+
+    let mut preset = preset(OutputType::Png);
+    preset.output_file_name_template = Some("(p)(f) (n:i) of (n:c)".to_owned());
+    preset.post_action = PostConversionAction::Delete;
+    let (status, notices) = convert(&engine, preset, &sandbox.path("doc.docx"));
+    assert_done(&status);
+    assert_eq!(notices, []);
+    assert!(!status.cancelable);
+    for page in 1..=3 {
+        assert!(
+            sandbox.exists(&format!("doc {page} of 3.png")),
+            "page {page}"
+        );
+    }
+    assert!(!sandbox.exists("doc.docx"));
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_wrong_office_page_count_reports_missing_files() {
+    let sandbox = Sandbox::new("office-count");
+    let mut platform = FakePlatform::new(&sandbox);
+    platform.office_pages = 4;
+    platform.office_export = Ok(three_page_pdf(&sandbox));
+    fs::write(sandbox.path("doc.xlsx"), "x").unwrap();
+    let engine = engine(&sandbox, Arc::new(platform));
+    let (status, notices) = convert(&engine, preset(OutputType::Jpg), &sandbox.path("doc.xlsx"));
+    assert_eq!(status.state, JobState::Done);
+    // Once from the image step and once from the document job, as in the
+    // original, which shows a message box for each.
+    assert_eq!(
+        notices,
+        [JobNotice::OutputFilesMissing, JobNotice::OutputFilesMissing]
+    );
+    assert!(sandbox.exists("doc (3).jpg") && !sandbox.exists("doc (4).jpg"));
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn office_failures_use_the_original_messages() {
+    let sandbox = Sandbox::new("office-errors");
+    fs::write(sandbox.path("doc.pptx"), "x").unwrap();
+    let input = sandbox.path("doc.pptx");
+
+    let mut missing = FakePlatform::new(&sandbox);
+    missing.office_installed = false;
+    let (status, _) = convert(
+        &engine(&sandbox, Arc::new(missing)),
+        preset(OutputType::Pdf),
+        &input,
+    );
+    assert_failed(
+        &status,
+        &JobFailure::OfficeNotAvailable(OfficeApp::PowerPoint),
+    );
+
+    let unusable = FakePlatform::new(&sandbox);
+    let (status, _) = convert(
+        &engine(&sandbox, Arc::new(unusable)),
+        preset(OutputType::Pdf),
+        &input,
+    );
+    assert_failed(&status, &JobFailure::OfficeUnusable);
+
+    let mut broken = FakePlatform::new(&sandbox);
+    broken.office_export = Err("The file is corrupt".to_owned());
+    let (status, _) = convert(
+        &engine(&sandbox, Arc::new(broken)),
+        preset(OutputType::Pdf),
+        &input,
+    );
+    assert_failed(
+        &status,
+        &JobFailure::Exception("The file is corrupt".to_owned()),
+    );
+}
+
+/// Audio CD tracks live on a drive that does not exist here, so their outputs
+/// go to the music folder.
+fn track_preset() -> ConversionPreset {
+    let mut preset = with_action(OutputType::Mp3, PostConversionAction::Delete);
+    preset.output_file_name_template = Some("(p:m)(f)".to_owned());
+    preset
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn audio_cd_tracks_are_ripped_one_at_a_time_and_encoded() {
+    let sandbox = Sandbox::new("cd");
+    let platform = Arc::new(FakePlatform::new(&sandbox));
+    let engine = engine(&sandbox, Arc::clone(&platform));
+    let preset = Arc::new(track_preset());
+    let jobs: Vec<Job> = (1..=3)
+        .map(|track| {
+            let input = format!("Q:\\Track0{track}.cda");
+            Job::new(Arc::clone(&engine), Arc::clone(&preset), input)
+        })
+        .collect();
+    let stages = Arc::new(Mutex::new(Vec::new()));
+    let options = QueueOptions {
+        max_simultaneous_conversions: 3,
+        copy_files_to_clipboard: true,
+        ..QueueOptions::default()
+    };
+    let seen = Arc::clone(&stages);
+    let queue = fc_queue::start(jobs, options, move |event| {
+        if let QueueEvent::Started(index) = event {
+            seen.lock().unwrap().push(index);
+        }
+    })
+    .unwrap();
+    let handles = queue.jobs().to_vec();
+    let outcome = queue.wait();
+
+    assert!(outcome.all_succeeded, "{:?}", handles[0].status());
+    assert_eq!(platform.most_reading.load(Ordering::SeqCst), 1);
+    assert_eq!(*stages.lock().unwrap(), [0, 1, 2]);
+    let outputs: Vec<String> = (1..=3)
+        .map(|track| sandbox.path(&format!("music\\Track0{track}.mp3")))
+        .collect();
+    assert_eq!(outcome.clipboard, Some(outputs));
+    assert_eq!(
+        sandbox.files_in("music"),
+        ["Track01.mp3", "Track02.mp3", "Track03.mp3"]
+    );
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn cancelling_a_disc_read_fails_the_track_and_cleans_up() {
+    let sandbox = Sandbox::new("cd-cancel");
+    let mut platform = FakePlatform::new(&sandbox);
+    platform.disc = Disc::Stalls;
+    let engine = engine(&sandbox, Arc::new(platform));
+    let (status, _) = cancel_when(&engine, track_preset(), "Q:\\Track01.cda", |status| {
+        status.progress > 0.0
+    });
+    assert_failed(&status, &JobFailure::Canceled);
+    // As in the original the partial track is still compressed, so the text
+    // moves on before the output is deleted.
+    assert_eq!(status.stage, JobStage::Conversion);
+    assert!(!status.holds_cd_drive);
+    assert_eq!(sandbox.files_in("music"), Vec::<String>::new());
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn audio_cd_problems_map_to_the_original_messages() {
+    let sandbox = Sandbox::new("cd-errors");
+    let run = |disc: Disc, input: &str| {
+        let mut platform = FakePlatform::new(&sandbox);
+        platform.disc = disc;
+        convert(&engine(&sandbox, Arc::new(platform)), track_preset(), input).0
+    };
+
+    // A read error is ignored and what was read is encoded.
+    let status = run(Disc::ReadError, "Q:\\Track01.cda");
+    assert_done(&status);
+    let status = run(Disc::NotReady, "Q:\\Track02.cda");
+    assert_failed(&status, &JobFailure::CdDriveNotReady);
+    let status = run(Disc::Reads, "R:\\Track01.cda");
+    assert_failed(&status, &JobFailure::NoDriveLetter);
+    let status = run(Disc::Reads, "q:\\Track01.cda");
+    assert_failed(&status, &JobFailure::NoDriveLetter);
+    let status = run(Disc::Reads, "Q:\\Song.cda");
+    assert_failed(&status, &JobFailure::NoTrackNumber);
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn files_on_a_cd_drive_hold_it_and_dates_use_the_platform_clock() {
+    let sandbox = Sandbox::new("data-disc");
+    let input = sandbox.add("a.wav", "tone.wav");
+    let mut platform = FakePlatform::new(&sandbox);
+    platform.cd_drive = format!("{}\\", &input[..2]);
+    let mut preset = preset(OutputType::Mp3);
+    preset.output_file_name_template = Some("(p)(f) (d:yyyy-MM-dd)".to_owned());
+    let mut job = Job::new(
+        engine(&sandbox, Arc::new(platform)),
+        Arc::new(preset),
+        &input,
+    );
+    job.prepare();
+    assert!(job.handle().holds_cd_drive());
+    job.run();
+    assert!(!job.handle().holds_cd_drive());
+    assert!(sandbox.exists("a 2026-12-27.mp3"));
+    let time = fs::metadata(sandbox.path("a 2026-12-27.mp3"))
+        .unwrap()
+        .modified()
+        .unwrap();
+    assert_eq!(time, fs::metadata(&input).unwrap().modified().unwrap());
+    assert!(time > UNIX_EPOCH && time <= SystemTime::now());
+}
