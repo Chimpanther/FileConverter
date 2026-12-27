@@ -248,6 +248,11 @@ impl Job {
         }
 
         self.set_current_output(0);
+        if self.kind == Some(JobKind::ImageMagick) {
+            for output in self.outputs.iter().flatten() {
+                self.engine.declare_image_output(output);
+            }
+        }
 
         if self.is_on_cd_drive() {
             self.shared.set_holds_cd_drive(true);

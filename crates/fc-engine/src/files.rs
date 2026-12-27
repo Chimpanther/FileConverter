@@ -2,6 +2,7 @@
 //!
 //! Paths are the Windows path strings the domain model works with.
 
+use std::fs::{File, OpenOptions};
 use std::io;
 use std::path::Path;
 
@@ -56,6 +57,21 @@ pub(crate) fn move_file(from: &str, to: &str) -> io::Result<()> {
     std::fs::rename(from, to)
 }
 
+/// Opens `path` emptied, the way the original holds an image it is writing:
+/// until the file is closed, others can read it but, on Windows, neither write
+/// nor delete it.
+pub(crate) fn claim(path: &str) -> io::Result<File> {
+    let mut options = OpenOptions::new();
+    options.write(true).create(true).truncate(true);
+    #[cfg(windows)]
+    {
+        use std::os::windows::fs::OpenOptionsExt as _;
+        const FILE_SHARE_READ: u32 = 1;
+        options.share_mode(FILE_SHARE_READ);
+    }
+    options.open(path)
+}
+
 /// `File.Delete`: a missing file is not an error, a read-only file is.
 pub(crate) fn delete_file(path: &str) -> io::Result<()> {
     match std::fs::metadata(path) {
@@ -75,6 +91,21 @@ mod tests {
 
     fn folders(path: &str) -> Vec<&str> {
         folders_of(path).collect()
+    }
+
+    #[cfg(windows)]
+    #[test]
+    fn a_claimed_file_has_one_writer_and_cannot_be_deleted() {
+        let file = std::env::temp_dir().join(format!("fc-claim-{}.png", std::process::id()));
+        let path = file.to_string_lossy().into_owned();
+        std::fs::write(&path, "old").unwrap();
+        let held = claim(&path).unwrap();
+        assert!(claim(&path).is_err());
+        assert!(delete_file(&path).is_err());
+        assert_eq!(std::fs::read(&path).unwrap(), b"");
+        drop(held);
+        drop(claim(&path).unwrap());
+        delete_file(&path).unwrap();
     }
 
     #[test]

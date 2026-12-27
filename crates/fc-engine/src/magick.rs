@@ -1,7 +1,12 @@
 //! Image conversion through `magick.exe`, reproducing the calls the original
 //! made into Magick.NET (`ConversionJob_ImageMagick.cs`).
 
+use std::fs::{self, File};
+use std::io;
 use std::process::Command;
+use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
+use std::thread;
+use std::time::Duration;
 
 use fc_core::dotnet::{InvalidValue, to_lower_invariant};
 use fc_core::preset::keys;
@@ -12,6 +17,10 @@ use crate::failure::JobFailure;
 use crate::files;
 use crate::process::{self, Diagnostics};
 use crate::status::Shared;
+
+/// The longest path, with its terminating null, a program that does not ask for
+/// long paths can open.
+const MAX_PATH: usize = 260;
 
 /// Resolution PDF pages are rasterised at, and recorded in PDF outputs.
 pub(crate) const PDF_DPI: f32 = 200.0;
@@ -199,6 +208,57 @@ fn error_message(diagnostics: &str) -> Option<String> {
     Some(entry.strip_suffix('.').unwrap_or(entry).to_owned())
 }
 
+/// How often [`Magick::claim_when_opened`] looks for the file.
+const OPEN_POLL: Duration = Duration::from_millis(2);
+
+/// Numbers the folders of [`Staging`].
+static STAGINGS: AtomicU64 = AtomicU64::new(0);
+
+/// A folder of one conversion's own in the temporary folder, removed with what
+/// is in it when dropped.
+struct Staging(String);
+
+impl Staging {
+    fn create(temp_dir: &str) -> io::Result<Self> {
+        loop {
+            let name = format!(
+                "FileConverter-{}-{}",
+                std::process::id(),
+                STAGINGS.fetch_add(1, Ordering::Relaxed)
+            );
+            let path = winpath::join(temp_dir, &name);
+            match fs::create_dir(&path) {
+                Ok(()) => return Ok(Self(path)),
+                // Left by a process of the same identifier that was killed.
+                Err(error) if error.kind() == io::ErrorKind::AlreadyExists => {}
+                Err(error) => return Err(error),
+            }
+        }
+    }
+
+    fn is_empty(&self) -> bool {
+        fs::read_dir(&self.0).map_or(true, |mut entries| entries.next().is_none())
+    }
+}
+
+impl Drop for Staging {
+    fn drop(&mut self) {
+        // A leftover file in the temporary folder does no harm.
+        let _ = fs::remove_dir_all(&self.0);
+    }
+}
+
+/// What Magick.NET reports when it cannot open `output` for writing, as when
+/// another job holds it. The PNG coder reports the write that then fails.
+fn refused(output: &str) -> JobFailure {
+    let png = to_lower_invariant(winpath::extension(output)) == ".png";
+    JobFailure::Exception(if png {
+        format!("WriteBlob Failed `{output}' @ error/png.c/MagickPNGError/1305")
+    } else {
+        format!("unable to open image '{output}': Permission denied @ error/blob.c/OpenBlob/3596")
+    })
+}
+
 /// Runs the bundled ImageMagick for one job.
 #[derive(Debug, Clone, Copy)]
 pub(crate) struct Magick<'a> {
@@ -299,6 +359,103 @@ impl<'a> Magick<'a> {
         }
     }
 
+    /// Waits until ImageMagick opens a file in `staging`, then holds `output`
+    /// as Magick.NET would from that moment. A conversion that cannot have it
+    /// is stopped. `None` when the run ended without having opened a file.
+    fn claim_when_opened(
+        &self,
+        staging: &Staging,
+        output: &str,
+        ran: &AtomicBool,
+    ) -> Option<io::Result<File>> {
+        loop {
+            // Asked before looking, so a file written just before the end of
+            // the run is not missed.
+            let over = ran.load(Ordering::Acquire);
+            if !staging.is_empty() {
+                let claim = files::claim(output);
+                if claim.is_err()
+                    && let Some(child) = self.job.child().as_mut()
+                {
+                    // It may have exited already, which is as good.
+                    let _ = child.kill();
+                }
+                return Some(claim);
+            }
+            if over {
+                return None;
+            }
+            thread::sleep(OPEN_POLL);
+        }
+    }
+
+    /// Writes an output that other jobs write too. Magick.NET held a file from
+    /// the moment its coder opened it, and a job that got there meanwhile
+    /// failed. `magick.exe` lets any number write one file, so it is given a
+    /// file of the same name in a folder of its own, whose appearing is the
+    /// coder opening it. The finished bytes are copied through the handle that
+    /// holds `output`, so they are those of an unshared conversion.
+    ///
+    /// `arguments` are the whole command but for the output.
+    fn write_shared(
+        &self,
+        mut arguments: Vec<String>,
+        staging: &Staging,
+        output: &str,
+        on_percentage: impl FnMut(f32),
+    ) -> Result<(), JobFailure> {
+        let name = winpath::file_name(output);
+        let staged = winpath::join(&staging.0, name);
+        arguments.push(winpath::join(&literal(&staging.0), name));
+
+        let ran = AtomicBool::new(false);
+        let (result, claim) = thread::scope(|scope| {
+            let watcher = scope.spawn(|| self.claim_when_opened(staging, output, &ran));
+            let result = self.run(&arguments, on_percentage);
+            ran.store(true, Ordering::Release);
+            (result, watcher.join())
+        });
+        let claim = claim
+            .map_err(|_| JobFailure::Exception(format!("can't watch the writing of {output}")))?;
+
+        let failed_write = || JobFailure::Exception(format!("WriteBlob Failed `{output}'"));
+        if result == Err(JobFailure::Canceled) {
+            return Err(JobFailure::Canceled);
+        }
+        let held = claim.transpose().map_err(|error| {
+            self.engine.log(&format!("Can't open '{output}': {error}"));
+            refused(output)
+        })?;
+        result.map_err(|failure| match failure {
+            JobFailure::Exception(message) => {
+                JobFailure::Exception(message.replace(&staged, output))
+            }
+            other => other,
+        })?;
+        let mut held = held.ok_or_else(failed_write)?;
+        File::open(&staged)
+            .and_then(|mut written| io::copy(&mut written, &mut held))
+            .map_err(|error| {
+                self.engine.log(&format!("Can't write '{output}': {error}"));
+                failed_write()
+            })?;
+        Ok(())
+    }
+
+    /// The folder to write `output` in first, when other jobs write it too.
+    fn staging_for(&self, output: &str) -> Result<Option<Staging>, JobFailure> {
+        // ImageMagick expands `%` in the whole path (K11), which a copy would
+        // not follow.
+        if output.contains('%') || !self.engine.is_shared_image_output(output) {
+            return Ok(None);
+        }
+        let staging = Staging::create(&self.engine.temp_dir)
+            .map_err(|error| JobFailure::Exception(error.to_string()))?;
+        let staged = winpath::join(&staging.0, winpath::file_name(output));
+        // magick.exe cannot write a longer path.
+        Ok((staged.encode_utf16().count() < MAX_PATH).then_some(staging))
+    }
+
     /// Reads `read` (reading options and input), applies `operations` and
     /// writes `output`. `on_percentage` follows each step from 0 to 100.
     pub(crate) fn convert(
@@ -326,8 +483,12 @@ impl<'a> Magick<'a> {
         arguments.extend_from_slice(read);
         arguments.extend(before_clamp);
         arguments.extend(after_clamp);
-        arguments.push(output.to_owned());
-        self.run(&arguments, on_percentage)?;
+        if let Some(staging) = self.staging_for(output)? {
+            self.write_shared(arguments, &staging, output, on_percentage)?;
+        } else {
+            arguments.push(output.to_owned());
+            self.run(&arguments, on_percentage)?;
+        }
         // Magick.NET raises when it cannot write; magick.exe can fail to write
         // (a PNG beyond the path length limit) and still report success. A `%`
         // in the name is expanded by ImageMagick, so such a file is expected to
@@ -447,6 +608,24 @@ mod tests {
         assert_eq!(
             monitor_percentage("magick.exe: improper image header"),
             None
+        );
+    }
+
+    #[test]
+    fn a_second_writer_fails_as_magick_net_does() {
+        // Recorded from the original: tests/golden/scenarios.json.
+        assert_eq!(
+            refused("C:\\a.PNG"),
+            JobFailure::Exception(
+                "WriteBlob Failed `C:\\a.PNG' @ error/png.c/MagickPNGError/1305".to_owned()
+            )
+        );
+        assert_eq!(
+            refused("C:\\a.webp"),
+            JobFailure::Exception(
+                "unable to open image 'C:\\a.webp': Permission denied @ error/blob.c/OpenBlob/3596"
+                    .to_owned()
+            )
         );
     }
 

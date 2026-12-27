@@ -12,6 +12,8 @@
 #![cfg(windows)]
 
 use std::fs::{self, File, FileTimes};
+use std::io::Write as _;
+use std::os::windows::fs::OpenOptionsExt as _;
 use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
@@ -774,16 +776,187 @@ fn cancelling_an_image_conversion_kills_magick_and_deletes_the_output() {
         .unwrap();
     assert!(generated.success());
     let input = input.to_str().unwrap();
-    // Progress is read from the running process, so this is in the middle.
-    let (status, took) = cancel_when(
-        &plain_engine(&sandbox),
-        preset(OutputType::Jpg),
-        input,
-        |status| status.progress > 0.0,
+    let preset = preset(OutputType::Jpg);
+    // Alone, and with a second job that names the same output.
+    for shared in [false, true] {
+        let engine = plain_engine(&sandbox);
+        if shared {
+            let other = sandbox.path("large.bmp");
+            Job::new(Arc::clone(&engine), Arc::new(preset.clone()), other).prepare();
+        }
+        // Progress is read from the running process, so this is while writing.
+        let (status, took) = cancel_when(&engine, preset.clone(), input, |status| {
+            status.progress > 0.0 && Path::new(&status.output_path).exists()
+        });
+        assert_eq!(status.failure, Some(JobFailure::Canceled), "{status:?}");
+        assert!(took < Duration::from_secs(20), "{took:?}");
+        assert!(!sandbox.0.join("large.jpg").exists());
+        assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+    }
+}
+
+/// `data` without the times of writing: the `date:` and `tIME` chunks of a PNG,
+/// the date lines of a PDF.
+fn without_times(data: &[u8]) -> Vec<u8> {
+    if let Some(chunks) = data.strip_prefix(b"\x89PNG\r\n\x1a\n") {
+        let mut kept = Vec::new();
+        let mut rest = chunks;
+        while let Some(length) = rest.first_chunk() {
+            let (chunk, after) = rest.split_at(12 + u32::from_be_bytes(*length) as usize);
+            let data = &chunk[4..];
+            if !data.starts_with(b"tIME") && !data.starts_with(b"tEXtdate:") {
+                kept.extend_from_slice(chunk);
+            }
+            rest = after;
+        }
+        return kept;
+    }
+    data.split_inclusive(|&byte| byte == b'\n')
+        .filter(|line| !line.starts_with(b"/CreationDate") && !line.starts_with(b"/ModDate"))
+        .flatten()
+        .copied()
+        .collect()
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_shared_image_output_is_written_as_an_unshared_one() {
+    let sandbox = Sandbox::new("shared-bytes");
+    sandbox.magick(&[
+        "-size",
+        "1200x900",
+        "plasma:fractal",
+        "-quality",
+        "40",
+        "a.jpg",
+    ]);
+    sandbox.magick(&[
+        "-size",
+        "300x200",
+        "plasma:fractal",
+        "-depth",
+        "16",
+        "b.tif",
+    ]);
+    let engine = |shared_with: Option<(&ConversionPreset, &str)>| {
+        let engine = plain_engine(&sandbox);
+        if let Some((preset, input)) = shared_with {
+            // Prepared and never run: only the name is shared.
+            Job::new(Arc::clone(&engine), Arc::new(preset.clone()), input).prepare();
+        }
+        engine
+    };
+    for input in ["a.jpg", "b.tif"] {
+        for output in [
+            OutputType::Pdf,
+            OutputType::Png,
+            OutputType::Jpg,
+            OutputType::Webp,
+            OutputType::Avif,
+        ] {
+            let mut preset = preset(output);
+            preset.settings.set(keys::IMAGE_QUALITY, "75");
+            preset.settings.set(keys::IMAGE_SCALE, "0.5");
+            preset.settings.set(keys::IMAGE_ROTATION, "90");
+            let source = sandbox.path(input);
+            // Another input of the same stem gets the same output name.
+            let other = sandbox.path(&format!("{}.bmp", &input[..1]));
+
+            let (alone, _) = convert(&engine(None), preset.clone(), &source);
+            assert_done(&alone);
+            let expected = fs::read(&alone.output_path).unwrap();
+            fs::remove_file(&alone.output_path).unwrap();
+
+            let (shared, _) = convert(&engine(Some((&preset, &other))), preset, &source);
+            assert_done(&shared);
+            assert_eq!(shared.output_path, alone.output_path);
+            let written = fs::read(&shared.output_path).unwrap();
+            fs::remove_file(&shared.output_path).unwrap();
+            assert!(
+                without_times(&written) == without_times(&expected),
+                "{input} to {output:?}: {} bytes alone, {} shared",
+                expected.len(),
+                written.len()
+            );
+        }
+    }
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn an_image_output_another_writer_holds_fails_the_job_and_is_kept() {
+    let sandbox = Sandbox::new("held");
+    let input = sandbox.add("a.png", "photo.png");
+    let engine = plain_engine(&sandbox);
+    for (output, message) in [
+        (OutputType::Jpg, "unable to open image '"),
+        (OutputType::Png, "WriteBlob Failed `"),
+    ] {
+        let preset = Arc::new(preset(output));
+        let mut first = Job::new(Arc::clone(&engine), Arc::clone(&preset), &input);
+        let mut second = Job::new(Arc::clone(&engine), preset, sandbox.path("a.bmp"));
+        first.prepare();
+        second.prepare();
+        let target = first.handle().output_path();
+        let holder = File::options()
+            .write(true)
+            .create_new(true)
+            .share_mode(1)
+            .open(&target)
+            .unwrap();
+        first.run();
+        let status = first.handle().status();
+        assert_eq!(status.state, JobState::Failed, "{status:?}");
+        let failure = status.failure.unwrap().to_string();
+        assert!(
+            failure.starts_with(&format!("{message}{target}'")),
+            "{failure}"
+        );
+        drop(holder);
+        assert_eq!(fs::read(&target).unwrap(), b"");
+        fs::remove_file(&target).unwrap();
+    }
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
+/// K2: the failed job deletes what the other writer finished in the meantime.
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_refused_job_deletes_the_output_finished_before_its_cleanup() {
+    let sandbox = Sandbox::new("released");
+    let input = sandbox.add("a.png", "photo.png");
+    let holder: Arc<Mutex<Option<File>>> = Arc::default();
+    let other = Arc::clone(&holder);
+    let mut engine = Engine::new(Arc::new(FakePlatform::new(&sandbox)), backends());
+    engine.temp_dir = sandbox.path("temp\\");
+    // Said between the refusal and the cleanup: the other writer ends here.
+    engine.log = Arc::new(move |line| {
+        if line.starts_with("Can't open")
+            && let Some(mut file) = other.lock().unwrap().take()
+        {
+            file.write_all(b"finished").unwrap();
+        }
+    });
+    let engine = Arc::new(engine);
+    let preset = Arc::new(preset(OutputType::Jpg));
+    let mut first = Job::new(Arc::clone(&engine), Arc::clone(&preset), &input);
+    let mut second = Job::new(engine, preset, sandbox.path("a.bmp"));
+    first.prepare();
+    second.prepare();
+    let target = first.handle().output_path();
+    *holder.lock().unwrap() = Some(
+        File::options()
+            .write(true)
+            .create_new(true)
+            .share_mode(1)
+            .open(&target)
+            .unwrap(),
     );
-    assert_eq!(status.failure, Some(JobFailure::Canceled), "{status:?}");
-    assert!(took < Duration::from_secs(20), "{took:?}");
-    assert!(!sandbox.0.join("large.jpg").exists());
+    first.run();
+    assert_eq!(first.handle().state(), JobState::Failed);
+    assert!(holder.lock().unwrap().is_none(), "the refusal was not seen");
+    assert!(!Path::new(&target).exists());
 }
 
 fn three_page_pdf(sandbox: &Sandbox) -> PathBuf {
