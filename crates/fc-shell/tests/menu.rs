@@ -80,8 +80,8 @@ fn dump_all(case: &Case<'_>, items: &[Item<'_>], recorded: &Value) -> Value {
         .collect()
 }
 
-/// Drops what depends on the recorder's machine: the length of its command line
-/// (which includes its own path) and list contents it was too late to read.
+/// Drops what depends on the recorder's machine: the length of its command line,
+/// which includes its own path.
 fn normalize(recorded: &mut Value) {
     match recorded {
         Value::Object(map) => {
@@ -93,30 +93,9 @@ fn normalize(recorded: &mut Value) {
     }
 }
 
-fn forget_unread_lists(actual: &mut Value, recorded: &Value) {
-    match actual {
-        Value::Object(map) => {
-            if map.contains_key("list_bytes") && recorded.get("list_bytes").is_none() {
-                map.remove("list_bytes");
-            }
-            for (key, value) in map {
-                forget_unread_lists(value, &recorded[key.as_str()]);
-            }
-        }
-        Value::Array(items) => {
-            for (index, value) in items.iter_mut().enumerate() {
-                forget_unread_lists(value, &recorded[index]);
-            }
-        }
-        _ => {}
-    }
-}
-
 #[test]
 fn matches_the_original_extension() {
     let cases = golden_cases();
-    let mut compared = 0;
-    let mut recorder_failures = Vec::new();
     let mut lists_compared = 0;
     for case in &cases {
         let id = case["id"].as_str().expect("id");
@@ -127,14 +106,6 @@ fn matches_the_original_extension() {
         let paths: Vec<Vec<u16>> = files.iter().map(|f| f.encode_utf16().collect()).collect();
         let extensions = menu::selected_extensions(&files);
         let items = menu::build(&references, &extensions);
-
-        // The recorder sometimes read the list file while the extension was
-        // deleting it, and then recorded its own exception.
-        if expected.get("exception").is_some() {
-            recorder_failures.push(id);
-            assert_eq!(command::inline_arguments("To Mp3", &paths), None, "{id}");
-            continue;
-        }
 
         let actual = match &items {
             None => json!({ "can_show": false }),
@@ -156,20 +127,11 @@ fn matches_the_original_extension() {
             }
         };
         normalize(&mut expected);
-        let mut actual = actual;
-        forget_unread_lists(&mut actual, &expected);
         lists_compared += usize::from(expected.to_string().contains("list_bytes"));
         assert_eq!(actual, expected, "{id}");
-        compared += 1;
     }
-    println!(
-        "compared {compared} of {} cases, {lists_compared} list file(s) byte for byte; \
-         recorder failures: {recorder_failures:?}",
-        cases.len()
-    );
     assert_eq!(cases.len(), 21);
-    assert_eq!(recorder_failures, ["menu/many-160"]);
-    assert_eq!(lists_compared, 1);
+    assert_eq!(lists_compared, 4);
 }
 
 #[test]

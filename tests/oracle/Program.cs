@@ -49,6 +49,9 @@ internal static class Program
                 ["raw"] = Environment.CommandLine,
                 ["args"] = new JsonArray(args.Select(a => (JsonNode)a).ToArray()),
             };
+            // Read the list here: the extension deletes it when this process exits.
+            int list = Array.IndexOf(args, "--input-files");
+            if (list >= 0) { seen["list_bytes"] = Convert.ToBase64String(File.ReadAllBytes(args[list + 1])); }
             File.WriteAllText(echo + ".tmp", seen.ToJsonString());
             File.Move(echo + ".tmp", echo, true);
             return 0;
@@ -457,8 +460,10 @@ internal static class Program
             {
                 string list = args[listIndex + 1];
                 result["list_name"] = Path.GetFileName(list);
-                for (int attempt = 0; attempt < 20 && !File.Exists(list); attempt++) { Thread.Sleep(50); }
-                if (File.Exists(list)) { result["list_bytes"] = Convert.ToBase64String(File.ReadAllBytes(list)); File.Delete(list); }
+                result["list_bytes"] = (string)seen["list_bytes"];
+                // The next launch must find the name free again.
+                for (int attempt = 0; attempt < 600 && File.Exists(list); attempt++) { Thread.Sleep(50); }
+                if (File.Exists(list)) { return "list not deleted"; }
                 args[listIndex + 1] = "%TEMP%\\" + Path.GetFileName(list);
                 result["args"] = Array_(args);
             }
