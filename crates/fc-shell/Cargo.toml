@@ -1,0 +1,63 @@
+[package]
+name = "fc-shell"
+description = "FileConverter Explorer context-menu extension (FileConverterExtension.dll)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lib]
+name = "FileConverterExtension"
+crate-type = ["cdylib", "rlib"]
+
+# Loaded into Explorer: keep this list short.
+[dependencies]
+fc-core.workspace = true
+fc-settings.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-core = "0.101"
+windows-registry = "0.101"
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.101"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Environment",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Ole",
+    "Win32_System_Registry",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+[target.'cfg(windows)'.dev-dependencies.windows]
+version = "0.101"
+features = [
+    "Win32_Storage_FileSystem",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+]
+
+[build-dependencies]
+embed-resource = "3"
+
+[dev-dependencies]
+base64 = "0.23"
+serde_json = { version = "1", features = ["preserve_order"] }
+tempfile = "3"
+
+# Its own `main`: the test executable also stands in for FileConverter.exe.
+[[test]]
+name = "explorer"
+harness = false
+
+[lints]
+workspace = true
