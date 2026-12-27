@@ -9,7 +9,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -23,7 +23,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -37,7 +37,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -51,7 +51,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -65,7 +65,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\HOLIDAY gif.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -79,7 +79,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday_icoICOmp4MP4mp4ICO.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -93,7 +93,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\holiday.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -107,7 +107,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\holiday.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -121,7 +121,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\holiday.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -135,7 +135,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\holiday.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -149,7 +149,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\holiday.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -163,7 +163,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\holiday.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -177,7 +177,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\holiday.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -191,7 +191,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\holiday.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -205,7 +205,7 @@
   "expected": {
    "path": "C:\\out\\Videos\\me\\VIDEOS\\holiday.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -219,7 +219,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\(d9)holiday.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -233,7 +233,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\Users-ME.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -247,7 +247,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday 2 of 13.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -261,7 +261,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holidayholiday.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -275,7 +275,7 @@
   "expected": {
    "path": "(P)holiday.avif",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -289,7 +289,7 @@
   "expected": {
    "path": "output.flac",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -303,7 +303,7 @@
   "expected": {
    "path": "holiday.gif",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -317,7 +317,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\sub\\holiday.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -331,7 +331,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\holiday?.jpg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -345,7 +345,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\..\\holiday.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -359,7 +359,7 @@
   "expected": {
    "path": "C:\\holiday.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -373,7 +373,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\2026-holiday.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -387,7 +387,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\2026-12-27holiday.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -401,7 +401,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\2026-12-27holiday.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -415,7 +415,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\Decemberholiday.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -429,7 +429,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\Sunday 27 Dec 26holiday.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -443,7 +443,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\12-27-2026holiday.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -457,7 +457,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\Sunday, December 27, 2026holiday.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -469,9 +469,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\Users\\me\\Videos\\12-27-2026 12'01'28 AMholiday.webp",
+   "path": "C:\\Users\\me\\Videos\\12-27-2026 12'06'17 AMholiday.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -485,7 +485,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\x2026holiday.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -499,7 +499,7 @@
   "expected": {
    "path": "C:\\Users\\me\\Videos\\2026 12holiday.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -512,7 +512,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -526,7 +526,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -540,7 +540,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -554,7 +554,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -568,7 +568,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\PHOTO jpg.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -582,7 +582,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo_mkvMKVJPGJPGJPGMKV.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -596,7 +596,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\Photo.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -610,7 +610,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\Photo.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -624,7 +624,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\Photo.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -638,7 +638,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\Photo.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -652,7 +652,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\Photo.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -666,7 +666,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\Photo.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -680,7 +680,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\Photo.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -694,7 +694,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\Photo.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -708,7 +708,7 @@
   "expected": {
    "path": "C:\\out\\d\\c\\D\\Photo.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -722,7 +722,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\(d9)Photo.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -736,7 +736,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\b-C.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -750,7 +750,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo 2 of 13.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -764,7 +764,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\PhotoPhoto.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -778,7 +778,7 @@
   "expected": {
    "path": "(P)Photo.gif",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -792,7 +792,7 @@
   "expected": {
    "path": "output.ico",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -806,7 +806,7 @@
   "expected": {
    "path": "Photo.jpg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -820,7 +820,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\sub\\Photo.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -834,7 +834,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Photo?.mp3",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -848,7 +848,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\..\\Photo.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -862,7 +862,7 @@
   "expected": {
    "path": "C:\\Photo.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -876,7 +876,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\2026-Photo.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -890,7 +890,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\2026-12-27Photo.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -904,7 +904,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\2026-12-27Photo.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -918,7 +918,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\DecemberPhoto.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -932,7 +932,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Sunday 27 Dec 26Photo.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -946,7 +946,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\12-27-2026Photo.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -960,7 +960,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\Sunday, December 27, 2026Photo.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -972,9 +972,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "D:\\a\\b\\c\\d\\12-27-2026 12'01'28 AMPhoto.avi",
+   "path": "D:\\a\\b\\c\\d\\12-27-2026 12'06'17 AMPhoto.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -988,7 +988,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\x2026Photo.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1002,7 +1002,7 @@
   "expected": {
    "path": "D:\\a\\b\\c\\d\\2026 12Photo.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1015,7 +1015,7 @@
   "expected": {
    "path": "C:\\root.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1029,7 +1029,7 @@
   "expected": {
    "path": "C:\\root.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1043,7 +1043,7 @@
   "expected": {
    "path": "C:\\root.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1057,7 +1057,7 @@
   "expected": {
    "path": "C:\\root.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1071,7 +1071,7 @@
   "expected": {
    "path": "C:\\ROOT mp3.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1085,7 +1085,7 @@
   "expected": {
    "path": "C:\\root_mp4MP4mp3MP3mp3MP4.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1099,7 +1099,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\root.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1113,7 +1113,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\root.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1127,7 +1127,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\root.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1141,7 +1141,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\root.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1155,7 +1155,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\root.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1169,7 +1169,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\root.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1183,7 +1183,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\root.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1197,7 +1197,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\root.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1211,7 +1211,7 @@
   "expected": {
    "path": "C:\\out\\C:\\(d1)\\C:\\root.avi",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1225,7 +1225,7 @@
   "expected": {
    "path": "C:\\(d9)root.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1239,7 +1239,7 @@
   "expected": {
    "path": "C:\\(d2)-(D1).flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1253,7 +1253,7 @@
   "expected": {
    "path": "C:\\root 2 of 13.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1267,7 +1267,7 @@
   "expected": {
    "path": "C:\\rootroot.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1281,7 +1281,7 @@
   "expected": {
    "path": "(P)root.jpg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1295,7 +1295,7 @@
   "expected": {
    "path": "output.mkv",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1309,7 +1309,7 @@
   "expected": {
    "path": "root.mp3",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1323,7 +1323,7 @@
   "expected": {
    "path": "C:\\sub\\root.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1337,7 +1337,7 @@
   "expected": {
    "path": "C:\\root?.ogg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1351,7 +1351,7 @@
   "expected": {
    "path": "C:\\..\\root.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1365,7 +1365,7 @@
   "expected": {
    "path": "C:\\root.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1379,7 +1379,7 @@
   "expected": {
    "path": "C:\\2026-root.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1393,7 +1393,7 @@
   "expected": {
    "path": "C:\\2026-12-27root.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1407,7 +1407,7 @@
   "expected": {
    "path": "C:\\2026-12-27root.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1421,7 +1421,7 @@
   "expected": {
    "path": "C:\\Decemberroot.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1435,7 +1435,7 @@
   "expected": {
    "path": "C:\\Sunday 27 Dec 26root.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1449,7 +1449,7 @@
   "expected": {
    "path": "C:\\12-27-2026root.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1463,7 +1463,7 @@
   "expected": {
    "path": "C:\\Sunday, December 27, 2026root.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1475,9 +1475,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\12-27-2026 12'01'28 AMroot.flac",
+   "path": "C:\\12-27-2026 12'06'17 AMroot.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1491,7 +1491,7 @@
   "expected": {
    "path": "C:\\x2026root.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1505,7 +1505,7 @@
   "expected": {
    "path": "C:\\2026 12root.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1518,7 +1518,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1532,7 +1532,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1546,7 +1546,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1560,7 +1560,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1574,7 +1574,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\TRACK ogg.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1588,7 +1588,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track_ogvOGVwavWAVwavOGV.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1602,7 +1602,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\track.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1616,7 +1616,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\track.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1630,7 +1630,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\track.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1644,7 +1644,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\track.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1658,7 +1658,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\track.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1672,7 +1672,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\track.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1686,7 +1686,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\track.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1700,7 +1700,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\track.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1714,7 +1714,7 @@
   "expected": {
    "path": "C:\\out\\dir\\share\\DIR\\track.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1728,7 +1728,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\(d9)track.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1742,7 +1742,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\server-SHARE.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1756,7 +1756,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track 2 of 13.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1770,7 +1770,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\tracktrack.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1784,7 +1784,7 @@
   "expected": {
    "path": "(P)track.mp3",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1798,7 +1798,7 @@
   "expected": {
    "path": "output.mp4",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1812,7 +1812,7 @@
   "expected": {
    "path": "track.ogg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1826,7 +1826,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\sub\\track.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1840,7 +1840,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\track?.pdf",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1854,7 +1854,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\..\\track.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1868,7 +1868,7 @@
   "expected": {
    "path": "C:\\track.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1882,7 +1882,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\2026-track.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1896,7 +1896,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\2026-12-27track.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1910,7 +1910,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\2026-12-27track.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1924,7 +1924,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\Decembertrack.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1938,7 +1938,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\Sunday 27 Dec 26track.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1952,7 +1952,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\12-27-2026track.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1966,7 +1966,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\Sunday, December 27, 2026track.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1978,9 +1978,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "\\\\server\\share\\dir\\12-27-2026 12'01'28 AMtrack.ico",
+   "path": "\\\\server\\share\\dir\\12-27-2026 12'06'17 AMtrack.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -1994,7 +1994,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\x2026track.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2008,7 +2008,7 @@
   "expected": {
    "path": "\\\\server\\share\\dir\\2026 12track.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2021,7 +2021,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2035,7 +2035,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2049,7 +2049,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2063,7 +2063,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2077,7 +2077,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\ARCHIVE.TAR pdf.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2091,7 +2091,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar_pngPNGgzGZgzPNG.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2105,7 +2105,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\archive.tar.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2119,7 +2119,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\archive.tar.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2133,7 +2133,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\archive.tar.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2147,7 +2147,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\archive.tar.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2161,7 +2161,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\archive.tar.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2175,7 +2175,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\archive.tar.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2189,7 +2189,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\archive.tar.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2203,7 +2203,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\archive.tar.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2217,7 +2217,7 @@
   "expected": {
    "path": "C:\\out\\dir.with.dots\\C:\\DIR.WITH.DOTS\\archive.tar.ico",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2231,7 +2231,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\(d9)archive.tar.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2245,7 +2245,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\(d2)-C:.mkv",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2259,7 +2259,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar 2 of 13.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2273,7 +2273,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tararchive.tar.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2287,7 +2287,7 @@
   "expected": {
    "path": "(P)archive.tar.ogg",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2301,7 +2301,7 @@
   "expected": {
    "path": "output.ogv",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2315,7 +2315,7 @@
   "expected": {
    "path": "archive.tar.pdf",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2329,7 +2329,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\sub\\archive.tar.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2343,7 +2343,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\archive.tar?.wav",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2357,7 +2357,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\..\\archive.tar.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2371,7 +2371,7 @@
   "expected": {
    "path": "C:\\archive.tar.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2385,7 +2385,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\2026-archive.tar.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2399,7 +2399,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\2026-12-27archive.tar.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2413,7 +2413,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\2026-12-27archive.tar.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2427,7 +2427,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\Decemberarchive.tar.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2441,7 +2441,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\Sunday 27 Dec 26archive.tar.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2455,7 +2455,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\12-27-2026archive.tar.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2469,7 +2469,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\Sunday, December 27, 2026archive.tar.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2481,9 +2481,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\dir.with.dots\\12-27-2026 12'01'28 AMarchive.tar.mkv",
+   "path": "C:\\dir.with.dots\\12-27-2026 12'06'17 AMarchive.tar.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2497,7 +2497,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\x2026archive.tar.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2511,7 +2511,7 @@
   "expected": {
    "path": "C:\\dir.with.dots\\2026 12archive.tar.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2524,7 +2524,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2538,7 +2538,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2552,7 +2552,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2566,7 +2566,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2580,7 +2580,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\BLÅBÆR 🎉 wav.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2594,7 +2594,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉_webmWEBMpngPNGpngWEBM.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2608,7 +2608,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\blåbær 🎉.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2622,7 +2622,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\blåbær 🎉.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2636,7 +2636,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\blåbær 🎉.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2650,7 +2650,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\blåbær 🎉.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2664,7 +2664,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\blåbær 🎉.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2678,7 +2678,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\blåbær 🎉.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2692,7 +2692,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\blåbær 🎉.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2706,7 +2706,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\blåbær 🎉.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2720,7 +2720,7 @@
   "expected": {
    "path": "C:\\out\\Ærø på sjøen\\Bilder\\ÆRØ PÅ SJØEN\\blåbær 🎉.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2734,7 +2734,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\(d9)blåbær 🎉.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2748,7 +2748,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\C:-BILDER.mp4",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2762,7 +2762,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉 2 of 13.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2776,7 +2776,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉blåbær 🎉.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2790,7 +2790,7 @@
   "expected": {
    "path": "(P)blåbær 🎉.pdf",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2804,7 +2804,7 @@
   "expected": {
    "path": "output.png",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2818,7 +2818,7 @@
   "expected": {
    "path": "blåbær 🎉.wav",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2832,7 +2832,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\sub\\blåbær 🎉.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2846,7 +2846,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉?.webp",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2860,7 +2860,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\..\\blåbær 🎉.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2874,7 +2874,7 @@
   "expected": {
    "path": "C:\\blåbær 🎉.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2888,7 +2888,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\2026-blåbær 🎉.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2902,7 +2902,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\2026-12-27blåbær 🎉.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2916,7 +2916,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\2026-12-27blåbær 🎉.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2930,7 +2930,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\Decemberblåbær 🎉.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2944,7 +2944,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\Sunday 27 Dec 26blåbær 🎉.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2958,7 +2958,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\12-27-2026blåbær 🎉.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2972,7 +2972,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\Sunday, December 27, 2026blåbær 🎉.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -2984,9 +2984,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\Bilder\\Ærø på sjøen\\12-27-2026 12'01'28 AMblåbær 🎉.mp4",
+   "path": "C:\\Bilder\\Ærø på sjøen\\12-27-2026 12'06'17 AMblåbær 🎉.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3000,7 +3000,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\x2026blåbær 🎉.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3014,7 +3014,7 @@
   "expected": {
    "path": "C:\\Bilder\\Ærø på sjøen\\2026 12blåbær 🎉.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3027,7 +3027,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)(o) name (d0).pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3041,7 +3041,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)(o) name (d0).png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3055,7 +3055,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)wav name tricky.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3069,7 +3069,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)webm name tricky.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3083,7 +3083,7 @@
   "expected": {
    "path": "C:\\tricky\\(P)WEBP NAME TRICKY webp.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3097,7 +3097,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)aac name tricky_aacAACpngPNGpngAAC.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3111,7 +3111,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\(p)avi name tricky.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3125,7 +3125,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\(p)avif name tricky.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3139,7 +3139,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\(p)flac name tricky.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3153,7 +3153,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\(p)gif name tricky.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3167,7 +3167,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\(p)ico name tricky.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3181,7 +3181,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\(p)jpg name tricky.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3195,7 +3195,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\(p)mkv name tricky.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3209,7 +3209,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\(p)mp3 name tricky.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3223,7 +3223,7 @@
   "expected": {
    "path": "C:\\out\\tricky\\C:\\TRICKY\\(p)mp4 name tricky.mp4",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3237,7 +3237,7 @@
   "expected": {
    "path": "C:\\tricky\\(d9)(p)ogg name tricky.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3251,7 +3251,7 @@
   "expected": {
    "path": "C:\\tricky\\(d2)-C:.ogv",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3265,7 +3265,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)pdf name tricky 2 of 13.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3279,7 +3279,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)png name tricky(p)png name tricky.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3293,7 +3293,7 @@
   "expected": {
    "path": "(P)(p)wav name tricky.wav",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3307,7 +3307,7 @@
   "expected": {
    "path": "output.webm",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3321,7 +3321,7 @@
   "expected": {
    "path": "(p)webp name tricky.webp",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3335,7 +3335,7 @@
   "expected": {
    "path": "C:\\tricky\\sub\\(p)aac name tricky.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3349,7 +3349,7 @@
   "expected": {
    "path": "C:\\tricky\\(p)avi name tricky?.avi",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3363,7 +3363,7 @@
   "expected": {
    "path": "C:\\tricky\\..\\(p)avif name tricky.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3377,7 +3377,7 @@
   "expected": {
    "path": "C:\\(p)flac name tricky.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3391,7 +3391,7 @@
   "expected": {
    "path": "C:\\tricky\\2026-(p)gif name tricky.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3405,7 +3405,7 @@
   "expected": {
    "path": "C:\\tricky\\2026-12-27(p)ico name tricky.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3419,7 +3419,7 @@
   "expected": {
    "path": "C:\\tricky\\2026-12-27(p)jpg name tricky.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3433,7 +3433,7 @@
   "expected": {
    "path": "C:\\tricky\\December(p)mkv name tricky.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3447,7 +3447,7 @@
   "expected": {
    "path": "C:\\tricky\\Sunday 27 Dec 26(p)mp3 name tricky.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3461,7 +3461,7 @@
   "expected": {
    "path": "C:\\tricky\\12-27-2026(p)mp4 name tricky.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3475,7 +3475,7 @@
   "expected": {
    "path": "C:\\tricky\\Sunday, December 27, 2026(p)ogg name tricky.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3487,9 +3487,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\tricky\\12-27-2026 12'01'28 AM(p)ogv name tricky.ogv",
+   "path": "C:\\tricky\\12-27-2026 12'06'17 AM(p)ogv name tricky.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3503,7 +3503,7 @@
   "expected": {
    "path": "C:\\tricky\\x2026(p)pdf name tricky.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3517,7 +3517,7 @@
   "expected": {
    "path": "C:\\tricky\\2026 12(p)png name tricky.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3530,7 +3530,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3544,7 +3544,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3558,7 +3558,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.webp",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3572,7 +3572,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.aac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3586,7 +3586,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\LONG FILE avi.avi",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3600,7 +3600,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file_avifAVIFflacFLACflacAVIF.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3614,7 +3614,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\long file.flac",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3628,7 +3628,7 @@
   "expected": {
    "path": "C:\\users\\root\\Documents\\x\\long file.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3642,7 +3642,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\long file.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3656,7 +3656,7 @@
   "expected": {
    "path": "C:\\users\\root\\Music\\long file.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3670,7 +3670,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\long file.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3684,7 +3684,7 @@
   "expected": {
    "path": "C:\\users\\root\\Videos\\long file.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3698,7 +3698,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\long file.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3712,7 +3712,7 @@
   "expected": {
    "path": "C:\\users\\root\\Pictures\\long file.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3726,7 +3726,7 @@
   "expected": {
    "path": "C:\\out\\very_long_directory_name_segment\\very_long_directory_name_segment\\VERY_LONG_DIRECTORY_NAME_SEGMENT\\long file.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3740,7 +3740,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\C:long file.pdf",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3754,7 +3754,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment-VERY_LONG_DIRECTORY_NAME_SEGMENT.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3768,7 +3768,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file 2 of 13.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3782,7 +3782,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long filelong file.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3796,7 +3796,7 @@
   "expected": {
    "path": "(P)long file.webp",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3810,7 +3810,7 @@
   "expected": {
    "path": "output.aac",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3824,7 +3824,7 @@
   "expected": {
    "path": "long file.avi",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3838,7 +3838,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\sub\\long file.avif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3852,7 +3852,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file?.flac",
    "valid": false,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3866,7 +3866,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\..\\long file.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3880,7 +3880,7 @@
   "expected": {
    "path": "C:\\long file.ico",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3894,7 +3894,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-long file.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3908,7 +3908,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-12-27long file.mkv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3922,7 +3922,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-12-27long file.mp3",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3936,7 +3936,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Decemberlong file.mp4",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3950,7 +3950,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Sunday 27 Dec 26long file.ogg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3964,7 +3964,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\12-27-2026long file.ogv",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3978,7 +3978,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Sunday, December 27, 2026long file.pdf",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -3990,9 +3990,9 @@
   "count": 13,
   "template": "(p)(d:)(f)",
   "expected": {
-   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\12-27-2026 12'01'28 AMlong file.png",
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\12-27-2026 12'06'17 AMlong file.png",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4006,7 +4006,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\x2026long file.wav",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4020,7 +4020,7 @@
   "expected": {
    "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026 12long file.webm",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4029,11 +4029,11 @@
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
   "template": "(p)(d:yyyy/MM/dd)(f)",
-  "culture": "fr-FR",
+  "culture": "en-US",
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4042,11 +4042,11 @@
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
   "template": "(p)(d:d)(f)",
-  "culture": "fr-FR",
+  "culture": "en-US",
   "expected": {
-   "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
+   "path": "C:\\t\\12-27-2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4055,11 +4055,11 @@
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
   "template": "(p)(d:MMMM dddd)(f)",
-  "culture": "fr-FR",
+  "culture": "en-US",
   "expected": {
-   "path": "C:\\t\\décembre dimancheistanbul ß ǆ.jpg",
+   "path": "C:\\t\\December Sundayistanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4068,11 +4068,11 @@
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
   "template": "(p)(d:D)(f)",
-  "culture": "fr-FR",
+  "culture": "en-US",
   "expected": {
-   "path": "C:\\t\\dimanche 27 décembre 2026istanbul ß ǆ.jpg",
+   "path": "C:\\t\\Sunday, December 27, 2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
@@ -4081,15 +4081,548 @@
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
   "template": "(p)(F)",
-  "culture": "fr-FR",
+  "culture": "en-US",
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
   "id": "template/culture-293",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\27 December 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-294",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\Dec 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-295",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\12'06 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-296",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\12'06'17 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-297",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\Sunday, December 27, 2026 12'06 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-298",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\Sunday, December 27, 2026 12'06'17 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-299",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\12-27-2026 12'06 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-300",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\12-27-2026 12'06'17 AMistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-301",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\December 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-302",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\December 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-303",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-304",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-305",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.4420746+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-306",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-307",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-308",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\452 452 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-309",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-310",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "en-US",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-311",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-312",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-313",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\décembre dimancheistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-314",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\dimanche 27 décembre 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-315",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-316",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27 décembre 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-317",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\déc. 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-318",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-319",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-320",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\dimanche 27 décembre 2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-321",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\dimanche 27 décembre 2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-322",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-323",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-324",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27 décembreistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-325",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\décembre 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-326",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-327",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-328",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.4781561+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-329",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-330",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-331",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\481 481 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-332",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-333",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-334",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4098,11 +4631,11 @@
   "expected": {
    "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-294",
+  "id": "template/culture-335",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4111,11 +4644,11 @@
   "expected": {
    "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-295",
+  "id": "template/culture-336",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4124,11 +4657,11 @@
   "expected": {
    "path": "C:\\t\\Dezember Sonntagistanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-296",
+  "id": "template/culture-337",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4137,11 +4670,11 @@
   "expected": {
    "path": "C:\\t\\Sonntag, 27. Dezember 2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-297",
+  "id": "template/culture-338",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4150,11 +4683,245 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-298",
+  "id": "template/culture-339",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\27 Dezember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-340",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Dez. 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-341",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-342",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-343",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Sonntag, 27. Dezember 2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-344",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Sonntag, 27. Dezember 2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-345",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-346",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-347",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\27. Dezemberistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-348",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Dezember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-349",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-350",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-351",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.5025778+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-352",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-353",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-354",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\505 505 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-355",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-356",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-357",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4163,11 +4930,11 @@
   "expected": {
    "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-299",
+  "id": "template/culture-358",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4176,11 +4943,11 @@
   "expected": {
    "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-300",
+  "id": "template/culture-359",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4189,11 +4956,11 @@
   "expected": {
    "path": "C:\\t\\desember søndagistanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-301",
+  "id": "template/culture-360",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4202,11 +4969,11 @@
   "expected": {
    "path": "C:\\t\\søndag 27. desember 2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-302",
+  "id": "template/culture-361",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4215,11 +4982,245 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-303",
+  "id": "template/culture-362",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\27 desember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-363",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\des. 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-364",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-365",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-366",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\søndag 27. desember 2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-367",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\søndag 27. desember 2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-368",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-369",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-370",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\27. desemberistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-371",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\desember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-372",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-373",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-374",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.5270872+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-375",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-376",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\12 a.m. 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-377",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\530 53 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-378",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-379",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-380",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4228,11 +5229,11 @@
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-304",
+  "id": "template/culture-381",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4241,11 +5242,11 @@
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-305",
+  "id": "template/culture-382",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4254,11 +5255,11 @@
   "expected": {
    "path": "C:\\t\\12月 日曜日istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-306",
+  "id": "template/culture-383",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4267,11 +5268,11 @@
   "expected": {
    "path": "C:\\t\\2026年12月27日日曜日istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-307",
+  "id": "template/culture-384",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4280,11 +5281,245 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-308",
+  "id": "template/culture-385",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\27 12月 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-386",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\12月 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-387",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-388",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-389",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日日曜日 0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-390",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日日曜日 0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-391",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-392",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-393",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\12月27日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-394",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026年12月istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-395",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-396",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-397",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.5520899+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-398",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-399",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\12 午前 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-400",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\555 555 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-401",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-402",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-403",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4293,11 +5528,11 @@
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-309",
+  "id": "template/culture-404",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4306,11 +5541,11 @@
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-310",
+  "id": "template/culture-405",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4319,11 +5554,11 @@
   "expected": {
    "path": "C:\\t\\十二月 星期日istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-311",
+  "id": "template/culture-406",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4332,11 +5567,11 @@
   "expected": {
    "path": "C:\\t\\2026年12月27日星期日istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-312",
+  "id": "template/culture-407",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4345,11 +5580,245 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-313",
+  "id": "template/culture-408",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\27 十二月 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-409",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\12月 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-410",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-411",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-412",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日星期日 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-413",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日星期日 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-414",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-415",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-416",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\12月27日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-417",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026年12月istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-418",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-419",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-420",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.5779261+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-421",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-422",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\12 上午 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-423",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\581 581 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-424",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-425",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-426",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4358,11 +5827,11 @@
   "expected": {
    "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-314",
+  "id": "template/culture-427",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4371,11 +5840,11 @@
   "expected": {
    "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-315",
+  "id": "template/culture-428",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4384,11 +5853,11 @@
   "expected": {
    "path": "C:\\t\\декабрь воскресеньеistanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-316",
+  "id": "template/culture-429",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4397,11 +5866,11 @@
   "expected": {
    "path": "C:\\t\\воскресенье, 27 декабря 2026 г.istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-317",
+  "id": "template/culture-430",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4410,11 +5879,245 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-318",
+  "id": "template/culture-431",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\27 декабря 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-432",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\дек. 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-433",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-434",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-435",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\воскресенье, 27 декабря 2026 г. 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-436",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\воскресенье, 27 декабря 2026 г. 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-437",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-438",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-439",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\27 декабряistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-440",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\декабрь 2026 г.istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-441",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-442",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-443",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.6018141+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-444",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-445",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-446",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\604 604 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-447",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-448",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-449",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4423,11 +6126,11 @@
   "expected": {
    "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-319",
+  "id": "template/culture-450",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4436,11 +6139,11 @@
   "expected": {
    "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-320",
+  "id": "template/culture-451",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4449,11 +6152,11 @@
   "expected": {
    "path": "C:\\t\\December Sundayistanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-321",
+  "id": "template/culture-452",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4462,11 +6165,11 @@
   "expected": {
    "path": "C:\\t\\Sunday 27 December 2026istanbul ß ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  },
  {
-  "id": "template/culture-322",
+  "id": "template/culture-453",
   "op": "template",
   "input": "C:\\t\\istanbul ß ǆ.png",
   "output_type": "Jpg",
@@ -4475,7 +6178,1525 @@
   "expected": {
    "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-454",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\27 December 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-455",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\Dec 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-456",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-457",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-458",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\Sunday 27 December 2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-459",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\Sunday 27 December 2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-460",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-461",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-462",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\27 Decemberistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-463",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\December 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-464",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-465",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-466",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.6259167+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-467",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-468",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\12 am 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-469",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\629 629 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-470",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-471",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-472",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-473",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-474",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\grudzień niedzielaistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-475",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\niedziela, 27 grudnia 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-476",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-477",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\27 grudnia 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-478",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\gru 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-479",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-480",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-481",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\niedziela, 27 grudnia 2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-482",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\niedziela, 27 grudnia 2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-483",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-484",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-485",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\27 grudniaistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-486",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\grudzień 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-487",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-488",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-489",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.6498680+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-490",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-491",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-492",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\652 652 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-493",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-494",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "pl-PL",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-495",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-496",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-497",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\diciembre domingoistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-498",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\domingo, 27 de diciembre de 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-499",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-500",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\27 diciembre 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-501",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\dic 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-502",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-503",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-504",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\domingo, 27 de diciembre de 2026 0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-505",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\domingo, 27 de diciembre de 2026 0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-506",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 0'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-507",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\27-12-2026 0'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-508",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\27 de diciembreistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-509",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\diciembre de 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-510",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-511",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-512",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.6742089+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-513",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-514",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\12 a. m. 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-515",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\677 677 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-516",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-517",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "es-ES",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-518",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026. 12. 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-519",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026. 12. 27.istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-520",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\12월 일요일istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-521",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026년 12월 27일 일요일istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-522",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-523",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\27 12월 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-524",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\12월 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-525",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\AM 12'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-526",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\AM 12'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-527",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026년 12월 27일 일요일 AM 12'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-528",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026년 12월 27일 일요일 AM 12'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-529",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026. 12. 27. AM 12'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-530",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026. 12. 27. AM 12'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-531",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\12월 27일istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-532",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026년 12월istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-533",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-534",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-535",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.6997575+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-536",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-537",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\12 AM 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-538",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\702 702 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-539",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-540",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "ko-KR",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-541",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-542",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-543",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\Aralık Pazaristanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-544",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27 Aralık 2026 Pazaristanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-545",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-546",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:dd MMMM yyyy)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27 Aralık 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-547",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMM d)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\Ara 27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-548",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:t)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-549",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:T)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-550",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:f)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27 Aralık 2026 Pazar 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-551",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:F)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27 Aralık 2026 Pazar 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-552",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:g)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-553",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:G)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27.12.2026 00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-554",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:M)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\27 Aralıkistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-555",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:y)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\Aralık 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-556",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:s)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-557",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:u)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27 00'06'17Zistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-558",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:o)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27T00'06'17.7240238+00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-559",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:R)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\Sun, 27 Dec 2026 00'06'17 GMTistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-560",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:hh tt h H m s)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\12 ÖÖ 12 0 6 17istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-561",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:fff FFF z zz zzz K)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\727 727 +0 +00 +00'00 +00'00istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-562",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%d%M)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\2712istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/culture-563",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\y\\M yyyyy yyy y)(f)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\yM 02026 2026 26istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:06:17"
+  }
+ },
+ {
+  "id": "template/bad-564",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:h)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-565",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:H)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-566",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:q)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-567",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:n)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-568",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-569",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:\\)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
+  }
+ },
+ {
+  "id": "template/bad-570",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:'open)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Cannot find a matching quote character for the character '''."
+  }
+ },
+ {
+  "id": "template/bad-571",
+  "op": "template",
+  "input": "C:\\t\\a.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:%%)(f)",
+  "expected": {
+   "exception": "FormatException",
+   "message": "Input string was not in a correct format."
   }
  },
  {
@@ -4488,7 +7709,7 @@
   "expected": {
    "path": "C:\\t\\ISTANBULGIFGIF.gif",
    "valid": true,
-   "now": "2026-12-27T00:01:28"
+   "now": "2026-12-27T00:06:17"
   }
  }
 ]

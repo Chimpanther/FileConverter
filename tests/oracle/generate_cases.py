@@ -28,6 +28,9 @@ add("classify", "all", extensions=EXTENSIONS)
 add("defaults", "no-inputs", inputs=[])
 add("defaults", "mixed-inputs", inputs=["MP4", "mp3", "png", "pdf", "gif", "docx", "zzz", "cda", "svg"])
 
+for culture in ["en-US", "en-GB", "fr-FR", "de-DE", "nb-NO", "ja-JP", "zh-CN", "ru-RU", "tr-TR", "pl-PL", "es-ES", "ko-KR"]:
+    add("locale", culture, culture=culture)
+
 # ---------------------------------------------------------------- templates
 INPUTS = [
     r"C:\Users\me\Videos\holiday.mp4",
@@ -55,10 +58,16 @@ for input_path in INPUTS:
             kwargs["template"] = template
         add("template", str(n), **kwargs)
         n += 1
-for culture in ["fr-FR", "de-DE", "nb-NO", "ja-JP", "zh-CN", "ru-RU", "en-GB"]:
-    for template in ["(p)(d:yyyy/MM/dd)(f)", "(p)(d:d)(f)", "(p)(d:MMMM dddd)(f)", "(p)(d:D)(f)", "(p)(F)"]:
+for culture in ["en-US", "fr-FR", "de-DE", "nb-NO", "ja-JP", "zh-CN", "ru-RU", "en-GB", "pl-PL", "es-ES", "ko-KR", "tr-TR"]:
+    for template in ["(p)(d:yyyy/MM/dd)(f)", "(p)(d:d)(f)", "(p)(d:MMMM dddd)(f)", "(p)(d:D)(f)", "(p)(F)",
+                     "(p)(d:dd MMMM yyyy)(f)", "(p)(d:MMM d)(f)", "(p)(d:t)(f)", "(p)(d:T)(f)", "(p)(d:f)(f)", "(p)(d:F)(f)",
+                     "(p)(d:g)(f)", "(p)(d:G)(f)", "(p)(d:M)(f)", "(p)(d:y)(f)", "(p)(d:s)(f)", "(p)(d:u)(f)", "(p)(d:o)(f)",
+                     "(p)(d:R)(f)", "(p)(d:hh tt h H m s)(f)", "(p)(d:fff FFF z zz zzz K)(f)", "(p)(d:%d%M)(f)", "(p)(d:\\y\\M yyyyy yyy y)(f)"]:
         add("template", f"culture-{n}", input=r"C:\t\istanbul ß ǆ.png", output_type="Jpg", template=template, culture=culture)
         n += 1
+for bad in ["h", "H", "q", "n", "%", "\\", "'open", "%%"]:
+    add("template", f"bad-{n}", input=r"C:\t\a.png", output_type="Jpg", template=f"(p)(d:{bad})(f)")
+    n += 1
 add("template", "turkish-upper", input=r"C:\t\istanbul.gif", output_type="Gif", template="(p)(F)(O)(I)", culture="tr-TR")
 
 PATHS = [

@@ -1,0 +1,33 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "3.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+authors = ["Adrien Allard <adrien.allard.pro@gmail.com>", "FileConverter contributors"]
+repository = "https://github.com/Tichau/FileConverter"
+rust-version = "1.90"
+
+[workspace.dependencies]
+fc-core = { path = "crates/fc-core" }
+fc-settings = { path = "crates/fc-settings" }
+fc-engine = { path = "crates/fc-engine" }
+fc-queue = { path = "crates/fc-queue" }
+fc-windows = { path = "crates/fc-windows" }
+fc-i18n = { path = "crates/fc-i18n" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "unwind"

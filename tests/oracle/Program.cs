@@ -103,6 +103,7 @@ internal static class Program
     {
         switch ((string)c["op"])
         {
+            case "locale": return Locale();
             case "classify": return Classify(c);
             case "defaults": return Defaults(c);
             case "template": return Template(c);
@@ -125,6 +126,32 @@ internal static class Program
     private static JsonArray Array_(IEnumerable<string> values) => new JsonArray(values.Select(v => (JsonNode)v).ToArray());
 
     private static OutputType Output(JsonNode node) => Enum.Parse<OutputType>((string)node);
+
+    private static JsonNode Locale()
+    {
+        DateTimeFormatInfo f = CultureInfo.CurrentCulture.DateTimeFormat;
+        return new JsonObject
+        {
+            ["day_names"] = Array_(f.DayNames),
+            ["abbreviated_day_names"] = Array_(f.AbbreviatedDayNames),
+            ["month_names"] = Array_(f.MonthNames.Take(12)),
+            ["abbreviated_month_names"] = Array_(f.AbbreviatedMonthNames.Take(12)),
+            ["month_genitive_names"] = Array_(f.MonthGenitiveNames.Take(12)),
+            ["abbreviated_month_genitive_names"] = Array_(f.AbbreviatedMonthGenitiveNames.Take(12)),
+            ["am"] = f.AMDesignator,
+            ["pm"] = f.PMDesignator,
+            ["date_separator"] = f.DateSeparator,
+            ["time_separator"] = f.TimeSeparator,
+            ["short_date"] = f.ShortDatePattern,
+            ["long_date"] = f.LongDatePattern,
+            ["short_time"] = f.ShortTimePattern,
+            ["long_time"] = f.LongTimePattern,
+            ["full_date_time"] = f.FullDateTimePattern,
+            ["month_day"] = f.MonthDayPattern,
+            ["year_month"] = f.YearMonthPattern,
+            ["era"] = f.GetEraName(1),
+        };
+    }
 
     private static JsonNode Classify(JsonObject c)
     {
