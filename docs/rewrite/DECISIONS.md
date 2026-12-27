@@ -16,6 +16,8 @@ Dates are 2026-12.
 | D8 | Keep the shell extension CLSID, and the executable and DLL names | In-place upgrade, existing shortcuts and scripts keep working |
 | D9 | Settings stay in the same XML files and format | Users can roll back to 2.2.0 |
 | D10 | Windows 10 or later only; the installer refuses older versions. 2.2.0 runs wherever .NET Framework 4.8 does, Windows 7 SP1 and 8.1 included, so this drops support (see O4) | Rust's `x86_64-pc-windows` targets require Windows 10 |
+| D11 | The progress output of `magick -monitor` goes to a temporary file that is read while the process runs, with the pipe as fallback | Under Wine its very small writes to a Windows pipe cost most of a conversion. Dropping `-monitor` would have lost the progress bar within an image |
+| D12 | Proxy configuration scripts and automatic detection are evaluated with WinHTTP; an unreachable answer falls back to the fixed settings | .NET's default proxy did the same. A fixed proxy is still read by the HTTP library |
 
 ## How defects in the original are treated
 
@@ -40,6 +42,8 @@ behaviour change.
 | K9 | Upper-case extensions skip the compatibility check | Different errors depending on case |
 | K10 | Once the settings window has been closed, a window opened again in the same process shows the old edits and its Save writes none of the new ones | Edits silently lost. Follows from `SettingsViewModel.CloseSettings` and `SettingsService.RevertSettings`; not confirmed on a running original |
 | K11 | ImageMagick expands `%` in output names and folders: `y%d.jpg` is written as `y0.jpg` | Overwrites a file of that name. The job reports its output missing and still applies the input action. The expansion was measured with Magick.NET 14.10.2 under Wine |
+| K12 | Removing the disc during extraction is not detected. The message "The CD has been ejected." exists but its window never receives the notification, and a failed read ends the file early without an error | A truncated track is reported as done |
+| K13 | A CD drive that cannot be opened is reported as "CD drive is not ready" when the job runs; "Can't read CD drive X" is practically never shown, as `Ripper.dll` reports success when `CreateFile` fails | Less precise message |
 
 ### Intended divergences
 
@@ -64,7 +68,7 @@ behaviour change.
 - O1: The update check reads `version.xml` from `Tichau/FileConverter`. For a
   fork, an upstream 3.x .NET release would be offered as an update to the Rust
   build. Keep the URL, change it, or disable the check by default?
-- O2: Apply fixes K1 to K11 after parity is accepted?
+- O2: Apply fixes K1 to K13 after parity is accepted?
 - O3: The downloaded installer is not signature-checked (original behaviour).
   Add verification?
 - O4: Is it acceptable that 3.0.0 no longer installs on Windows 7 and 8.1 (D10)?

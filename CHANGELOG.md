@@ -1,5 +1,20 @@
 # Change Log
 
+## Version 3.0
+
+File Converter is rewritten in Rust. It does what 2.2 did and keeps its settings and presets.
+
+- Changed: The .NET runtime is no longer needed.
+- Changed: Windows 10 or later is required. Windows 7 and 8.1 are no longer supported.
+- Changed: The installer and the installed program are about twice the size of 2.2.
+- Changed: Images are converted by the ImageMagick command line tool, version 7.1.2.
+- Fixes: A file without an extension, an unreadable PDF or an invalid date format no longer crashes the whole batch.
+- Fixes: Cancelling a GIF conversion no longer crashes, and GIF with "move to archive" now finishes.
+- Fixes: Long FFmpeg conversions can no longer stall on unread output.
+- Fixes: Long paths selected in Explorer are no longer cut off.
+- Fixes: A downloaded update is now installed when the application closes.
+- Fixes: Settings are only replaced once they have been written completely.
+
 ## Version 2.2
 
 - New: AMD AMF hardware acceleration option for MP4/MKV H.264 conversions (thanks to bharatvansh).

@@ -20,7 +20,7 @@ fc-app (FileConverter.exe)        fc-shell (FileConverterExtension.dll)
 | `fc-i18n` | String tables generated from the original `.resx` files | No |
 | `fc-engine` | One job: prepare, convert, post-process. Runs FFmpeg and ImageMagick as child processes. `Platform` trait for OS services | Processes, filesystem |
 | `fc-queue` | Ordering, concurrency limit, CD gating, cancellation, events | Threads |
-| `fc-windows` | `Platform` implementation: registry, known folders, locale data, file times, clipboard, Office COM, CD ripping, message boxes, console, taskbar | Yes (`unsafe` confined here) |
+| `fc-windows` | `Platform` implementation: registry, known folders, locale data, file times, clipboard, Office COM, CD ripping, message boxes, console, taskbar, session end, automatic proxy settings | Yes (`unsafe` confined here) |
 | `fc-shell` | Explorer menu model (pure, testable) and the COM server | Yes (`unsafe` in the COM module) |
 | `fc-app` | Command line, Slint GUI, update check, diagnostics, registration | Through `fc-windows` |
 

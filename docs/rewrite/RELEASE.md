@@ -200,6 +200,23 @@ the last commit.
 
 ## Testing under Wine
 
+After a change to the backend versions, check that every library in the payload
+can be loaded:
+
+```sh
+python3 tests/packaging/test_backends.py target/package/x86_64-pc-windows-gnu/stage
+```
+
+Two tests create windows and are ignored by default. The runner must pass
+`DISPLAY` on to Wine:
+
+```sh
+xvfb-run -a cargo test --target x86_64-pc-windows-gnu -p fc-windows --lib session_end -- --ignored
+xvfb-run -a cargo test --target x86_64-pc-windows-gnu -p fc-app --test session_end -- --ignored
+```
+
+The installer:
+
 ```sh
 xvfb-run -a python3 installer/test/wine_test.py \
     --package target/package/x86_64-pc-windows-gnu --work /tmp/fc-wine-test
@@ -253,6 +270,10 @@ Run on a clean Windows 10 and 11 virtual machine:
 7. Validate the package (ICE checks in Orca or `msival2`); msitools has none.
 8. A standard user's install with another administrator's credentials. As in the
    original, `Path` is written for one user only.
+9. Log off and shut down with the application open, also during a conversion
+   and after choosing to install an update: `Registry.xml` is saved and no
+   installer starts.
+10. The update check on a network that needs a PAC script or proxy detection.
 
 ## Note on the directory name
 

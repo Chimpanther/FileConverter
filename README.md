@@ -70,7 +70,9 @@ Thanks to all the contributors of File Converter project.
 
 ## Middlewares
 
-File converter uses the following middlewares:
+Version 3.0 is written in Rust and uses [Slint](https://slint.dev) for its windows and [windows-rs](https://github.com/microsoft/windows-rs) for Windows integration, next to ffmpeg, ImageMagick (7.1.2) and Ghostscript. Its build instructions are in [docs/rewrite/RELEASE.md](docs/rewrite/RELEASE.md). The other projects below are used by the 2.x .NET sources, which are still in this repository.
+
+File converter 2.x uses the following middlewares:
 
 **ffmpeg** (v8.0.1) as file conversion software.
 Thanks to ffmpeg devs for this awesome open source file conversion tool. [Web site link](https://ffmpeg.org)
