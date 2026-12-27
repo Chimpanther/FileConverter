@@ -10,7 +10,7 @@ use fc_core::{ConversionPreset, OutputType, winpath};
 use crate::engine::Engine;
 use crate::failure::JobFailure;
 use crate::files;
-use crate::process;
+use crate::process::{self, Diagnostics};
 use crate::status::Shared;
 
 /// Resolution PDF pages are rasterised at, and recorded in PDF outputs.
@@ -232,22 +232,31 @@ impl<'a> Magick<'a> {
         self.engine
             .log(&format!("Execute command: magick {}.", arguments.join(" ")));
 
+        // The progress reports are a great many small writes.
+        let collected = if arguments.first().is_some_and(|first| first == "-monitor") {
+            Diagnostics::File
+        } else {
+            Diagnostics::Pipe
+        };
+
         let mut diagnostics = String::new();
-        let finished = process::run(
-            &mut command,
-            self.job,
-            true,
-            |line| match monitor_percentage(line) {
-                Some(Some(percentage)) => on_percentage(percentage),
-                Some(None) => {}
-                None if line.is_empty() => {}
-                None => {
-                    diagnostics.push_str(line);
-                    diagnostics.push('\n');
-                }
-            },
-        )
-        .map_err(|error| JobFailure::Exception(error.to_string()))?;
+        let finished =
+            process::run(
+                &mut command,
+                self.job,
+                true,
+                collected,
+                |line| match monitor_percentage(line) {
+                    Some(Some(percentage)) => on_percentage(percentage),
+                    Some(None) => {}
+                    None if line.is_empty() => {}
+                    None => {
+                        diagnostics.push_str(line);
+                        diagnostics.push('\n');
+                    }
+                },
+            )
+            .map_err(|error| JobFailure::Exception(error.to_string()))?;
 
         let Some(finished) = finished else {
             return Err(JobFailure::Canceled);

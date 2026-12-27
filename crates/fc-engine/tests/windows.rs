@@ -762,6 +762,30 @@ fn progress_advances_during_image_conversions() {
     assert!(seen.iter().any(|&(_, p)| p > 0.6 && p < 1.0));
 }
 
+#[test]
+#[ignore = "needs the Windows backends"]
+fn cancelling_an_image_conversion_kills_magick_and_deletes_the_output() {
+    let sandbox = Sandbox::new("cancel-image");
+    let input = sandbox.0.join("large.png");
+    let generated = std::process::Command::new(format!("{}\\magick\\bin\\magick.exe", backends()))
+        .args(["-size", "5000x5000", "plasma:fractal"])
+        .arg(&input)
+        .status()
+        .unwrap();
+    assert!(generated.success());
+    let input = input.to_str().unwrap();
+    // Progress is read from the running process, so this is in the middle.
+    let (status, took) = cancel_when(
+        &plain_engine(&sandbox),
+        preset(OutputType::Jpg),
+        input,
+        |status| status.progress > 0.0,
+    );
+    assert_eq!(status.failure, Some(JobFailure::Canceled), "{status:?}");
+    assert!(took < Duration::from_secs(20), "{took:?}");
+    assert!(!sandbox.0.join("large.jpg").exists());
+}
+
 fn three_page_pdf(sandbox: &Sandbox) -> PathBuf {
     sandbox.magick(&[
         "-size",

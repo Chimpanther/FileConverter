@@ -17,7 +17,7 @@ use crate::failure::{JobFailure, JobNotice, JobStage};
 use crate::files;
 use crate::magick::{self, Magick, PDF_DPI};
 use crate::platform::CdError;
-use crate::process;
+use crate::process::{self, Diagnostics};
 use crate::status::{JobState, Mirror};
 
 /// State prepared by `Initialize` for `Convert`.
@@ -330,7 +330,7 @@ impl Job {
             let (shared, engine, input) = (&self.shared, &self.engine, &self.input);
             // The exit code is deliberately ignored (K3): only the diagnostics
             // decide whether the pass failed.
-            process::run(&mut command, shared, false, |line| {
+            process::run(&mut command, shared, false, Diagnostics::Pipe, |line| {
                 match parser.line(line, input, &output) {
                     LineEvent::Progress(progress) => shared.set_progress(progress),
                     LineEvent::Error => shared.fail(JobFailure::Ffmpeg(line.to_owned())),

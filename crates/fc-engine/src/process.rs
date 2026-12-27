@@ -1,7 +1,10 @@
 //! Running a backend process on behalf of a job.
 
+use std::fs::{self, File};
 use std::io::{self, Read};
+use std::path::PathBuf;
 use std::process::{Command, ExitStatus, Stdio};
+use std::sync::atomic::{AtomicU64, Ordering};
 use std::thread;
 use std::time::Duration;
 
@@ -71,15 +74,79 @@ fn split_command_line(line: &str) -> Vec<String> {
     arguments
 }
 
+/// How the diagnostics of a process are collected.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub(crate) enum Diagnostics {
+    /// Through a pipe.
+    Pipe,
+    /// Through a temporary file that is read while the process runs. For a
+    /// process that writes a great many small pieces: each one is costly on a
+    /// Windows pipe, `magick -monitor` writing a few bytes at a time.
+    File,
+}
+
+/// A temporary file for diagnostics, removed when dropped.
+struct Spool(PathBuf);
+
+impl Spool {
+    /// Returns the file the process writes to and the one it is read from,
+    /// which have positions of their own.
+    fn create() -> io::Result<(Self, File, File)> {
+        static COUNT: AtomicU64 = AtomicU64::new(0);
+        let path = std::env::temp_dir().join(format!(
+            "FileConverter-{}-{}.log",
+            std::process::id(),
+            COUNT.fetch_add(1, Ordering::Relaxed)
+        ));
+        // A process of the same identifier may have been killed and left one.
+        let written = File::create(&path)?;
+        let spool = Self(path);
+        let read = File::open(&spool.0)?;
+        Ok((spool, written, read))
+    }
+}
+
+impl Drop for Spool {
+    fn drop(&mut self) {
+        // A leftover file in the temporary folder does no harm.
+        let _ = fs::remove_file(&self.0);
+    }
+}
+
+/// Reads what a running process appends to a file, until it has exited.
+struct Tail<'a> {
+    file: File,
+    job: &'a Shared,
+}
+
+impl Read for Tail<'_> {
+    fn read(&mut self, buffer: &mut [u8]) -> io::Result<usize> {
+        loop {
+            // Asked before reading, so nothing written before the exit is
+            // missed. The slot is free again while waiting.
+            let exited = match self.job.child().as_mut() {
+                Some(child) => child.try_wait()?.is_some(),
+                None => true,
+            };
+            let count = self.file.read(buffer)?;
+            if count > 0 || exited {
+                return Ok(count);
+            }
+            thread::sleep(Duration::from_millis(20));
+        }
+    }
+}
+
 /// Runs `command` to completion, handing each line of its diagnostics to
 /// `on_line`. Cancelling the job kills the process.
 ///
-/// Both pipes are drained. Returns `Ok(None)` when the job was cancelled before
-/// the process could be started.
+/// Both outputs are drained. Returns `Ok(None)` when the job was cancelled
+/// before the process could be started.
 pub(crate) fn run(
     command: &mut Command,
     job: &Shared,
     capture_stdout: bool,
+    diagnostics: Diagnostics,
     mut on_line: impl FnMut(&str),
 ) -> io::Result<Option<Finished>> {
     #[cfg(windows)]
@@ -88,16 +155,29 @@ pub(crate) fn run(
         const CREATE_NO_WINDOW: u32 = 0x0800_0000;
         command.creation_flags(CREATE_NO_WINDOW);
     }
-    command
-        .stdin(Stdio::null())
-        .stdout(if capture_stdout {
-            Stdio::piped()
-        } else {
-            Stdio::null()
-        })
-        .stderr(Stdio::piped());
+    command.stdin(Stdio::null()).stdout(if capture_stdout {
+        Stdio::piped()
+    } else {
+        Stdio::null()
+    });
+    // Without a usable temporary folder the pipe still works.
+    let spool = match diagnostics {
+        Diagnostics::File => Spool::create().ok(),
+        Diagnostics::Pipe => None,
+    };
+    // Kept until the process has been waited for.
+    let (_spool, tail) = match spool {
+        Some((spool, written, read)) => {
+            command.stderr(written);
+            (Some(spool), Some(read))
+        }
+        None => {
+            command.stderr(Stdio::piped());
+            (None, None)
+        }
+    };
 
-    let (stdout, mut stderr) = {
+    let (stdout, stderr) = {
         // Holding the slot while starting means a concurrent cancel either
         // prevents the start or finds the child to kill.
         let mut slot = job.child();
@@ -107,10 +187,12 @@ pub(crate) fn run(
         let mut child = command.spawn()?;
         let pipes = (child.stdout.take(), child.stderr.take());
         *slot = Some(child);
-        match pipes {
-            (stdout, Some(stderr)) => (stdout, stderr),
-            (_, None) => return Err(io::Error::other("the diagnostics pipe is missing")),
-        }
+        pipes
+    };
+    let mut stderr: Box<dyn Read + '_> = match (tail, stderr) {
+        (Some(file), _) => Box::new(Tail { file, job }),
+        (None, Some(pipe)) => Box::new(pipe),
+        (None, None) => return Err(io::Error::other("the diagnostics pipe is missing")),
     };
 
     let stdout_reader = stdout.map(|mut stdout| {
