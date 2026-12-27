@@ -11,7 +11,8 @@ pub const ROOT_LABEL: &str = "File Converter";
 pub const CONFIGURE_PRESETS_LABEL: &str = "Configure presets...";
 
 /// Folder levels a preset may have. A deeper one is not shown, so that a
-/// hostile name cannot overflow the stack of the process hosting the menu.
+/// hostile name cannot overflow the stack of the process hosting the menu
+/// (DECISIONS V20).
 const MAXIMUM_FOLDER_DEPTH: usize = 256;
 
 /// The distinct lower-case extensions of the selection, without dots, in order
@@ -93,7 +94,7 @@ pub enum Item<'a> {
 /// The items under [`ROOT_LABEL`], or `None` when the selection gets no menu.
 ///
 /// A preset with an empty folder name (`a//b`, `/b`) is left out. The original
-/// throws on it and shows no menu at all.
+/// throws on it and shows no menu at all (DECISIONS V19).
 pub fn build<'a>(presets: &'a [PresetReference], extensions: &[String]) -> Option<Vec<Item<'a>>> {
     let entries = entries(presets, extensions);
     if entries.is_empty() {

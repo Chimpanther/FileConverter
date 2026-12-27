@@ -8,7 +8,7 @@ on Linux and is not evidence about Windows.
 
 | Status | Meaning |
 |---|---|
-| Golden | Compared with behaviour recorded from the original C# code (`tests/golden/`, `crates/fc-settings/tests/golden/`), replayed by `cargo test` |
+| Golden | Compared with behaviour recorded from the original C# code (`tests/golden/`, `crates/fc-settings/tests/golden/`), replayed by `cargo test`; the cancellation, parallel job and collision scenarios need the backends and `-- --ignored` |
 | Differential | Output files compared with those the original code produced, both under Wine (`tests/differential/run.sh`) |
 | Wine | Run as a Windows binary under Wine (automated test or driven run), with no recording of the original to compare against |
 | Unit | Only tests written from reading the original source |
@@ -34,6 +34,30 @@ says what still lacks evidence, so a row with an entry there is not finished.
 | `tools/build-release.sh` in a fresh `git clone` | builds the MSI; 545 files staged |
 | `cargo fmt --check`, `cargo clippy --all-targets -D warnings` (Windows target) | clean |
 | GUI and command line runs of the staged application, scripted with xdotool (Wine, Xvfb) | referred to below as "driven run" |
+
+Cancellation, parallel jobs and colliding names were recorded later, with the
+original `ConversionService` and job classes (`tests/oracle/record_scenarios.sh`,
+`tests/golden/scenarios.json`) and replayed on the port by
+`crates/fc-engine/tests/scenarios.rs`. Each scenario compares the job states,
+the status and error texts, the output path of each job, the order in which jobs
+start and end, the list put on the clipboard, whether a deletion was refused,
+and every file left among inputs, outputs, archive and temporary folder (which
+input it is or what it looks like, and whose write time it carries). Progress
+values, remaining time and window contents are not compared. In the recording:
+
+- a cancel is the job's `CancelCommand`, which the button runs, called by the
+  recorder at a point of the conversion, not a click in the window;
+- where that call throws, the recorder ends its process, as the unhandled
+  exception would end the application; the real window was not run;
+- the CD drive is a stub that names a drive letter;
+- files held open and writes refused are Wine's rendering of Windows share
+  modes, not checked on Windows;
+- 13 of the 66 scenarios depend on chance. The file holds every outcome seen in
+  the recordings (24 runs of each of seven of them; 36 to 136 runs of each of
+  the six `ffmpeg-together` ones, partly on one or two CPUs), and the port has
+  to produce one of them. It does not have to produce them as often: K2's
+  deletion of a finished file did not happen in the port at the recorded sizes
+  (`DECISIONS.md`). The list may still be short of a rare outcome.
 
 Limits of the recordings: the oracle runs the original sources on .NET 8 under
 Wine, while the product runs on .NET Framework 4.8 under Windows. Culture data
@@ -66,16 +90,16 @@ and CD access were not recorded from the original.
 | C01 | Job routing by input extension and output type | fc-core | Golden | `job_routing`, `categories_and_compatibility` | |
 | C02 | FFmpeg arguments for all 14 FFmpeg outputs, hardware modes, custom command | fc-core | Golden | `ffmpeg_command_lines` (710 cases) | See C15 |
 | C03 | FFmpeg progress and error detection | fc-core | Golden, Wine | `ffmpeg_output_parsing`, `line_splitting_handles_bare_carriage_returns`; progress and estimate seen in driven run | |
-| C04 | FFmpeg execution, cancellation, intermediate cleanup | fc-engine | Differential, Wine | audio and video differential cases; `cancelling_ffmpeg_kills_it_and_deletes_the_output`; driven run cancel | |
-| C05 | Image conversion: scale, rotate, clamp, maximum size, quality, per format reading quirks | fc-engine | Differential, Wine | `jpg-*`, `alpha-*`, `x-*-image-*`, `x-scale-*`, `x-rotate-*`, `x-all-operations`; `magick::tests`; `progress_advances_during_image_conversions`, `cancelling_an_image_conversion_kills_magick_and_deletes_the_output` | See C14 for formats without a comparison |
-| C06 | PDF to images, one file per page, 200 dpi times scale | fc-engine | Differential, Wine | `pdf-*`, `x-pdf-*`, `x-long-pdf`, `x-unicode-pdf` (`pdf-Pdf` fails as the original does, K7); `cancelling_between_pdf_pages_deletes_the_written_pages` | |
+| C04 | FFmpeg execution, cancellation, intermediate cleanup | fc-engine | Golden (cancellation), Differential, Wine | audio and video differential cases; `scenarios.rs` `cancel/ffmpeg-*`, `cancel/queued`, `cancel/running-*`, `cancel/one-of-two-running`, `cancel/same-stem-*`, `cancel/gif-image-indexing`: a running job fails as canceled, its output is removed, the input action does not run, a renamed input stays renamed (K4), a queued job cannot be canceled, the queue goes on; `cancelling_ffmpeg_kills_it_and_deletes_the_output`; driven run cancel | Cancelled on the original: MP3 conversions held to real time and the FFmpeg step of a GIF from JPEG. Not cancelled there: video outputs, other audio outputs, unpaced runs. A GIF from video crashes the original (V3), so the port's cancel of it has nothing to compare with. Icon and Office jobs and CD extraction were not canceled on the original |
+| C05 | Image conversion: scale, rotate, clamp, maximum size, quality, per format reading quirks | fc-engine | Differential, Golden (jobs writing one file), Wine | `jpg-*`, `alpha-*`, `x-*-image-*`, `x-scale-*`, `x-rotate-*`, `x-all-operations`; `magick::tests`; `scenarios.rs` `parallel/images-*`, `collision/images-*` (K2, D13), `cancel/gif-image-reading`; `a_shared_image_output_is_written_as_an_unshared_one`, `an_image_output_another_writer_holds_fails_the_job_and_is_kept`, `a_refused_job_deletes_the_output_finished_before_its_cleanup`; `progress_advances_during_image_conversions`, `cancelling_an_image_conversion_kills_magick_and_deletes_the_output` | A plain image conversion was not canceled on the original, only the PNG step of a GIF. Jobs writing one file were recorded for PNG and WebP outputs; the failure text for JPEG, PDF and AVIF was seen in a probe of the original and is not replayed. See C14 for formats without a comparison |
+| C06 | PDF to images, one file per page, 200 dpi times scale | fc-engine | Differential, Golden (cancel), Wine | `pdf-*`, `x-pdf-*`, `x-long-pdf`, `x-unicode-pdf` (`pdf-Pdf` fails as the original does, K7); `scenarios.rs` `cancel/pdf-*`: canceled while the second of four pages is written, no page is left, the input is kept and not deleted or archived, the row keeps the second page's name, the next job runs; `cancelling_between_pdf_pages_deletes_the_written_pages` | Canceling while the document is being read or during a later page was not recorded; multi page PDFs sharing names with another job were not run |
 | C07 | GIF pipeline (PNG intermediate, palette) | fc-engine | Differential, Wine | `mp4-Gif`, `jpg-Gif`, `alpha-Gif`, `gif-*`, `x-gif-*`; engine GIF tests | |
 | C08 | ICO pipeline (power of two, max 256) | fc-engine | Differential | `jpg-Ico`, `alpha-Ico`, `pdf-Ico`, `x-ico-*`, `x-gif-ico`, `x-svg-drawing-Ico` | |
 | C09 | Word, Excel, PowerPoint to PDF and images through COM | fc-windows, fc-engine | Unit; Needs Windows | `office::tests` (call order against a fake object), `office_*` engine tests with a fake system; driven run without Office shows the "must be installed" failure | Needs Windows with Office: no call has reached Office, and there is no recording of the original |
 | C10 | Audio CD track extraction and encoding | fc-windows, fc-engine | Unit; Needs Windows | `cd::tests`, `cd_device::tests`, `audio_cd_*` engine tests with a fake drive; driven run shows the failure for a `.cda` outside a CD drive | Needs a real optical drive |
 | C11 | Input actions: keep, archive (localised folder), delete; `_TEMP` rename | fc-engine | Differential, Wine | `archive`, `delete`, `delete-failed`, `same-path-*`, `x-temp-kept`; driven run created `Archives de conversions` in fr-FR | |
 | C12 | Copy input timestamps to outputs | fc-engine, fc-windows | Differential (last write), Wine | every differential case checks the copied write time; `fc-windows copies_all_three_times_and_keeps_the_content` | Needs Windows: creation times are not kept by this system |
-| C13 | Delete outputs on failure or cancel | fc-engine | Differential, Wine | `broken-*`, `delete-failed`; driven run cancel removed both outputs | |
+| C13 | Delete outputs on failure or cancel | fc-engine | Golden, Differential, Wine | `broken-*`, `delete-failed`; every `cancel/*` and `collision/*` scenario, including a failed job deleting another job's finished file (K1, K2) and being refused while that file is still open; driven run cancel removed both outputs | What the original leaves after it crashes on a GIF cancel depends on the FFmpeg process it leaves running and is not compared. Share modes on real Windows |
 | C14 | 62 advertised input extensions plus `xcf` are readable | fc-engine, packaging | Differential (part), Wine (part) | compared: wav, mp4, gif, jpg, png, pdf, bmp, tga, webp, avif, tif, psd, ico, svg. Converted under Wine without comparison: dds, exr, heic, jfif | Not exercised: arw, cr2, dng, nef, raf, xcf (no sample files; coders are present) and the other audio and video containers (same `ffmpeg.exe` as the original) |
 | C15 | NVIDIA CUDA and AMD AMF encoding | fc-core, fc-engine | Golden (arguments); Needs Windows | `ffmpeg_command_lines` | Needs the GPUs; no hardware encode has run |
 | C16 | Ejection during extraction and a drive that cannot be opened behave as in the original (K12, K13) | fc-windows | Unit, Wine (the original's notification window); Needs Windows | `cd::tests::a_read_error_leaves_a_short_file_and_succeeds`, `cd_device::tests::a_drive_that_cannot_be_opened_is_not_ready`. In `Ripper.dll`, `CDDrive.Open` returns true when `CreateFile` fails, and the window that raises "The CD has been ejected." belongs to the queue thread, which never retrieves messages: run under Wine, the original window got no message while its thread slept and did while it pumped. `LockCD` also blocks the eject button during extraction | Needs a real optical drive: forced or USB removal |
@@ -85,10 +109,10 @@ and CD access were not recorded from the original.
 
 | ID | Behaviour | Crate | Status | Evidence | Not shown |
 |---|---|---|---|---|---|
-| Q01 | All jobs prepared before any starts; start in order | fc-queue | Unit, Wine | `scheduler::all_jobs_are_prepared_first_and_start_in_order_within_the_limit`; multi-file driven runs | The oracle runs jobs one after another, so ordering has no recording |
-| Q02 | Concurrency limit, 0 means half the processors | fc-queue | Unit | `zero_or_less_means_half_the_processors`, the test above | |
-| Q03 | CD extraction blocks other job starts | fc-queue | Unit | `a_job_reading_a_disc_blocks_every_start_until_it_releases_the_drive`, `audio_cd_tracks_are_ripped_one_at_a_time_and_encoded` | Real drive |
-| Q04 | Copy outputs to clipboard after the queue | fc-queue, fc-windows | Unit, Wine | `events_follow_the_queue_and_the_clipboard_is_optional`, `clipboard::tests::round_trips_unicode_and_long_paths`; driven run logged the copy | Needs Windows: pasting in Explorer |
+| Q01 | All jobs prepared before any starts; start in order | fc-queue | Golden, Unit, Wine | `scenarios.rs` `queue/*`, `parallel/*`, `collision/*`, `cancel/*`: order of starts and ends, results and files match the original `ConversionService`, with output names decided before anything runs (`collision/renamed-input-*`); `scheduler::all_jobs_are_prepared_first_and_start_in_order_within_the_limit` | Order is certain only where input lengths or sizes separate the jobs; scenarios that depend on chance accept any recorded outcome. Jobs of different kinds in one batch (audio with images or documents) were not recorded |
+| Q02 | Concurrency limit, 0 means half the processors | fc-queue | Golden, Unit | `queue/limit-two`, `-three`, `-default` (0), `-negative` (-1), `-more-than-jobs` (9) against the original; `zero_or_less_means_half_the_processors` | Recorded on 4 processors only (half is 2); on another count the two default scenarios are skipped. More than 64 processors, processor groups |
+| Q03 | CD extraction blocks other job starts | fc-queue | Golden (scheduling), Unit | `queue/cd-job-blocks-starts`, `queue/cd-job-starts-beside-others`, with one drive taken to be a CD drive on both sides; `a_job_reading_a_disc_blocks_every_start_until_it_releases_the_drive`, `audio_cd_tracks_are_ripped_one_at_a_time_and_encoded` | The recorded jobs are MP3 conversions of files on that drive, not extractions (the original's extraction job is a stub in the recorder). Both programs release the drive just before the job is reported done, so the next job may be seen to start first; that order is not compared. Real drive |
+| Q04 | Copy outputs to clipboard after the queue | fc-queue, fc-windows | Golden (file list), Unit, Wine | every scenario compares the list, which includes the outputs of failed and canceled jobs; `events_follow_the_queue_and_the_clipboard_is_optional`, `clipboard::tests::round_trips_unicode_and_long_paths`; driven run logged the copy | The list is read from the original's log, its clipboard call is a stub. Needs Windows: pasting in Explorer |
 
 ## Application
 
@@ -100,7 +124,7 @@ and CD access were not recorded from the original.
 | A04 | Conversion window: rows, states, progress, estimate, cancel | fc-app | Unit, Wine | `conversion::tests`; driven run | Window pixels are not compared with WPF |
 | A05 | Taskbar progress | fc-app, fc-windows | Unit; Needs Windows | `the_first_failed_or_running_job_colours_the_taskbar` | Wine shows no taskbar button: the `ITaskbarList3` calls have no evidence |
 | A06 | Auto exit with countdown | fc-app | Unit, Wine | `the_countdown_steps_once_a_second`; driven run (countdown in fr-FR, exit 0) | Cancelling the countdown by opening a window is unit only |
-| A07 | Settings window: preset tree, folders, drag and drop, validation, editors, input types, Office warnings | fc-app | Unit, Wine | `preset_tree::tests`, `editor::tests`, `input_types::tests`; driven run (new preset, drag and drop, Delete, Save, import, export, red Office extensions) | New folder, duplicate and validation messages were not driven in the window |
+| A07 | Settings window: preset tree, folders, drag and drop, validation, editors, input types, Office warnings | fc-app | Unit, Wine | `preset_tree::tests`, `editor::tests`, `input_types::tests`; driven run (new preset, drag and drop, Delete, Save, import, export, red Office extensions); driven run of the input type tree: expanded at first, collapsed by the triangle and by Left, `-`, expanded by Right, `+`, `*` on a focused category, expanded again after another preset or output format. Intended differences of this window: V15 to V18 | New folder, duplicate and validation messages were not driven in the window. Expanding again after a preset is dragged was not driven. Up and Down do not move between the rows of the input type tree as in WPF (Tab does), and Right on an expanded category does not move to its first extension |
 | A08 | Settings window: application options and About tab | fc-app | Unit, Wine | `session::tests`, `format::tests`, `change_log_header_joins_the_licence_lines`; driven run | "See change log" and the web links were not clicked |
 | A09 | Diagnostics logs and window, one-day retention | fc-app | Unit, Wine | `diagnostics::tests`; driven run (one tab and file per thread) | |
 | A10 | Update check, change log, download, install on exit | fc-app | Unit, Wine | `upgrade::tests`, `gui::http::tests`; `examples/preview.rs` run downloaded a pretend installer and started it on exit | The real `version.xml` server over TLS and a real MSI upgrade from inside the application |
@@ -131,7 +155,11 @@ and CD access were not recorded from the original.
 
 ## Preserved defects
 
-`DECISIONS.md` lists K1 to K13. K1 was reproduced in a driven run: converting
+`DECISIONS.md` lists K1 to K13. K1 and K2 are replayed by the `collision/*`
+scenarios, one job at a time and several. Jobs for inputs of the same name in
+different folders also share the names of their temporary files (GIF palette,
+intermediate PNG), as the source of the original does; this was neither recorded
+nor run. K1 was reproduced in a driven run: converting
 `a.wav` and `a.flac` to MP3 together leaves neither job's MP3, because the
 failing second job deletes the first job's finished file.
 
@@ -159,3 +187,23 @@ changes:
 | `tools/build-release.sh`, `installer/test/wine_test.py` | 540 files staged; 0 failed checks |
 | `cargo fmt --check`, `cargo clippy -D warnings` (Linux and Windows targets) | clean |
 | `cargo deny check` (Windows targets), `cargo audit` | ok; one advisory for `zbus`, a Linux-only dependency (`RELEASE.md`, Dependency audit) |
+
+### Cancellation, parallel jobs and colliding names
+
+Later again, on the working tree after `5d6bda0`, all on Linux with Wine 9:
+
+| Run | Result |
+|---|---|
+| Two recordings of the original, three runs each (the second all at once with `tests/oracle/record_scenarios.sh 3`; in the first, the seven overlapping write scenarios were recorded separately) | the 53 scenarios that do not depend on chance were identical in all six runs; the second recording showed no new outcome for the 13 that do |
+| Later recordings: the two CD scheduling scenarios (three runs), the six `ffmpeg-together` ones (three runs on one CPU), `-unpaced-delete` again (12 runs unrestricted, 13 on two CPUs) | `-unpaced-delete` showed a third outcome on two CPUs |
+| One more full recording | 104 of its 105 runs gave an outcome already in the file; one `ffmpeg-together-archive` run had the other job win, now added |
+| `-p fc-engine --test scenarios -- --ignored` (Wine) | 105 runs compared, 0 differ: once unrestricted and once on one CPU; the 74 `collision/*` runs twice more on one CPU; the 4 `ffmpeg-together-archive` runs again after the outcome was added |
+| `cargo test --workspace` (Linux) | 165 pass |
+| `cargo test --workspace --target x86_64-pc-windows-gnu` (Wine, Xvfb) | 220 pass, 37 ignored by design; in one earlier run `a_configuration_script_is_obeyed_after_redirections_too` failed with a refused connection to its own local server, and passed on the rerun |
+| `-p fc-engine --test windows -- --ignored` (Wine) | 29 of 29 pass |
+| `tests/differential/run.sh` | 68 identical, 46 equivalent, 2 intended differences |
+| `cargo fmt --check`, `cargo clippy -D warnings` (Linux and Windows targets) | clean |
+
+The replay found one difference in the port, now fixed (D13): two image jobs
+writing one file at the same time both succeeded, where the original fails the
+second. Before the scenarios for that were added, the other 59 all matched.

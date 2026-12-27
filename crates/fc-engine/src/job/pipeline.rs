@@ -314,7 +314,8 @@ impl Job {
         let mut parser = ProgressParser::default();
 
         for pass in passes {
-            // The original starts later passes and kills them at once.
+            // The original starts later passes and kills them at once
+            // (DECISIONS V22).
             if self.shared.is_cancel_requested() {
                 break;
             }
@@ -541,7 +542,7 @@ impl Job {
         ));
         self.shared.set_stage(JobStage::Conversion);
         // A compression that could not be prepared crashes the original; here
-        // its failure becomes the failure of the track.
+        // its failure becomes the failure of the track (DECISIONS V21).
         if compression.start().is_err() {
             return done(&compression);
         }

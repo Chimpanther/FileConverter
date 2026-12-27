@@ -108,7 +108,7 @@ impl SampleContext {
     /// Why a preset's output template is not acceptable.
     pub fn template_error(&self, preset: &ConversionPreset) -> Option<String> {
         let template = preset.output_file_name_template.as_deref();
-        // An invalid date format crashed the original here.
+        // An invalid date format crashed the original here (DECISIONS V17).
         let Some(path) = self.output_path(preset.output_type(), template) else {
             return Some(validation::TEMPLATE_INVALID.to_owned());
         };

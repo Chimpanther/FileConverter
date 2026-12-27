@@ -360,7 +360,7 @@ impl App {
         }
 
         // The original stayed resident without any window here; end once a
-        // pending update check has had its chance to show one.
+        // pending update check has had its chance to show one (DECISIONS V14).
         if !self.navigator.borrow().any_open() && !self.checking_upgrade.get() {
             self.shutdown();
         }

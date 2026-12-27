@@ -25,8 +25,9 @@ fn office_available_in(user: &Key, machine: &Key, app: OfficeApp) -> bool {
             continue;
         };
         match key.get_value("") {
-            // The original crashes on a key without a default value, and the
-            // job fails without looking further.
+            // The original throws on a key without a default value: its job
+            // fails without looking further, and its settings window cannot be
+            // built (DECISIONS V18).
             Err(_) => return false,
             // An empty string moves on to the next hive; any other data counts.
             Ok(value) => {
