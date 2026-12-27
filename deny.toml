@@ -1,0 +1,37 @@
+# cargo-deny policy for the shipped Windows binaries.
+
+[graph]
+targets = ["x86_64-pc-windows-msvc", "x86_64-pc-windows-gnu"]
+
+[advisories]
+version = 2
+# Unmaintained crates are reported for direct dependencies only; known
+# vulnerabilities and yanked releases fail anywhere in the graph.
+unmaintained = "workspace"
+yanked = "deny"
+
+[licenses]
+version = 2
+# The application is GPL-3.0; every licence here is compatible with it.
+allow = [
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "CC0-1.0",
+    "GPL-3.0-only",
+    "GPL-3.0-or-later",
+    "ISC",
+    "MIT",
+    "MPL-2.0",
+    "Unicode-3.0",
+    "Zlib",
+]
+
+[bans]
+multiple-versions = "allow"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
