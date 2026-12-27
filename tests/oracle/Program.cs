@@ -21,7 +21,7 @@ using FileConverter.Services;
 
 using Microsoft.Extensions.DependencyInjection;
 
-internal static class Program
+internal static partial class Program
 {
     private const string EchoVariable = "ORACLE_ECHO_FILE";
 
@@ -62,6 +62,9 @@ internal static class Program
             .BuildServiceProvider());
 
         SimulateInstalledLanguages();
+
+        if (args[0] == "scenarios") { return RecordScenarios(args); }
+        if (args[0] == "scenario") { return RunScenario(args); }
 
         JsonArray cases = JsonNode.Parse(File.ReadAllText(args[0])).AsArray();
         var results = new JsonObject();

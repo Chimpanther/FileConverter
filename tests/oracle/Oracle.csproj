@@ -62,6 +62,9 @@
     <Compile Include="$(Original)/Services/SettingsService.cs" Link="orig/SettingsService.cs" />
     <Compile Include="$(Original)/Services/SettingsService.Migration.cs" Link="orig/SettingsService.Migration.cs" />
     <Compile Include="$(Original)/Services/ISettingsService.cs" Link="orig/ISettingsService.cs" />
+    <Compile Include="$(Original)/Services/ConversionService.cs" Link="orig/ConversionService.cs" />
+    <Compile Include="$(Original)/Services/IConversionService.cs" Link="orig/IConversionService.cs" />
+    <Compile Include="$(Original)/Services/ConversionJobsTerminatedEventArgs.cs" Link="orig/ConversionJobsTerminatedEventArgs.cs" />
     <Compile Include="$(Original)/Properties/Resources.Designer.cs" Link="orig/Resources.Designer.cs" />
     <Compile Include="$(OriginalExt)/FileConverterExtension.cs" Link="ext/FileConverterExtension.cs" />
     <Compile Include="$(OriginalExt)/ConversionPresetReference.cs" Link="ext/ConversionPresetReference.cs" />

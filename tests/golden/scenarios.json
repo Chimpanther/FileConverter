@@ -1,0 +1,6045 @@
+[
+ {
+  "id": "cancel/ffmpeg-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "long.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ]
+  },
+  "order": [
+   "long.wav"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "long.wav": {
+      "content": "input long.wav",
+      "mtime_of": "long.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/ffmpeg-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "long.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ]
+  },
+  "order": [
+   "long.wav"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "long.wav": {
+      "content": "input long.wav",
+      "mtime_of": "long.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/ffmpeg-renamed-input",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "long.mp3": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ]
+  },
+  "order": [
+   "long.mp3"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "long_TEMP.mp3": {
+      "content": "input long.mp3",
+      "mtime_of": "long.mp3"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/pdf-png-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "four.pdf": "fixture:four-pages.pdf"
+  },
+  "order": [
+   "four.pdf"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "second-page"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\four (2).png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\four.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "four.pdf": {
+      "content": "input four.pdf",
+      "mtime_of": "four.pdf"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/pdf-jpg-archive",
+  "output_type": "Jpg",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "four.pdf": "fixture:four-pages.pdf"
+  },
+  "order": [
+   "four.pdf"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "second-page"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\four (2).jpg"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\four.jpg"
+    ],
+    "delete_refused": false,
+    "files": {
+     "four.pdf": {
+      "content": "input four.pdf",
+      "mtime_of": "four.pdf"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/pdf-png-keep-second-job",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 1,
+  "files": {
+   "four.pdf": "fixture:four-pages.pdf",
+   "small.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=64x48:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "four.pdf",
+   "small.bmp"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "second-page"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\four (2).png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\small.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\four.png",
+     "%ROOT%\\small.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "four.pdf": {
+      "content": "input four.pdf",
+      "mtime_of": "four.pdf"
+     },
+     "small.bmp": {
+      "content": "input small.bmp",
+      "mtime_of": "small.bmp"
+     },
+     "small.png": {
+      "content": "png 64x48",
+      "mtime_of": "small.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/gif-video",
+  "output_type": "Gif",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "clip.mp4": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=480x270:rate=25:duration=12",
+    "-c:v",
+    "mpeg4",
+    "-q:v",
+    "5"
+   ]
+  },
+  "order": [
+   "clip.mp4"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "indexing"
+   }
+  ],
+  "racy": false,
+  "crashes": true,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "crashed": "NullReferenceException",
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "threw": "NullReferenceException"
+     }
+    ],
+    "state_at_crash": "Failed",
+    "error_at_crash": "Canceled."
+   }
+  ]
+ },
+ {
+  "id": "cancel/gif-image-reading",
+  "output_type": "Gif",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "big.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=6000x6000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "big.jpg"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "reading-image"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_Gif",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\big.gif"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\big.gif"
+    ],
+    "delete_refused": false,
+    "files": {
+     "big.jpg": {
+      "content": "input big.jpg",
+      "mtime_of": "big.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/gif-image-indexing",
+  "output_type": "Gif",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "big.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=6000x6000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "big.jpg"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "indexing"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_Gif",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\big.gif"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\big.gif"
+    ],
+    "delete_refused": false,
+    "files": {
+     "%TEMP%\\big.gif.png": {
+      "content": "png 6000x6000",
+      "mtime_of": "big.jpg"
+     },
+     "big.jpg": {
+      "content": "input big.jpg",
+      "mtime_of": "big.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/queued",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "first.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "second.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "first.wav",
+   "second.wav"
+  ],
+  "cancel": [
+   {
+    "job": 1,
+    "when": "queued"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\first.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\second.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 1,
+      "button": false,
+      "state_after": "Ready"
+     }
+    ],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\first.mp3",
+     "%ROOT%\\second.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "first.mp3": {
+      "content": "fnv acf9538c67339144",
+      "mtime_of": "first.wav"
+     },
+     "second.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "second.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/running-with-queued-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "long.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ],
+   "short.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "long.wav",
+   "short.wav"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\short.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3",
+     "%ROOT%\\short.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "long.wav": {
+      "content": "input long.wav",
+      "mtime_of": "long.wav"
+     },
+     "short.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "short.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/running-with-queued-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "long.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ],
+   "short.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "long.wav",
+   "short.wav"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\short.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3",
+     "%ROOT%\\short.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\short.wav": {
+      "content": "input short.wav",
+      "mtime_of": "short.wav"
+     },
+     "long.wav": {
+      "content": "input long.wav",
+      "mtime_of": "long.wav"
+     },
+     "short.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "short.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/one-of-two-running",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "long.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ],
+   "other.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=3"
+   ]
+  },
+  "order": [
+   "long.wav",
+   "other.wav"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\long.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\other.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\long.mp3",
+     "%ROOT%\\other.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "long.wav": {
+      "content": "input long.wav",
+      "mtime_of": "long.wav"
+     },
+     "other.mp3": {
+      "content": "fnv 1722d04f2c13b0f6",
+      "mtime_of": "other.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/same-stem-first-c1",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "failed 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "cancel/same-stem-first-c2",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=8"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [
+   {
+    "job": 0,
+    "when": "converting"
+   }
+  ],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "Canceled.",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "failed 0"
+    ],
+    "cancel": [
+     {
+      "job": 0,
+      "button": true,
+      "state_after": "Failed"
+     }
+    ],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/distinct-keep",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ],
+   "b.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 7ee0ac1ae0656c43",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.flac": {
+      "content": "input b.flac",
+      "mtime_of": "b.flac"
+     },
+     "b.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "b.flac"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/images-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "big.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "small.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "big.jpg",
+   "small.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\big.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\small.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\big.png",
+     "%ROOT%\\small.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "big.jpg": {
+      "content": "input big.jpg",
+      "mtime_of": "big.jpg"
+     },
+     "big.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "big.jpg"
+     },
+     "small.bmp": {
+      "content": "input small.bmp",
+      "mtime_of": "small.bmp"
+     },
+     "small.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "small.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/distinct-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ],
+   "b.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 7ee0ac1ae0656c43",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "b.flac"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/images-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "big.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "small.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "big.jpg",
+   "small.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\big.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\small.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\big.png",
+     "%ROOT%\\small.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "big.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "big.jpg"
+     },
+     "small.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "small.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/distinct-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ],
+   "b.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "Conversion Archives\\b.flac": {
+      "content": "input b.flac",
+      "mtime_of": "b.flac"
+     },
+     "a.mp3": {
+      "content": "fnv 7ee0ac1ae0656c43",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "b.flac"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "parallel/images-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "big.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "small.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "big.jpg",
+   "small.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\big.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\small.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\big.png",
+     "%ROOT%\\small.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\big.jpg": {
+      "content": "input big.jpg",
+      "mtime_of": "big.jpg"
+     },
+     "Conversion Archives\\small.bmp": {
+      "content": "input small.bmp",
+      "mtime_of": "small.bmp"
+     },
+     "big.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "big.jpg"
+     },
+     "small.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "small.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/limit-two",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=6"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "c.wav",
+   "d.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\d.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "done 2",
+     "start 3",
+     "done 3",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3",
+     "%ROOT%\\d.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 66fc33baca95ac81",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 513758ce28dddfd4",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     },
+     "d.mp3": {
+      "content": "fnv 86afc4470e0ea241",
+      "mtime_of": "d.wav"
+     },
+     "d.wav": {
+      "content": "input d.wav",
+      "mtime_of": "d.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/limit-three",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 3,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=6"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "c.wav",
+   "d.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\d.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "start 2",
+     "done 1",
+     "start 3",
+     "done 2",
+     "done 3",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3",
+     "%ROOT%\\d.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 66fc33baca95ac81",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 513758ce28dddfd4",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     },
+     "d.mp3": {
+      "content": "fnv 86afc4470e0ea241",
+      "mtime_of": "d.wav"
+     },
+     "d.wav": {
+      "content": "input d.wav",
+      "mtime_of": "d.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/limit-default",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 0,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=6"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "c.wav",
+   "d.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\d.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "done 2",
+     "start 3",
+     "done 3",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3",
+     "%ROOT%\\d.mp3"
+    ],
+    "delete_refused": false,
+    "processors": 4,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 66fc33baca95ac81",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 513758ce28dddfd4",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     },
+     "d.mp3": {
+      "content": "fnv 86afc4470e0ea241",
+      "mtime_of": "d.wav"
+     },
+     "d.wav": {
+      "content": "input d.wav",
+      "mtime_of": "d.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/limit-negative",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": -1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=6"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "c.wav",
+   "d.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\d.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "done 2",
+     "start 3",
+     "done 3",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3",
+     "%ROOT%\\d.mp3"
+    ],
+    "delete_refused": false,
+    "processors": 4,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 66fc33baca95ac81",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 513758ce28dddfd4",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     },
+     "d.mp3": {
+      "content": "fnv 86afc4470e0ea241",
+      "mtime_of": "d.wav"
+     },
+     "d.wav": {
+      "content": "input d.wav",
+      "mtime_of": "d.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/limit-more-than-jobs",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 9,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=6"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "c.wav",
+   "d.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\d.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "start 2",
+     "start 3",
+     "done 1",
+     "done 2",
+     "done 3",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3",
+     "%ROOT%\\d.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.mp3": {
+      "content": "fnv 66fc33baca95ac81",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv 513758ce28dddfd4",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     },
+     "d.mp3": {
+      "content": "fnv 86afc4470e0ea241",
+      "mtime_of": "d.wav"
+     },
+     "d.wav": {
+      "content": "input d.wav",
+      "mtime_of": "d.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/cd-job-blocks-starts",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 3,
+  "files": {
+   "disc/d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=1.5"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=0.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1.5"
+   ]
+  },
+  "order": [
+   "disc/d.wav",
+   "b.wav",
+   "c.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%DISC%\\d.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "start 2",
+     "done 1",
+     "done 2"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%DISC%\\d.mp3",
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\c.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "%DISC%\\d.mp3": {
+      "content": "fnv bc7ac8ff41488f8a",
+      "mtime_of": "disc/d.wav"
+     },
+     "%DISC%\\d.wav": {
+      "content": "input disc/d.wav",
+      "mtime_of": "disc/d.wav"
+     },
+     "b.mp3": {
+      "content": "fnv c04695f790e3ef8b",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "c.mp3": {
+      "content": "fnv 56e493b2dab06c1a",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "queue/cd-job-starts-beside-others",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 3,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=4"
+   ],
+   "disc/d.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=1.5"
+   ],
+   "c.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=0.5"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "disc/d.wav",
+   "c.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%DISC%\\d.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\c.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "done 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%DISC%\\d.mp3",
+     "%ROOT%\\c.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "%DISC%\\d.mp3": {
+      "content": "fnv ef39f5883f3d068b",
+      "mtime_of": "disc/d.wav"
+     },
+     "%DISC%\\d.wav": {
+      "content": "input disc/d.wav",
+      "mtime_of": "disc/d.wav"
+     },
+     "a.mp3": {
+      "content": "fnv 5ddb8c6e3ec2d84a",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "c.mp3": {
+      "content": "fnv ce2997d3552a4a02",
+      "mtime_of": "c.wav"
+     },
+     "c.wav": {
+      "content": "input c.wav",
+      "mtime_of": "c.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-one-at-a-time-keep",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-while-writing-keep",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=4"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=0.5"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv 5ddb8c6e3ec2d84a",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv c04695f790e3ef8b",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-after-writing-keep",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "b.wav",
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv c51b74417536218f",
+      "mtime_of": "b.wav"
+     },
+     "b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-keep",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 36,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv acf9538c67339144",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-unpaced-keep",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 36,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv a776baa7febe540e",
+      "mtime_of": "a.wav"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-one-at-a-time-delete",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-while-writing-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=4"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=0.5"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv 5ddb8c6e3ec2d84a",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv c04695f790e3ef8b",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-after-writing-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "b.wav",
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "b.mp3": {
+      "content": "fnv c51b74417536218f",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-delete",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 36,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv acf9538c67339144",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-unpaced-delete",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 136,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv a776baa7febe540e",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-one-at-a-time-archive",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-while-writing-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=4"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=0.5"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "b.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3",
+     "%ROOT%\\b.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "Conversion Archives\\b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv 5ddb8c6e3ec2d84a",
+      "mtime_of": "a.wav"
+     },
+     "b.mp3": {
+      "content": "fnv c04695f790e3ef8b",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-after-writing-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=0.5"
+   ],
+   "b.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=660:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "b.wav",
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\b.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "start 2",
+     "failed 2",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\b.mp3",
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "Conversion Archives\\b.wav": {
+      "content": "input b.wav",
+      "mtime_of": "b.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "b.mp3": {
+      "content": "fnv c51b74417536218f",
+      "mtime_of": "b.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-archive",
+  "output_type": "Mp3",
+  "settings": {
+   "EnableFFMPEGCustomCommand": "True",
+   "FFMPEGCustomCommand": "-af arealtime"
+  },
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 40,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv 55bb9d26009055a3",
+      "mtime_of": "a.flac"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv acf9538c67339144",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/ffmpeg-together-unpaced-archive",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=3"
+   ],
+   "a.flac": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.flac"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 36,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a.flac": {
+      "content": "input a.flac",
+      "mtime_of": "a.flac"
+     },
+     "a.mp3": {
+      "content": "fnv a776baa7febe540e",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/renamed-input-delete",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.mp3": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ],
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.mp3",
+   "a.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/renamed-input-last-delete",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ],
+   "a.mp3": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.mp3"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a (2).mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a (2).mp3",
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a (2).mp3": {
+      "content": "fnv cfcf2adf2ce990a2",
+      "mtime_of": "a.wav"
+     },
+     "a.mp3": {
+      "content": "fnv d85b2a1f29df04f5",
+      "mtime_of": "a.mp3"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/renamed-input-archive",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "a.mp3": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ],
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ]
+  },
+  "order": [
+   "a.mp3",
+   "a.wav"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "File '%ROOT%\\a.mp3' already exists. Exiting.",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "failed 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.mp3": {
+      "content": "input a.mp3",
+      "mtime_of": "a.mp3"
+     },
+     "a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/renamed-input-last-archive",
+  "output_type": "Mp3",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "a.wav": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=880:duration=1"
+   ],
+   "a.mp3": [
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:duration=2"
+   ]
+  },
+  "order": [
+   "a.wav",
+   "a.mp3"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a (2).mp3"
+     },
+     {
+      "job": "ConversionJob_FFMPEG",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.mp3"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a (2).mp3",
+     "%ROOT%\\a.mp3"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.mp3": {
+      "content": "input a.mp3",
+      "mtime_of": "a.mp3"
+     },
+     "Conversion Archives\\a.wav": {
+      "content": "input a.wav",
+      "mtime_of": "a.wav"
+     },
+     "a (2).mp3": {
+      "content": "fnv cfcf2adf2ce990a2",
+      "mtime_of": "a.wav"
+     },
+     "a.mp3": {
+      "content": "fnv d85b2a1f29df04f5",
+      "mtime_of": "a.mp3"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c1-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 1,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c1-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 1,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c2-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c2-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c1-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c1-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 1,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c2-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c2-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c1-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "Conversion Archives\\a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c1-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 1,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "done 0",
+     "start 1",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "Conversion Archives\\a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-c2-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 1500x1500",
+      "mtime_of": "a.bmp"
+     }
+    }
+   },
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "Conversion Archives\\a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-small-first-c2-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=1500x1500:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.jpg"
+  ],
+  "cancel": [],
+  "racy": true,
+  "crashes": false,
+  "repeat": 4,
+  "samples": 24,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "done 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": true,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": false,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "Conversion Archives\\a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 4000x4000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-later-fails-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-earlier-fails-keep",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-later-fails-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-earlier-fails-delete",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "Delete",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-later-fails-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.jpg"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-earlier-fails-archive",
+  "output_type": "Png",
+  "settings": {},
+  "post_action": "MoveInArchiveFolder",
+  "concurrency": 2,
+  "files": {
+   "a.jpg": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "WriteBlob Failed `%ROOT%\\a.png' @ error/png.c/MagickPNGError/1305",
+      "output": "%ROOT%\\a.png"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.png"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 0",
+     "done 1"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.png"
+    ],
+    "delete_refused": true,
+    "files": {
+     "Conversion Archives\\a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.jpg": {
+      "content": "input a.jpg",
+      "mtime_of": "a.jpg"
+     },
+     "a.png": {
+      "content": "png 3000x3000",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "collision/images-overlap-webp-output",
+  "output_type": "Webp",
+  "settings": {},
+  "post_action": "None",
+  "concurrency": 2,
+  "files": {
+   "a.bmp": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=3000x3000:rate=1",
+    "-frames:v",
+    "1"
+   ],
+   "a.png": [
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=4000x4000:rate=1",
+    "-frames:v",
+    "1"
+   ]
+  },
+  "order": [
+   "a.bmp",
+   "a.png"
+  ],
+  "cancel": [],
+  "racy": false,
+  "crashes": false,
+  "repeat": 1,
+  "samples": 3,
+  "observed": [
+   {
+    "jobs": [
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Done",
+      "status": "Done",
+      "error": "",
+      "output": "%ROOT%\\a.webp"
+     },
+     {
+      "job": "ConversionJob_ImageMagick",
+      "state": "Failed",
+      "status": "Failed",
+      "error": "unable to open image '%ROOT%\\a.webp': Permission denied @ error/blob.c/OpenBlob/3596",
+      "output": "%ROOT%\\a.webp"
+     }
+    ],
+    "events": [
+     "start 0",
+     "start 1",
+     "failed 1",
+     "done 0"
+    ],
+    "cancel": [],
+    "all_succeeded": false,
+    "clipboard": [
+     "%ROOT%\\a.webp"
+    ],
+    "delete_refused": true,
+    "files": {
+     "a.bmp": {
+      "content": "input a.bmp",
+      "mtime_of": "a.bmp"
+     },
+     "a.png": {
+      "content": "input a.png",
+      "mtime_of": "a.png"
+     },
+     "a.webp": {
+      "content": "webp 3000x3000",
+      "mtime_of": "a.bmp"
+     }
+    }
+   }
+  ]
+ }
+]
