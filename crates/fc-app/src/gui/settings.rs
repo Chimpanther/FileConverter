@@ -17,7 +17,7 @@ use slint::{CloseRequestResponse, ComponentHandle as _, Timer, VecModel};
 use super::{App, ui, widgets, with_app};
 use crate::editor::{self, Field, FieldId, OUTPUT_CHOICES, Step};
 use crate::format::NumberStyle;
-use crate::input_types::{self, CheckState, Group};
+use crate::input_types::{self, CheckState, Expansion};
 use crate::navigation::Page;
 use crate::preset_tree::{DropPosition, NodeId, PresetTree, SampleContext, page_target};
 use crate::session::{CONCURRENCY_RANGE, EXIT_DELAY_STEPS, SettingsSession};
@@ -41,12 +41,6 @@ const PAGES: [&str; 9] = [
     "https://file-converter.io?from=about",
 ];
 
-/// What a row of the input type list stands for.
-enum InputTarget {
-    Category(Group),
-    Extension(&'static str),
-}
-
 /// A dragged node and where it would land.
 #[derive(Clone, Copy)]
 struct Drag {
@@ -63,7 +57,9 @@ struct View {
     inputs: Rc<VecModel<ui::InputRow>>,
     /// The option rows on screen, to leave unchanged ones alone.
     shown_fields: RefCell<Vec<Field>>,
-    input_targets: RefCell<Vec<InputTarget>>,
+    /// What the rows of the input type tree stand for.
+    input_rows: RefCell<Vec<input_types::Row>>,
+    expansion: RefCell<Expansion<NodeId>>,
     drag: Cell<Option<Drag>>,
     unavailable_office: [Option<OfficeApp>; 3],
 }
@@ -140,7 +136,7 @@ fn texts(strings: &Strings) -> ui::SettingsText {
 }
 
 pub fn open(app: &Rc<App>) -> Result<(), slint::PlatformError> {
-    // Without settings the original crashed here.
+    // Without settings the original crashed here (DECISIONS V15).
     if !app.ensure_settings() {
         app.error(english::CANT_LOAD_SETTINGS, Some(0x04));
         app.shutdown();
@@ -183,7 +179,8 @@ pub fn open(app: &Rc<App>) -> Result<(), slint::PlatformError> {
         fields: Rc::default(),
         inputs: Rc::default(),
         shown_fields: RefCell::default(),
-        input_targets: RefCell::default(),
+        input_rows: RefCell::default(),
+        expansion: RefCell::default(),
         drag: Cell::new(None),
         unavailable_office: [
             unavailable(OfficeApp::Word),
@@ -325,6 +322,9 @@ fn connect(window: &ui::SettingsWindow) {
         edit_preset(|preset| preset.output_file_name_template = Some(value.into()));
     });
     window.on_input_clicked(|index| with_app(|app| input_clicked(app, index)));
+    window.on_input_expanded(|index, expanded| {
+        with_app(|app| input_expanded(app, index, expanded));
+    });
     window.on_action_chosen(|index| {
         let action = usize::try_from(index)
             .ok()
@@ -523,6 +523,9 @@ fn tree_released(app: &Rc<App>) {
     else {
         return;
     };
+    // The original's tree loses the moved node's selection for a moment,
+    // which builds the input type tree anew.
+    view.0.expansion.borrow_mut().expand_all();
     edit(|_, session, samples| session.drop_node(source, target, position, samples));
     reveal_selection(app);
 }
@@ -670,7 +673,7 @@ fn import(app: &Rc<App>) {
     }
     remember_folder(app, &path);
     let default_name = app.strings().get(Key::DefaultPresetName);
-    // A broken file was an unhandled exception in the original.
+    // A broken file was an unhandled exception in the original (DECISIONS V16).
     match fc_settings::import_presets(&path, default_name) {
         Ok(presets) => edit(|_, session, samples| session.import(presets, samples)),
         Err(error) => app.error(&chain(&error), None),
@@ -701,16 +704,36 @@ fn input_clicked(app: &Rc<App>, index: i32) {
         return;
     };
     edit_preset(|preset| {
-        let targets = view.0.input_targets.borrow();
-        match usize::try_from(index).ok().and_then(|i| targets.get(i)) {
-            Some(InputTarget::Category(group)) => input_types::toggle_category(preset, group),
-            Some(InputTarget::Extension(extension)) => {
+        let rows = view.0.input_rows.borrow();
+        match usize::try_from(index).ok().and_then(|i| rows.get(i)) {
+            Some(input_types::Row::Category(group)) => {
+                input_types::toggle_category(preset, group);
+            }
+            Some(input_types::Row::Extension(extension)) => {
                 let checked = !input_types::is_checked(preset, extension);
                 input_types::set_checked(preset, extension, checked);
             }
             None => {}
         }
     });
+}
+
+fn input_expanded(app: &App, index: i32, expanded: bool) {
+    let Some(view) = view(app) else {
+        return;
+    };
+    let category = match usize::try_from(index)
+        .ok()
+        .and_then(|i| view.0.input_rows.borrow().get(i).cloned())
+    {
+        Some(input_types::Row::Category(group)) => group.category,
+        _ => return,
+    };
+    view.0
+        .expansion
+        .borrow_mut()
+        .set_expanded(category, expanded);
+    refresh(app);
 }
 
 fn save(app: &Rc<App>) {
@@ -926,10 +949,16 @@ fn refresh_tree(view: &View, session: &SettingsSession) {
 
 fn refresh_preset(app: &App, view: &View, session: &SettingsSession, samples: &SampleContext) {
     let window = &view.window;
-    let Some(preset) = session.selected_preset() else {
+    let preset = session.selected_preset();
+    view.expansion.borrow_mut().show(
+        session
+            .selected()
+            .zip(preset.map(fc_core::ConversionPreset::output_type)),
+    );
+    let Some(preset) = preset else {
         set_fields(view, Vec::new());
         view.inputs.set_vec(Vec::new());
-        view.input_targets.borrow_mut().clear();
+        view.input_rows.borrow_mut().clear();
         return;
     };
     let strings = app.strings();
@@ -1001,32 +1030,30 @@ fn refresh_inputs(view: &View, strings: &Strings, preset: &fc_core::ConversionPr
             })
             .into()
     };
-    let mut rows = Vec::new();
-    let mut targets = Vec::new();
-    for group in input_types::groups(preset.output_type()) {
-        rows.push(ui::InputRow {
+    let expansion = view.expansion.borrow();
+    let shown = input_types::rows(preset.output_type(), &expansion);
+    let data = shown.iter().map(|row| match row {
+        input_types::Row::Category(group) => ui::InputRow {
             category: true,
             label: strings.category(group.category).into(),
-            state: match input_types::category_state(preset, &group) {
+            state: match input_types::category_state(preset, group) {
                 CheckState::Unchecked => 0,
                 CheckState::Checked => 1,
                 CheckState::Mixed => 2,
             },
             warning: slint::SharedString::default(),
-        });
-        targets.push(InputTarget::Category(group.clone()));
-        for &extension in &group.extensions {
-            rows.push(ui::InputRow {
-                category: false,
-                label: extension.into(),
-                state: i32::from(input_types::is_checked(preset, extension)),
-                warning: warning(extension),
-            });
-            targets.push(InputTarget::Extension(extension));
-        }
-    }
-    widgets::update(&view.inputs, rows);
-    *view.input_targets.borrow_mut() = targets;
+            expanded: expansion.is_expanded(group.category),
+        },
+        &input_types::Row::Extension(extension) => ui::InputRow {
+            category: false,
+            label: extension.into(),
+            state: i32::from(input_types::is_checked(preset, extension)),
+            warning: warning(extension),
+            expanded: false,
+        },
+    });
+    widgets::update(&view.inputs, data.collect());
+    *view.input_rows.borrow_mut() = shown;
 }
 
 fn refresh_options(app: &App, view: &View, session: &SettingsSession) {

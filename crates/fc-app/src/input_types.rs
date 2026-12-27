@@ -36,6 +36,74 @@ pub fn groups(output: OutputType) -> Vec<Group> {
     groups
 }
 
+/// Which categories of the tree are collapsed.
+///
+/// All of them start expanded (the `TreeViewItem` style of
+/// `SettingsWindow.xaml`). The original builds the items anew, expanded again,
+/// whenever another node is selected or the output type of the preset changes:
+/// `SettingsViewModel` then returns a new `InputCategories` sequence.
+#[derive(Debug, Clone)]
+pub struct Expansion<N> {
+    shown: Option<(N, OutputType)>,
+    collapsed: Vec<InputCategory>,
+}
+
+impl<N> Default for Expansion<N> {
+    fn default() -> Self {
+        Self {
+            shown: None,
+            collapsed: Vec::new(),
+        }
+    }
+}
+
+impl<N: PartialEq> Expansion<N> {
+    /// Call before drawing, with the preset on show and its output type.
+    pub fn show(&mut self, preset: Option<(N, OutputType)>) {
+        if self.shown != preset {
+            self.shown = preset;
+            self.expand_all();
+        }
+    }
+
+    pub fn expand_all(&mut self) {
+        self.collapsed.clear();
+    }
+
+    pub fn is_expanded(&self, category: InputCategory) -> bool {
+        !self.collapsed.contains(&category)
+    }
+
+    pub fn set_expanded(&mut self, category: InputCategory, expanded: bool) {
+        self.collapsed.retain(|&other| other != category);
+        if !expanded {
+            self.collapsed.push(category);
+        }
+    }
+}
+
+/// A visible row of the tree.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum Row {
+    Category(Group),
+    Extension(&'static str),
+}
+
+/// The rows of [`groups`], without the extensions of collapsed categories.
+pub fn rows<N: PartialEq>(output: OutputType, expansion: &Expansion<N>) -> Vec<Row> {
+    let mut rows = Vec::new();
+    for group in groups(output) {
+        let extensions = if expansion.is_expanded(group.category) {
+            group.extensions.clone()
+        } else {
+            Vec::new()
+        };
+        rows.push(Row::Category(group));
+        rows.extend(extensions.into_iter().map(Row::Extension));
+    }
+    rows
+}
+
 pub fn is_checked(preset: &ConversionPreset, extension: &str) -> bool {
     preset.input_types.iter().any(|input| input == extension)
 }
@@ -100,6 +168,62 @@ mod tests {
                 .iter()
                 .all(|group| !group.extensions.contains(&"xcf"))
         );
+    }
+
+    fn count<N: PartialEq>(output: OutputType, expansion: &Expansion<N>) -> usize {
+        rows(output, expansion).len()
+    }
+
+    #[test]
+    fn categories_start_expanded_and_collapse_one_by_one() {
+        let mut expansion = Expansion::default();
+        expansion.show(Some((1, OutputType::Mp3)));
+        // Two categories with 17 and 13 extensions.
+        assert_eq!(count(OutputType::Mp3, &expansion), 32);
+
+        expansion.set_expanded(InputCategory::Video, false);
+        expansion.set_expanded(InputCategory::Video, false);
+        assert!(!expansion.is_expanded(InputCategory::Video));
+        let shown = rows(OutputType::Mp3, &expansion);
+        assert_eq!(shown.len(), 15);
+        assert!(matches!(&shown[0], Row::Category(g) if g.category == InputCategory::Video));
+        // The collapsed category still stands for all of its extensions.
+        assert!(matches!(&shown[0], Row::Category(g) if g.extensions.len() == 17));
+        assert!(matches!(&shown[1], Row::Category(g) if g.category == InputCategory::Audio));
+
+        expansion.set_expanded(InputCategory::Video, true);
+        assert_eq!(count(OutputType::Mp3, &expansion), 32);
+    }
+
+    #[test]
+    fn another_preset_or_output_type_expands_everything_again() {
+        let mut expansion = Expansion::default();
+        let collapse = |expansion: &mut Expansion<i32>| {
+            expansion.set_expanded(InputCategory::Audio, false);
+        };
+
+        expansion.show(Some((1, OutputType::Mp3)));
+        collapse(&mut expansion);
+        // Redrawing the same preset keeps the state, as ticking a box does.
+        expansion.show(Some((1, OutputType::Mp3)));
+        assert!(!expansion.is_expanded(InputCategory::Audio));
+
+        expansion.show(Some((2, OutputType::Mp3)));
+        assert!(expansion.is_expanded(InputCategory::Audio));
+
+        collapse(&mut expansion);
+        expansion.show(Some((2, OutputType::Wav)));
+        assert!(expansion.is_expanded(InputCategory::Audio));
+
+        // A folder, or nothing, in between.
+        collapse(&mut expansion);
+        expansion.show(None);
+        expansion.show(Some((2, OutputType::Wav)));
+        assert!(expansion.is_expanded(InputCategory::Audio));
+
+        collapse(&mut expansion);
+        expansion.expand_all();
+        assert!(expansion.is_expanded(InputCategory::Audio));
     }
 
     #[test]

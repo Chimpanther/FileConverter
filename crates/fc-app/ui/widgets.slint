@@ -176,6 +176,12 @@ export component Check inherits Rectangle {
     in property <bool> enabled: true;
     in property <color> text-color: black;
     callback clicked;
+    // Keys other than Space, for a box that is also a tree item.
+    callback other-key(KeyEvent) -> EventResult;
+
+    public function take-focus() {
+        focus.focus();
+    }
 
     min-width: row.min-width;
     min-height: 20px;
@@ -195,7 +201,7 @@ export component Check inherits Rectangle {
                 root.clicked();
                 return accept;
             }
-            reject
+            root.other-key(event)
         }
     }
     if focus.has-focus: Rectangle {

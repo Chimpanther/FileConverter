@@ -96,6 +96,8 @@ export struct InputRow {
     // 0 unchecked, 1 checked, 2 mixed.
     state: int,
     warning: string,
+    // Of a category.
+    expanded: bool,
 }
 
 component ConditionalLabel inherits Text {
@@ -514,6 +516,8 @@ export component SettingsWindow inherits Window {
 
     in property <[InputRow]> inputs;
     callback input-clicked(int);
+    // A category is to be expanded or collapsed.
+    callback input-expanded(int, bool);
     in property <[DropItem]> actions;
     in property <int> action-current;
     in property <string> action-text;
@@ -798,15 +802,51 @@ export component SettingsWindow inherits Window {
                                                     alignment: start;
                                                     for row[index] in root.inputs: HorizontalLayout {
                                                         height: 24px;
-                                                        padding-left: row.category ? 6px : 25px;
+                                                        // As a WPF tree item: 19px for
+                                                        // the expander, and per level.
+                                                        padding-left: row.category ? 0px : 38px;
                                                         alignment: start;
-                                                        Check {
+                                                        if row.category: Rectangle {
+                                                            width: 19px;
+                                                            Path {
+                                                                x: 6px;
+                                                                y: (parent.height - self.height) / 2;
+                                                                width: 8px;
+                                                                height: 8px;
+                                                                viewbox-width: 8;
+                                                                viewbox-height: 8;
+                                                                commands: row.expanded ? "M 7 1 L 7 7 L 1 7 Z" : "M 2 0 L 6 4 L 2 8 Z";
+                                                                fill: Theme.light-foreground;
+                                                            }
+                                                            TouchArea {
+                                                                clicked => {
+                                                                    box.take-focus();
+                                                                    root.input-expanded(index, !row.expanded);
+                                                                }
+                                                            }
+                                                        }
+                                                        box := Check {
                                                             text: row.label;
                                                             checked: row.state == 1;
                                                             mixed: row.state == 2;
                                                             text-color: row.warning == "" ? black : #ff4100;
                                                             tip: row.warning;
                                                             clicked => { root.input-clicked(index); }
+                                                            // The keys of a WPF tree item.
+                                                            other-key(event) => {
+                                                                if (!row.category || event.modifiers.control) {
+                                                                    return reject;
+                                                                }
+                                                                if (event.text == Key.LeftArrow || event.text == "-") {
+                                                                    root.input-expanded(index, false);
+                                                                    return accept;
+                                                                }
+                                                                if (event.text == Key.RightArrow || event.text == "+" || event.text == "*") {
+                                                                    root.input-expanded(index, true);
+                                                                    return accept;
+                                                                }
+                                                                reject
+                                                            }
                                                         }
                                                     }
                                                 }
