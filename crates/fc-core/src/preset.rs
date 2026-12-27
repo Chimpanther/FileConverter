@@ -123,6 +123,9 @@ named_enum!(
     }
 );
 
+/// Setting keys and their default values.
+type Defaults = &'static [(&'static str, &'static str)];
+
 /// Ordered key/value settings. Order is preserved because it is written back to
 /// the user's XML file.
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
@@ -147,7 +150,7 @@ impl ConversionSettings {
             (IMAGE_MAXIMUM_SIZE, "0"),
         ];
 
-        let (head, tail): (&[(&str, &str)], &[(&str, &str)]) = match output {
+        let (head, tail): (Defaults, Defaults) = match output {
             O::Aac => (
                 &[(AUDIO_BITRATE, "128"), (AUDIO_CHANNEL_COUNT, "0")],
                 &CUSTOM,

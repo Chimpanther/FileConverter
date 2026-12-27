@@ -59,11 +59,7 @@ impl Settings {
     /// Normalisation applied after reading a settings file.
     pub fn finish_load(&mut self, ui_culture: &str, supported_cultures: &[&str]) {
         // Written this way so that NaN survives, as with .NET Math.Min/Max.
-        if self.exit_delay_seconds > 10.0 {
-            self.exit_delay_seconds = 10.0;
-        } else if self.exit_delay_seconds < 0.0 {
-            self.exit_delay_seconds = 0.0;
-        }
+        self.exit_delay_seconds = self.exit_delay_seconds.clamp(0.0, 10.0);
 
         for preset in &mut self.presets {
             preset.normalize_input_types();
