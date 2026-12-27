@@ -17,7 +17,7 @@ been linked. Do not publish a build before the checks under
 | `stage/` | those files, laid out as installed |
 
 The output directory is `<cargo target dir>/package/<triple>` unless `--out`
-names another. The MSI is about 123 MiB; the published 2.2.0 MSI is 58 MiB.
+names another. The MSI is about 119 MiB; the published 2.2.0 MSI is 58 MiB.
 The growth is mostly the ImageMagick tool and its libraries in place of one
 .NET assembly, and wixl only offers MSZIP compression.
 

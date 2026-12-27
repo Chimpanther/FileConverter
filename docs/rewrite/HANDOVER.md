@@ -15,7 +15,9 @@ until the owner approves their removal.
 1. The Windows checks: `PARITY.md` (column "Not shown") and "Needs real Windows"
    in `RELEASE.md`. Start with install and upgrade from the published 2.2.0, the
    Explorer menu (including Windows 11), Office conversion and CD extraction.
-2. Image conversion speed on Windows. See `BENCHMARKS.md`.
+2. Image conversion speed. Under Wine the port takes 1.2 to 2.9 times as long as
+   the original for one image, and up to 4.6 times for a batch of small ones.
+   It has to be measured on Windows. See `BENCHMARKS.md`.
 3. Signing: the binaries and the MSI are unsigned, 2.2.0 was signed (W09).
 4. Corresponding source for the shipped GPL, LGPL and AGPL binaries is not
    archived, and there has been no licence review (W07).
@@ -33,8 +35,8 @@ until the owner approves their removal.
   (`msiexec /x` works), context menu icons had a black background, and the
   Slint software renderer panicked at start.
 - Date formats with non-Gregorian calendars (fa-IR) are not implemented.
-- About 42 shipped ImageMagick libraries are imported by nothing. Removing them
-  would shrink the MSI by roughly 16 MiB but needs testing (`BENCHMARKS.md`).
+- 41 shipped ImageMagick libraries are imported by nothing. Removing them would
+  shrink the MSI by roughly 12 MiB but needs testing (`BENCHMARKS.md`).
 - A session that ends after the last window is closed, while conversions still
   run, is not heard of. `Registry.xml` is saved before that wait; a downloaded
   installer is not started.
