@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Records how the ORIGINAL C# sources read and re-write XML documents that
+    tests/oracle does not cover (preset import/export, Registry.xml,
+    version.xml, the Explorer extension's reader and lexical edge cases).
+
+    Test tooling only; nothing here ships. See record.sh.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Probe</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);CA1416;SYSLIB0012;CS0067;CS0414;CS0649;CS8632;NU1901;NU1902;NU1903</NoWarn>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Original>$(RepoRoot)/Application/FileConverter</Original>
+    <OriginalExt>$(RepoRoot)/Application/FileConverterExtension</OriginalExt>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="14.10.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="$(RepoRoot)/tests/oracle/Stubs.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionPreset.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionSettings.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionSettingsOverride.cs" />
+    <Compile Include="$(Original)/ConversionPreset/IConversionSettings.cs" />
+    <Compile Include="$(Original)/Settings.cs" />
+    <Compile Include="$(Original)/XmlHelpers.cs" />
+    <Compile Include="$(Original)/IXmlSerializable.cs" />
+    <Compile Include="$(Original)/PathHelpers.cs" />
+    <Compile Include="$(Original)/Helpers.cs" />
+    <Compile Include="$(Original)/OutputType.cs" />
+    <Compile Include="$(Original)/InputPostConversionAction.cs" />
+    <Compile Include="$(Original)/Controls/EncodingMode.cs" />
+    <Compile Include="$(Original)/Registry.cs" />
+    <Compile Include="$(Original)/Version.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJobFactory.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionState.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionFlags.cs" />
+    <Compile Include="$(Original)/ConversionJobs/VideoEncodingSpeed.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_FFMPEG.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_FFMPEG.Converters.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_ImageMagick.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Gif.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Ico.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Office.cs" />
+    <Compile Include="$(Original)/Services/UpgradeVersionDescription.cs" />
+    <Compile Include="$(Original)/Services/ISettingsService.cs" />
+    <Compile Include="$(Original)/Properties/Resources.Designer.cs" />
+    <Compile Include="$(OriginalExt)/FileConverterExtension.cs" />
+    <Compile Include="$(OriginalExt)/ConversionPresetReference.cs" />
+    <Compile Include="$(OriginalExt)/PathHelpers.cs" />
+    <Compile Include="$(OriginalExt)/XmlHelpers.cs" />
+    <EmbeddedResource Include="$(Original)/Properties/Resources.resx"
+                      LogicalName="FileConverter.Properties.Resources.resources" />
+  </ItemGroup>
+</Project>
