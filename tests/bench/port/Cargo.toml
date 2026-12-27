@@ -1,0 +1,55 @@
+# Benchmark hosts for the port. A workspace of its own, so that nothing here is
+# part of the product build. Build through tests/bench/run.sh.
+[workspace]
+
+[package]
+name = "fc-bench"
+version = "0.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+# Listed here, not under src/bin/: the repository ignores every bin/ folder.
+[[bin]]
+name = "engine"
+path = "src/engine.rs"
+
+[[bin]]
+name = "magick_pipe"
+path = "src/magick_pipe.rs"
+
+[[bin]]
+name = "shell"
+path = "src/shell.rs"
+
+[dependencies]
+fc-core = { path = "../../../crates/fc-core" }
+fc-engine = { path = "../../../crates/fc-engine" }
+fc-queue = { path = "../../../crates/fc-queue" }
+fc-windows = { path = "../../../crates/fc-windows" }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-core = "0.101"
+windows-registry = "0.101"
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.101"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+]
+
+# The same settings as the shipped binaries.
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "unwind"

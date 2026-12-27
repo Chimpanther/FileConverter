@@ -1,0 +1,85 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Benchmark host for the ORIGINAL conversion code: the same unmodified C#
+    sources as tests/oracle, plus the original ConversionService for batches,
+    around the small timer in Bench.cs. Build tool only.
+
+    Keep the Compile list in step with tests/oracle/Oracle.csproj.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Bench</AssemblyName>
+    <RootNamespace>FileConverterBench</RootNamespace>
+    <NoWarn>$(NoWarn);CA1416;SYSLIB0012;CS0067;CS0414;CS0649;CS8632;NU1901;NU1902;NU1903</NoWarn>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Repository>$(MSBuildThisFileDirectory)../../..</Repository>
+    <Original>$(Repository)/Application/FileConverter</Original>
+    <OriginalExt>$(Repository)/Application/FileConverterExtension</OriginalExt>
+    <Middleware>$(Repository)/Middleware</Middleware>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="14.10.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Bench.cs" />
+    <Compile Include="$(Repository)/tests/oracle/Stubs.cs" Link="oracle/Stubs.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionPreset.cs" Link="orig/ConversionPreset.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionSettings.cs" Link="orig/ConversionSettings.cs" />
+    <Compile Include="$(Original)/ConversionPreset/ConversionSettingsOverride.cs" Link="orig/ConversionSettingsOverride.cs" />
+    <Compile Include="$(Original)/ConversionPreset/IConversionSettings.cs" Link="orig/IConversionSettings.cs" />
+    <Compile Include="$(Original)/Settings.cs" Link="orig/Settings.cs" />
+    <Compile Include="$(Original)/XmlHelpers.cs" Link="orig/XmlHelpers.cs" />
+    <Compile Include="$(Original)/IXmlSerializable.cs" Link="orig/IXmlSerializable.cs" />
+    <Compile Include="$(Original)/PathHelpers.cs" Link="orig/PathHelpers.cs" />
+    <Compile Include="$(Original)/Helpers.cs" Link="orig/Helpers.cs" />
+    <Compile Include="$(Original)/OutputType.cs" Link="orig/OutputType.cs" />
+    <Compile Include="$(Original)/InputPostConversionAction.cs" Link="orig/InputPostConversionAction.cs" />
+    <Compile Include="$(Original)/Controls/EncodingMode.cs" Link="orig/EncodingMode.cs" />
+    <Compile Include="$(Original)/Registry.cs" Link="orig/Registry.cs" />
+    <Compile Include="$(Original)/Version.cs" Link="orig/Version.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob.cs" Link="orig/ConversionJob.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJobFactory.cs" Link="orig/ConversionJobFactory.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionState.cs" Link="orig/ConversionState.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionFlags.cs" Link="orig/ConversionFlags.cs" />
+    <Compile Include="$(Original)/ConversionJobs/VideoEncodingSpeed.cs" Link="orig/VideoEncodingSpeed.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_FFMPEG.cs" Link="orig/ConversionJob_FFMPEG.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_FFMPEG.Converters.cs" Link="orig/ConversionJob_FFMPEG.Converters.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_ImageMagick.cs" Link="orig/ConversionJob_ImageMagick.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Gif.cs" Link="orig/ConversionJob_Gif.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Ico.cs" Link="orig/ConversionJob_Ico.cs" />
+    <Compile Include="$(Original)/ConversionJobs/ConversionJob_Office.cs" Link="orig/ConversionJob_Office.cs" />
+    <Compile Include="$(Original)/Services/SettingsService.cs" Link="orig/SettingsService.cs" />
+    <Compile Include="$(Original)/Services/SettingsService.Migration.cs" Link="orig/SettingsService.Migration.cs" />
+    <Compile Include="$(Original)/Services/ISettingsService.cs" Link="orig/ISettingsService.cs" />
+    <Compile Include="$(Original)/Services/ConversionService.cs" Link="orig/ConversionService.cs" />
+    <Compile Include="$(Original)/Services/IConversionService.cs" Link="orig/IConversionService.cs" />
+    <Compile Include="$(Original)/Services/ConversionJobsTerminatedEventArgs.cs" Link="orig/ConversionJobsTerminatedEventArgs.cs" />
+    <Compile Include="$(Original)/Properties/Resources.Designer.cs" Link="orig/Resources.Designer.cs" />
+    <Compile Include="$(OriginalExt)/FileConverterExtension.cs" Link="ext/FileConverterExtension.cs" />
+    <Compile Include="$(OriginalExt)/ConversionPresetReference.cs" Link="ext/ConversionPresetReference.cs" />
+    <Compile Include="$(OriginalExt)/PathHelpers.cs" Link="ext/PathHelpers.cs" />
+    <Compile Include="$(OriginalExt)/XmlHelpers.cs" Link="ext/XmlHelpers.cs" />
+    <EmbeddedResource Include="$(Original)/Properties/Resources.resx" Link="orig/Resources.resx"
+                      LogicalName="FileConverter.Properties.Resources.resources" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="$(Middleware)/ffmpeg/ffmpeg.exe" Link="ffmpeg.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="$(Middleware)/gs/gsdll64.dll" Link="gsdll64.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="$(Middleware)/gs/gswin64c.exe" Link="gswin64c.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
