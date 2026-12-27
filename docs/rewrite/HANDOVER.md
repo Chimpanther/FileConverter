@@ -26,7 +26,7 @@ until the owner approves their removal.
 
 ## Known gaps that are not blockers
 
-- `build-release.ps1` and the MSVC build have never run.
+- `build-release.ps1` has not run on Windows, and the MSVC build has never run.
 - `gsdll64.dll` and `gswin64c.exe` need the Visual C++ runtime, which neither
   the original installer nor this one installs.
 - `installer/` and the original `Installer/` differ only in case, so a Windows
@@ -48,7 +48,8 @@ until the owner approves their removal.
 2. `cargo test` replays the golden files.
 3. `tests/oracle/regenerate.sh` re-records them from the C# sources (needs the
    .NET 8 SDK and 64-bit Wine).
-4. `RELEASE.md` builds the package and lists the ignored test suites.
+4. `RELEASE.md` builds the package and lists the ignored test suites and the
+   dependency audit.
 
 ## Environment notes
 

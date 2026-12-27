@@ -25,8 +25,8 @@ Regressions:
   port. A batch of 40 small images takes 1.7 to 4.6 times as long and about nine
   times the CPU.
 - Progress reporting still costs: `magick.exe` alone, with its output
-  redirected to a file, took about 2.6 s with `-monitor` and 1.15 s without
-  (12 MP PNG to JPG, two runs).
+  redirected to a file, took about 2.7 s with `-monitor` and 0.95 s without
+  (12 MP PNG to JPG, five runs each, not part of `tests/bench/`).
 - Leaving the .NET runtime aside, a large image needs more memory in the port
   (about 245 against 164 MiB for 12 MP), and four image jobs at once peaked at
   355 MiB against 218 MiB.
@@ -214,6 +214,8 @@ Peak memory, MiB:
 | 40 PNG 160x120 to JPG | 1 / 2 / 4 | 120 / 120 / 120 | 44 / 80.7 / 153 | 147 / 147 / 147 | 50.1 / 89.0 / 163 |
 | 8 WAV 30 s to MP3 | 1 / 2 / 4 | 207 / 322 / 551 | 121 / 236 / 465 | 236 / 353 / 585 | 129 / 246 / 478 |
 
+n = 3, except 8 JPG at 1 at a time, which is a single run.
+
 ## The cost of `magick -monitor`
 
 The engine passes `-monitor` to `magick.exe` to get progress. Until commit
@@ -244,8 +246,8 @@ The engine now has the output written to a temporary file and reads it while
 | 8 JPG to PNG, 2 at a time | 72100 | 18100 | 14600 |
 | 40 small PNG to JPG, 2 at a time | 38100 | 6990 | 3010 |
 
-Windows pipes are cheaper than Wine's, so both columns of the port have to be
-measured on Windows.
+What these writes cost on Windows is not known, so both columns of the port
+have to be measured there.
 
 ## A long encode
 

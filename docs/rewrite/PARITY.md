@@ -121,7 +121,7 @@ and CD access were not recorded from the original.
 | W03 | Register and unregister the extension; remove legacy .NET values | fc-windows, fc-app | Wine | `shell_extension::tests` including the machine round trip; `wine_test.py` | Needs Windows |
 | W04 | `HKCU\Software\FileConverter` (`Path`, `DisplayPresetIcons`) | installer, fc-shell | Wine | `wine_test.py`, `explorer::icons`, `golden::menu/icons-*` | |
 | W05 | MSI: files, shortcuts, licence, upgrade from 2.2.0, uninstall, rollback | installer | Wine | `wine_test.py` against a stand-in 2.2.0 | Needs Windows: see "Needs real Windows" in `RELEASE.md`; the published 2.2.0 MSI was not used |
-| W06 | No .NET dependency in the shipped product | all | Verified by inspection | 270 PE files in the staged payload: no CLR header, no `mscoree` import; the MSI's only searches and conditions are the Windows build number and downgrade detection | `gsdll64.dll` and `gswin64c.exe` need the Visual C++ runtime, which neither product installs |
+| W06 | No .NET dependency in the shipped product | all | Verified by inspection | 267 PE files in the staged payload: no CLR header, no `mscoree` import; the MSI's only searches and conditions are the Windows build number and downgrade detection | `gsdll64.dll` and `gswin64c.exe` need the Visual C++ runtime, which neither product installs |
 | W07 | Licence and attribution notices shipped | installer | Wine, inspection | `licenses\` and `magick\share\licenses\` in the staged payload, checked byte for byte after install | No legal review; corresponding source is not archived |
 | W08 | Explorer menu placement on Windows 11 | fc-shell | Needs Windows | same handler type as the original | |
 | W09 | Signed binaries and MSI, as 2.2.0 was | release | **Not done** | no certificate here; steps in `RELEASE.md` | |
@@ -158,3 +158,4 @@ changes:
 | `tests/differential/run.sh` | 68 identical, 46 equivalent, 2 intended differences |
 | `tools/build-release.sh`, `installer/test/wine_test.py` | 540 files staged; 0 failed checks |
 | `cargo fmt --check`, `cargo clippy -D warnings` (Linux and Windows targets) | clean |
+| `cargo deny check` (Windows targets), `cargo audit` | ok; one advisory for `zbus`, a Linux-only dependency (`RELEASE.md`, Dependency audit) |

@@ -93,8 +93,9 @@ elevation prompt and SmartScreen. To sign:
 - Never publish two different builds with one version. Windows Installer does
   not treat the same version as an upgrade and installs both side by side (as
   with the original package).
-- `README.md` and `CHANGELOG.md` are installed and still describe the .NET
-  version. Update them first.
+- `README.md` and `CHANGELOG.md` are installed. The change log has the 3.0
+  entry and the README names what 3.0 uses, but its development setup section
+  still describes the Visual Studio solution of 2.x.
 - Installed 2.2.0 clients learn about updates from `version.xml`. Changing it is
   a publishing step, see open question O1 in `DECISIONS.md`.
 
@@ -207,8 +208,19 @@ can be loaded:
 python3 tests/packaging/test_backends.py target/package/x86_64-pc-windows-gnu/stage
 ```
 
-Two tests create windows and are ignored by default. The runner must pass
-`DISPLAY` on to Wine:
+Some suites are ignored by default. The engine tests run the real backends;
+`FC_BACKENDS` is the folder `tools/fetch-backends.py` assembled, as a Windows
+path, and is read when the tests are built. The Explorer and registry tests
+change the registry, so use a disposable `WINEPREFIX`:
+
+```sh
+FC_BACKENDS='Z:\path\to\backends' cargo test --target x86_64-pc-windows-gnu -p fc-engine --test windows -- --ignored
+xvfb-run -a cargo test --target x86_64-pc-windows-gnu -p fc-shell --test explorer -- --ignored
+cargo test --target x86_64-pc-windows-gnu -p fc-windows --lib machine_registration -- --ignored
+```
+
+Three tests in two suites create windows. The runner must pass `DISPLAY` and
+`XAUTHORITY` on to Wine:
 
 ```sh
 xvfb-run -a cargo test --target x86_64-pc-windows-gnu -p fc-windows --lib session_end -- --ignored
@@ -250,6 +262,18 @@ Wine cannot show, because it behaves differently from Windows Installer:
 | Reads `ALLUSERS` too late for folder selection | Shortcuts land in the user's Start menu |
 | Does not look up installed component folders on removal | The test passes `INSTALLFOLDER` when removing from a chosen folder |
 | Matches only the upper-case `ALL` in the wizard's Remove event, and removed nothing even with that spelling | Remove from the maintenance wizard finishes without removing; `msiexec /x` works. Repair was not tried |
+
+## Dependency audit
+
+Run on 2026-12-27 against `Cargo.lock` (603 crates):
+
+| Command | Result |
+|---|---|
+| `cargo deny check` (0.22.3, Windows targets, `deny.toml`) | advisories, bans, licences and sources ok; one licence allowance (MPL-2.0) is unused |
+| `cargo audit` (0.23.0, every target) | 1 vulnerability, RUSTSEC-2026-0724 in `zbus` 5.19.0 (published 2026-12-26), and 7 unmaintained warnings |
+
+`zbus` comes in through Slint's accessibility support on Linux and is not
+compiled for either Windows target. Run both again before a release.
 
 ## Needs real Windows
 

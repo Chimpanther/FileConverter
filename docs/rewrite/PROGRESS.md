@@ -34,7 +34,7 @@
   were fixed, with tests. Verified under Wine only.
 - Image conversions were up to 29 times slower than the original under Wine,
   mostly from the `magick -monitor` output on a Windows pipe. It now goes
-  through a temporary file (12 MP PNG to JPG: 26.8 s before, 2.7 s after).
+  through a temporary file (12 MP PNG to JPG: 26.8 s before, 2.9 s after).
 - A review of the session end, proxy and process changes led to: the next proxy
   or the fixed settings when a script's proxy is unreachable, `Registry.xml`
   saved before waiting for conversions, no message box while the session ends,
