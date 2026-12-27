@@ -1,0 +1,1046 @@
+import { ScrollView, LineEdit } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import {
+    PushButton, Link, Check, ValidatedEdit, DropItem, Dropdown, TickSlider,
+    MarkdownView, MarkdownBlock, Group, TabHeader
+} from "widgets.slint";
+
+export struct SettingsText {
+    heading: string,
+    tab-presets: string,
+    tab-application: string,
+    tab-about: string,
+    save: string,
+    help: string,
+    no-preset: string,
+    folder: string,
+    folder-name: string,
+    preset: string,
+    preset-name: string,
+    output-format: string,
+    input-formats: string,
+    file-name-template: string,
+    template-help: string,
+    input-example: string,
+    output-example: string,
+    action-title: string,
+    action-tip: string,
+    menu-new-folder: string,
+    menu-new-preset: string,
+    menu-duplicate: string,
+    menu-import: string,
+    menu-export: string,
+    menu-delete: string,
+    language: string,
+    concurrency: string,
+    exit-when-finished: string,
+    exit-delay: string,
+    check-updates: string,
+    clipboard: string,
+    hardware: string,
+    version: string,
+    see-change-log: string,
+    donate-description: string,
+    donate: string,
+    github-tip: string,
+    issues-tip: string,
+    documentation-tip: string,
+    website-tip: string,
+    copyright: string,
+}
+
+export struct PresetRow {
+    y: length,
+    height: length,
+    depth: int,
+    folder: bool,
+    expanded: bool,
+    name: string,
+    error: bool,
+    selected: bool,
+}
+
+export struct OptionData {
+    label: string,
+    tip: string,
+    selected: bool,
+}
+
+export struct FieldData {
+    // 0 radios, 1 slider, 2 combo box, 3 check box, 4 heading, 5 command.
+    kind: int,
+    label: string,
+    tip: string,
+    codec: string,
+    text: string,
+    enabled: bool,
+    checked: bool,
+    toggle: bool,
+    options: [OptionData],
+    items: [DropItem],
+    current: int,
+    current-text: string,
+    ticks: [float],
+    position: float,
+    has-blue: bool,
+    blue-low: float,
+    blue-high: float,
+    value-label: string,
+    thumb-tip: string,
+    caption: string,
+}
+
+export struct InputRow {
+    category: bool,
+    label: string,
+    // 0 unchecked, 1 checked, 2 mixed.
+    state: int,
+    warning: string,
+}
+
+component ConditionalLabel inherits Text {
+    vertical-alignment: center;
+    horizontal-alignment: right;
+}
+
+component FieldRow inherits VerticalLayout {
+    in property <FieldData> field;
+    callback choose(int);
+    callback slide(float);
+    callback step(int);
+    callback check(bool);
+    callback type-text(string);
+    callback help;
+
+    padding-top: 2px;
+    padding-bottom: 2px;
+
+    if root.field.kind == 0: HorizontalLayout {
+        spacing: 10px;
+        Text {
+            width: 120px;
+            text: root.field.label;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+            wrap: word-wrap;
+            if root.field.tip != "": Tooltip { text: @markdown("\{root.field.tip}"); }
+        }
+        for option[index] in root.field.options: Check {
+            round: true;
+            text: option.label;
+            tip: option.tip;
+            checked: option.selected;
+            clicked => { root.choose(index); }
+        }
+        Rectangle { horizontal-stretch: 1; }
+    }
+    if root.field.kind == 1: HorizontalLayout {
+        spacing: 10px;
+        Text {
+            width: 120px;
+            text: root.field.label;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+            opacity: root.field.enabled ? 1.0 : 0.4;
+            wrap: word-wrap;
+            if root.field.tip != "": Tooltip { text: @markdown("\{root.field.tip}"); }
+        }
+        VerticalLayout {
+            horizontal-stretch: 1;
+            TickSlider {
+                label: root.field.label;
+                ticks: root.field.ticks;
+                position: root.field.position;
+                has-blue: root.field.has-blue;
+                blue-low: root.field.blue-low;
+                blue-high: root.field.blue-high;
+                thumb-tip: root.field.thumb-tip;
+                enabled: root.field.enabled;
+                moved(fraction) => { root.slide(fraction); }
+                stepped(step) => { root.step(step); }
+            }
+            if root.field.caption != "": Text {
+                text: root.field.caption;
+                font-size: 10px;
+                color: Theme.main-dark;
+                horizontal-alignment: center;
+                opacity: root.field.enabled ? 1.0 : 0.4;
+            }
+        }
+        if root.field.value-label != "": Text {
+            width: 70px;
+            text: root.field.value-label;
+            vertical-alignment: center;
+            opacity: root.field.enabled ? 1.0 : 0.4;
+        }
+    }
+    if root.field.kind == 2: HorizontalLayout {
+        spacing: 10px;
+        Text {
+            width: 120px;
+            text: root.field.label;
+            horizontal-alignment: right;
+            vertical-alignment: center;
+            wrap: word-wrap;
+            if root.field.tip != "": Tooltip { text: @markdown("\{root.field.tip}"); }
+        }
+        Dropdown {
+            label: root.field.label;
+            items: root.field.items;
+            current: root.field.current;
+            current-text: root.field.current-text;
+            chosen(index) => { root.choose(index); }
+        }
+    }
+    if root.field.kind == 3: HorizontalLayout {
+        padding-left: root.field.label == "" ? 0px : 4px;
+        Check {
+            text: root.field.label;
+            checked: root.field.checked;
+            clicked => { root.check(!root.field.checked); }
+        }
+    }
+    if root.field.kind == 4: HorizontalLayout {
+        padding-top: 4px;
+        spacing: 6px;
+        padding-left: root.field.toggle ? 0px : 19px;
+        alignment: start;
+        if root.field.toggle: Check {
+            checked: root.field.checked;
+            clicked => { root.check(!root.field.checked); }
+        }
+        Text {
+            text: root.field.label;
+            font-weight: 700;
+            vertical-alignment: center;
+            opacity: root.field.enabled ? 1.0 : 0.4;
+        }
+        Text {
+            text: root.field.codec;
+            color: Theme.main-dark;
+            vertical-alignment: center;
+            opacity: root.field.enabled ? 1.0 : 0.4;
+        }
+    }
+    if root.field.kind == 5: VerticalLayout {
+        spacing: 5px;
+        HorizontalLayout {
+            spacing: 10px;
+            Text {
+                width: 120px;
+                text: root.field.label;
+                horizontal-alignment: right;
+                vertical-alignment: center;
+                wrap: word-wrap;
+            }
+            ValidatedEdit {
+                text: root.field.text;
+                tip: root.field.tip;
+                edited(value) => { root.type-text(value); }
+            }
+        }
+        HorizontalLayout {
+            padding-left: 130px;
+            alignment: start;
+            Link {
+                text: root.field.codec;
+                clicked => { root.help(); }
+            }
+        }
+    }
+}
+
+// The preset tree. All pointer handling is in one area; rows are only drawn.
+component PresetTree inherits Rectangle {
+    in property <[PresetRow]> rows;
+    in property <length> rows-height;
+    in property <int> drop-row: -1;
+    // 0 before, 1 into, 2 after.
+    in property <int> drop-position;
+    in property <SettingsText> text;
+    in property <bool> can-duplicate;
+    in property <bool> has-selection;
+    callback pressed(length, length);
+    callback right-pressed(length, length);
+    callback dragged(length);
+    callback released;
+    callback double-pressed(length, length);
+    // 0 up, 1 down, 2 left, 3 right, 4 delete.
+    callback key(int);
+    // 0 new folder, 1 new preset, 2 duplicate, 3 import, 4 export, 5 delete.
+    callback menu(int);
+
+    border-width: 1px;
+    border-color: Theme.border;
+    background: white;
+
+    public function reveal(top: length, height: length) {
+        if (top + view.content-y < 0) {
+            view.content-y = -top;
+        } else if (top + height + view.content-y > view.visible-height) {
+            view.content-y = view.visible-height - top - height;
+        }
+    }
+
+    focus := FocusScope {
+        key-pressed(event) => {
+            if (event.text == Key.Delete) {
+                root.key(4);
+            } else if (event.text == Key.UpArrow) {
+                root.key(0);
+            } else if (event.text == Key.DownArrow) {
+                root.key(1);
+            } else if (event.text == Key.LeftArrow) {
+                root.key(2);
+            } else if (event.text == Key.RightArrow) {
+                root.key(3);
+            } else {
+                return reject;
+            }
+            accept
+        }
+        view := ScrollView {
+            x: 1px;
+            y: 1px;
+            width: parent.width - 2px;
+            height: parent.height - 2px;
+            mouse-drag-pan-enabled: false;
+            content-width: self.visible-width;
+            content-height: max(root.rows-height, self.visible-height);
+
+            area := TouchArea {
+                width: view.visible-width;
+                height: view.content-height;
+                property <bool> dragging;
+                pointer-event(event) => {
+                    if (event.kind == PointerEventKind.down) {
+                        focus.focus();
+                        if (event.button == PointerEventButton.left) {
+                            self.dragging = true;
+                            root.pressed(self.mouse-x, self.mouse-y);
+                        } else if (event.button == PointerEventButton.right) {
+                            root.right-pressed(self.mouse-x, self.mouse-y);
+                        }
+                    } else if (event.kind == PointerEventKind.up) {
+                        if (event.button == PointerEventButton.left && self.dragging) {
+                            self.dragging = false;
+                            root.released();
+                        } else if (event.button == PointerEventButton.right) {
+                            menu.show({
+                                x: self.mouse-x + view.content-x,
+                                y: self.mouse-y + view.content-y
+                            });
+                        }
+                    } else if (event.kind == PointerEventKind.cancel) {
+                        self.dragging = false;
+                    }
+                }
+                double-clicked => { root.double-pressed(self.mouse-x, self.mouse-y); }
+                moved => {
+                    if (self.dragging) {
+                        // Scroll near the top and bottom edges.
+                        if (self.mouse-y + view.content-y < 60px) {
+                            view.content-y = min(0px, view.content-y + 20px);
+                        } else if (self.mouse-y + view.content-y > view.visible-height - 60px) {
+                            view.content-y = max(view.visible-height - view.content-height, view.content-y - 20px);
+                        }
+                        root.dragged(self.mouse-y);
+                    }
+                }
+            }
+            for row[index] in root.rows: Rectangle {
+                x: 0;
+                y: row.y;
+                width: view.visible-width;
+                height: row.height;
+                accessible-role: list-item;
+                accessible-label: row.name;
+                accessible-item-selected: row.selected;
+
+                Rectangle {
+                    x: row.depth * 19px + 19px;
+                    width: parent.width - self.x;
+                    background: row.selected ? (focus.has-focus ? Theme.main-lighter : Theme.dark-background) : row.error ? Theme.error : transparent;
+                }
+                if row.folder: Path {
+                    x: row.depth * 19px + 6px;
+                    y: (parent.height - self.height) / 2;
+                    width: 8px;
+                    height: 8px;
+                    viewbox-width: 8;
+                    viewbox-height: 8;
+                    commands: row.expanded ? "M 7 1 L 7 7 L 1 7 Z" : "M 2 0 L 6 4 L 2 8 Z";
+                    fill: Theme.light-foreground;
+                }
+                if row.folder: Image {
+                    x: row.depth * 19px + 24px;
+                    y: 5px;
+                    width: 24px;
+                    height: 24px;
+                    source: @image-url("../assets/FolderIcon.png");
+                }
+                Text {
+                    x: row.depth * 19px + (row.folder ? 58px : 24px);
+                    width: parent.width - self.x;
+                    height: parent.height;
+                    text: row.name;
+                    font-size: row.folder ? 14px : 12px;
+                    font-weight: row.folder ? 600 : 400;
+                    color: row.selected ? (focus.has-focus ? Theme.main-darker : Theme.light-foreground) : black;
+                    vertical-alignment: center;
+                    overflow: elide;
+                }
+                if root.drop-row == index && root.drop-position != 2: Rectangle {
+                    y: 0;
+                    height: 2px;
+                    background: Theme.main;
+                }
+                if root.drop-row == index && root.drop-position != 0: Rectangle {
+                    y: parent.height - 2px;
+                    height: 2px;
+                    background: Theme.main;
+                }
+                if root.drop-row == index && root.drop-position == 1: Rectangle {
+                    border-width: 2px;
+                    border-color: Theme.main;
+                }
+            }
+        }
+    }
+    menu := ContextMenuArea {
+        x: 1px;
+        y: 1px;
+        width: 0px;
+        height: 0px;
+        Menu {
+            MenuItem {
+                title: root.text.menu-new-folder;
+                icon: @image-url("../assets/FolderIcon.png");
+                activated => { root.menu(0); }
+            }
+            MenuItem {
+                title: root.text.menu-new-preset;
+                icon: @image-url("../assets/PresetIcon.png");
+                activated => { root.menu(1); }
+            }
+            MenuItem {
+                title: root.text.menu-duplicate;
+                icon: @image-url("../assets/DuplicatePresetIcon.png");
+                enabled: root.can-duplicate;
+                activated => { root.menu(2); }
+            }
+            MenuSeparator { }
+            MenuItem {
+                title: root.text.menu-import;
+                icon: @image-url("../assets/ImportIcon.png");
+                activated => { root.menu(3); }
+            }
+            MenuItem {
+                title: root.text.menu-export;
+                icon: @image-url("../assets/ExportIcon.png");
+                enabled: root.has-selection;
+                activated => { root.menu(4); }
+            }
+            MenuSeparator { }
+            MenuItem {
+                title: root.text.menu-delete;
+                icon: @image-url("../assets/DeleteIcon.png");
+                enabled: root.has-selection;
+                activated => { root.menu(5); }
+            }
+        }
+    }
+}
+
+export component SettingsWindow inherits Window {
+    in property <string> window-title;
+    title: root.window-title;
+    in property <SettingsText> text;
+    in-out property <int> tab;
+
+    in property <[PresetRow]> rows;
+    in property <length> rows-height;
+    in property <int> drop-row: -1;
+    in property <int> drop-position;
+    // 0 nothing, 1 folder, 2 preset.
+    in property <int> selection;
+    in property <bool> can-duplicate;
+    callback tree-pressed(length, length);
+    callback tree-right-pressed(length, length);
+    callback tree-dragged(length);
+    callback tree-released;
+    callback tree-double-pressed(length, length);
+    callback tree-key(int);
+    callback menu(int);
+
+    in-out property <string> name;
+    in property <string> name-error;
+    callback name-edited(string);
+
+    in property <[DropItem]> output-items;
+    in property <int> output-current: -1;
+    in property <string> output-text;
+    callback output-chosen(int);
+    in property <[FieldData]> fields;
+    callback field-choose(int, int);
+    callback field-slide(int, float);
+    callback field-step(int, int);
+    callback field-check(int, bool);
+    callback field-text(int, string);
+
+    in-out property <string> template;
+    in property <string> template-error;
+    in property <string> sample;
+    in property <string> preview;
+    callback template-edited(string);
+
+    in property <[InputRow]> inputs;
+    callback input-clicked(int);
+    in property <[DropItem]> actions;
+    in property <int> action-current;
+    in property <string> action-text;
+    callback action-chosen(int);
+
+    in property <[DropItem]> languages;
+    in property <int> language-current;
+    in property <string> language-text;
+    callback language-chosen(int);
+    in property <[float]> concurrency-ticks;
+    in property <float> concurrency-position;
+    in property <string> concurrency-tip;
+    callback concurrency-moved(float);
+    callback concurrency-stepped(int);
+    in property <bool> exit-when-finished;
+    callback exit-toggled(bool);
+    in property <float> delay-position;
+    in property <string> delay-label;
+    callback delay-moved(float);
+    callback delay-stepped(int);
+    in property <bool> check-updates;
+    callback check-updates-toggled(bool);
+    in property <bool> clipboard;
+    callback clipboard-toggled(bool);
+    in property <[DropItem]> hardware;
+    in property <int> hardware-current;
+    in property <string> hardware-text;
+    callback hardware-chosen(int);
+
+    in property <[MarkdownBlock]> change-log;
+    in property <bool> change-log-link: true;
+    callback see-change-log;
+    // Which page: 0 preset help, 1 template, 2 input actions, 3 FFmpeg,
+    // 4 donate, 5 GitHub, 6 issues, 7 documentation, 8 website.
+    callback open-page(int);
+
+    in property <bool> can-save;
+    callback save;
+
+    public function focus-name() {
+        if (root.selection == 1) {
+            folder-name.focus-all();
+        } else if (root.selection == 2) {
+            preset-name.focus-all();
+        }
+    }
+    public function reveal(top: length, height: length) {
+        tree.reveal(top, height);
+    }
+
+    icon: @image-url("../assets/ApplicationIcon.png");
+    background: Theme.window-background;
+    default-font-size: 12px;
+    preferred-width: 1050px;
+    preferred-height: 700px;
+    min-width: 800px;
+    min-height: 600px;
+
+    VerticalLayout {
+        padding: 10px;
+        HorizontalLayout {
+            height: 53px;
+            padding-bottom: 5px;
+            spacing: 8px;
+            Image {
+                width: 48px;
+                height: 48px;
+                source: @image-url("../assets/SettingsIcon.png");
+            }
+            Text {
+                horizontal-stretch: 1;
+                text: root.text.heading;
+                font-size: 20px;
+                vertical-alignment: center;
+            }
+        }
+        HorizontalLayout {
+            alignment: start;
+            spacing: 2px;
+            TabHeader {
+                text: root.text.tab-presets;
+                selected: root.tab == 0;
+                clicked => { root.tab = 0; }
+            }
+            TabHeader {
+                text: root.text.tab-application;
+                selected: root.tab == 1;
+                clicked => { root.tab = 1; }
+            }
+            TabHeader {
+                text: root.text.tab-about;
+                selected: root.tab == 2;
+                clicked => { root.tab = 2; }
+            }
+        }
+        Rectangle {
+            vertical-stretch: 1;
+            background: white;
+            border-width: 1px;
+            border-color: Theme.border;
+
+            // Conversion presets.
+            HorizontalLayout {
+                visible: root.tab == 0;
+                padding: 6px;
+                spacing: 6px;
+                VerticalLayout {
+                    // Tree and details share the width 1 to 3.5.
+                    horizontal-stretch: 2;
+                    preferred-width: 1px;
+                    min-width: 150px;
+                    spacing: 4px;
+                    tree := PresetTree {
+                        vertical-stretch: 1;
+                        rows: root.rows;
+                        rows-height: root.rows-height;
+                        drop-row: root.drop-row;
+                        drop-position: root.drop-position;
+                        text: root.text;
+                        can-duplicate: root.can-duplicate;
+                        has-selection: root.selection != 0;
+                        pressed(x, y) => { root.tree-pressed(x, y); }
+                        right-pressed(x, y) => { root.tree-right-pressed(x, y); }
+                        dragged(y) => { root.tree-dragged(y); }
+                        released => { root.tree-released(); }
+                        double-pressed(x, y) => { root.tree-double-pressed(x, y); }
+                        key(key) => { root.tree-key(key); }
+                        menu(entry) => { root.menu(entry); }
+                    }
+                    HorizontalLayout {
+                        alignment: start;
+                        Link {
+                            text: root.text.help;
+                            clicked => { root.open-page(0); }
+                        }
+                    }
+                }
+                Rectangle {
+                    horizontal-stretch: 7;
+                    preferred-width: 1px;
+                    if root.selection == 0: Text {
+                        text: root.text.no-preset;
+                        font-size: 20px;
+                        horizontal-alignment: center;
+                        vertical-alignment: center;
+                    }
+                    folder-panel := Group {
+                        visible: root.selection == 1;
+                        title: root.text.folder;
+                        VerticalLayout {
+                            alignment: start;
+                            HorizontalLayout {
+                                spacing: 10px;
+                                padding-right: 25px;
+                                ConditionalLabel { text: root.text.folder-name; }
+                                folder-name := ValidatedEdit {
+                                    text <=> root.name;
+                                    error: root.selection == 1 ? root.name-error : "";
+                                    font-size: 15px;
+                                    edited(value) => { root.name-edited(value); }
+                                }
+                            }
+                        }
+                    }
+                    Group {
+                        visible: root.selection == 2;
+                        title: root.text.preset;
+                        VerticalLayout {
+                            spacing: 6px;
+                            HorizontalLayout {
+                                spacing: 10px;
+                                ConditionalLabel { text: root.text.preset-name; }
+                                preset-name := ValidatedEdit {
+                                    text <=> root.name;
+                                    error: root.selection == 2 ? root.name-error : "";
+                                    font-size: 15px;
+                                    edited(value) => { root.name-edited(value); }
+                                }
+                            }
+                            HorizontalLayout {
+                                vertical-stretch: 1;
+                                spacing: 10px;
+                                Group {
+                                    horizontal-stretch: 5;
+                                    preferred-width: 1px;
+                                    title: root.text.output-format;
+                                    ScrollView {
+                                        VerticalLayout {
+                                            alignment: start;
+                                            padding-right: 6px;
+                                            spacing: 3px;
+                                            Dropdown {
+                                                height: 29px;
+                                                label: root.text.output-format;
+                                                items: root.output-items;
+                                                current: root.output-current;
+                                                current-text: root.output-text;
+                                                chosen(index) => { root.output-chosen(index); }
+                                            }
+                                            for field[index] in root.fields: FieldRow {
+                                                field: field;
+                                                choose(option) => { root.field-choose(index, option); }
+                                                slide(fraction) => { root.field-slide(index, fraction); }
+                                                step(step) => { root.field-step(index, step); }
+                                                check(value) => { root.field-check(index, value); }
+                                                type-text(value) => { root.field-text(index, value); }
+                                                help => { root.open-page(3); }
+                                            }
+                                            Rectangle {
+                                                height: 1px;
+                                                background: Theme.border;
+                                            }
+                                            HorizontalLayout {
+                                                spacing: 10px;
+                                                ConditionalLabel {
+                                                    width: 120px;
+                                                    text: root.text.file-name-template;
+                                                    wrap: word-wrap;
+                                                }
+                                                ValidatedEdit {
+                                                    text <=> root.template;
+                                                    error: root.template-error;
+                                                    tip: root.text.template-help;
+                                                    edited(value) => { root.template-edited(value); }
+                                                }
+                                            }
+                                            HorizontalLayout {
+                                                spacing: 10px;
+                                                height: 20px;
+                                                ConditionalLabel {
+                                                    width: 120px;
+                                                    text: root.text.input-example;
+                                                    color: Theme.lighter-foreground;
+                                                    font-size: 10px;
+                                                }
+                                                Text {
+                                                    horizontal-stretch: 1;
+                                                    min-width: 0px;
+                                                    text: root.sample;
+                                                    color: Theme.lighter-foreground;
+                                                    font-size: 10px;
+                                                    vertical-alignment: center;
+                                                    overflow: elide;
+                                                }
+                                            }
+                                            HorizontalLayout {
+                                                spacing: 10px;
+                                                height: 20px;
+                                                ConditionalLabel {
+                                                    width: 120px;
+                                                    text: root.text.output-example;
+                                                    color: Theme.lighter-foreground;
+                                                    font-size: 10px;
+                                                }
+                                                Text {
+                                                    horizontal-stretch: 1;
+                                                    min-width: 0px;
+                                                    text: root.preview;
+                                                    color: Theme.lighter-foreground;
+                                                    font-size: 10px;
+                                                    vertical-alignment: center;
+                                                    overflow: elide;
+                                                }
+                                            }
+                                            HorizontalLayout {
+                                                padding-left: 130px;
+                                                alignment: start;
+                                                Link {
+                                                    text: root.text.help;
+                                                    clicked => { root.open-page(1); }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                Group {
+                                    horizontal-stretch: 2;
+                                    preferred-width: 1px;
+                                    max-width: 240px;
+                                    title: root.text.input-formats;
+                                    VerticalLayout {
+                                        spacing: 4px;
+                                        Rectangle {
+                                            vertical-stretch: 1;
+                                            border-width: 1px;
+                                            border-color: Theme.border;
+                                            ScrollView {
+                                                x: 1px;
+                                                y: 1px;
+                                                width: parent.width - 2px;
+                                                height: parent.height - 2px;
+                                                VerticalLayout {
+                                                    alignment: start;
+                                                    for row[index] in root.inputs: HorizontalLayout {
+                                                        height: 24px;
+                                                        padding-left: row.category ? 6px : 25px;
+                                                        alignment: start;
+                                                        Check {
+                                                            text: row.label;
+                                                            checked: row.state == 1;
+                                                            mixed: row.state == 2;
+                                                            text-color: row.warning == "" ? black : #ff4100;
+                                                            tip: row.warning;
+                                                            clicked => { root.input-clicked(index); }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        Text {
+                                            text: root.text.action-title;
+                                            wrap: word-wrap;
+                                            if root.text.action-tip != "": Tooltip { text: @markdown("\{root.text.action-tip}"); }
+                                        }
+                                        Dropdown {
+                                            height: 25px;
+                                            label: root.text.action-title;
+                                            items: root.actions;
+                                            current: root.action-current;
+                                            current-text: root.action-text;
+                                            chosen(index) => { root.action-chosen(index); }
+                                        }
+                                        HorizontalLayout {
+                                            alignment: start;
+                                            Link {
+                                                text: root.text.help;
+                                                clicked => { root.open-page(2); }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Application options.
+            if root.tab == 1: VerticalLayout {
+                padding: 8px;
+                alignment: start;
+                GridLayout {
+                    spacing-horizontal: 8px;
+                    spacing-vertical: 6px;
+                    ConditionalLabel { row: 0; col: 0; text: root.text.language; }
+                    Dropdown {
+                        row: 0;
+                        col: 1;
+                        label: root.text.language;
+                        items: root.languages;
+                        current: root.language-current;
+                        current-text: root.language-text;
+                        chosen(index) => { root.language-chosen(index); }
+                    }
+                    ConditionalLabel { row: 1; col: 0; text: root.text.concurrency; }
+                    TickSlider {
+                        row: 1;
+                        col: 1;
+                        label: root.text.concurrency;
+                        ticks: root.concurrency-ticks;
+                        position: root.concurrency-position;
+                        thumb-tip: root.concurrency-tip;
+                        moved(fraction) => { root.concurrency-moved(fraction); }
+                        stepped(step) => { root.concurrency-stepped(step); }
+                    }
+                    ConditionalLabel { row: 2; col: 0; text: root.text.exit-when-finished; }
+                    Check {
+                        row: 2;
+                        col: 1;
+                        checked: root.exit-when-finished;
+                        clicked => { root.exit-toggled(!root.exit-when-finished); }
+                    }
+                    // Takes no room unless automatic exit is on.
+                    ConditionalLabel {
+                        row: 3;
+                        col: 0;
+                        height: root.exit-when-finished ? 26px : 0px;
+                        text: root.text.exit-delay;
+                        visible: root.exit-when-finished;
+                    }
+                    HorizontalLayout {
+                        row: 3;
+                        col: 1;
+                        height: root.exit-when-finished ? 26px : 0px;
+                        spacing: 8px;
+                        alignment: start;
+                        visible: root.exit-when-finished;
+                        TickSlider {
+                            width: 250px;
+                            label: root.text.exit-delay;
+                            position: root.delay-position;
+                            moved(fraction) => { root.delay-moved(fraction); }
+                            stepped(step) => { root.delay-stepped(step); }
+                        }
+                        Text {
+                            text: root.delay-label;
+                            vertical-alignment: center;
+                        }
+                    }
+                    ConditionalLabel { row: 4; col: 0; text: root.text.check-updates; }
+                    Check {
+                        row: 4;
+                        col: 1;
+                        checked: root.check-updates;
+                        clicked => { root.check-updates-toggled(!root.check-updates); }
+                    }
+                    ConditionalLabel { row: 5; col: 0; text: root.text.clipboard; }
+                    Check {
+                        row: 5;
+                        col: 1;
+                        checked: root.clipboard;
+                        clicked => { root.clipboard-toggled(!root.clipboard); }
+                    }
+                    ConditionalLabel { row: 6; col: 0; text: root.text.hardware; }
+                    Dropdown {
+                        row: 6;
+                        col: 1;
+                        label: root.text.hardware;
+                        items: root.hardware;
+                        current: root.hardware-current;
+                        current-text: root.hardware-text;
+                        chosen(index) => { root.hardware-chosen(index); }
+                    }
+                }
+            }
+
+            // About.
+            if root.tab == 2: HorizontalLayout {
+                padding: 8px;
+                spacing: 8px;
+                VerticalLayout {
+                    horizontal-stretch: 1;
+                    spacing: 4px;
+                    Text {
+                        text: root.text.version;
+                        font-size: 28px;
+                    }
+                    MarkdownView {
+                        vertical-stretch: 1;
+                        blocks: root.change-log;
+                    }
+                    if root.change-log-link: HorizontalLayout {
+                        alignment: center;
+                        Link {
+                            text: root.text.see-change-log;
+                            clicked => { root.see-change-log(); }
+                        }
+                    }
+                    HorizontalLayout {
+                        alignment: center;
+                        spacing: 10px;
+                        height: 36px;
+                        Text {
+                            text: root.text.donate-description;
+                            font-italic: true;
+                            vertical-alignment: center;
+                        }
+                        Rectangle {
+                            width: donate-row.preferred-width;
+                            height: 30px;
+                            border-radius: 15px;
+                            background: donate.pressed ? #0f4199 : donate.has-hover ? #007ad8 : #0467b4;
+                            accessible-role: button;
+                            accessible-label: root.text.donate;
+                            accessible-action-default => { root.open-page(4); }
+                            donate-row := HorizontalLayout {
+                                padding-left: 14px;
+                                padding-right: 14px;
+                                spacing: 6px;
+                                Image {
+                                    width: 20px;
+                                    height: 20px;
+                                    y: 5px;
+                                    source: @image-url("../assets/PaypalIcon.png");
+                                    colorize: white;
+                                }
+                                Text {
+                                    text: root.text.donate;
+                                    color: white;
+                                    font-weight: 700;
+                                    font-size: 14px;
+                                    vertical-alignment: center;
+                                }
+                            }
+                            donate := TouchArea {
+                                clicked => { root.open-page(4); }
+                            }
+                        }
+                    }
+                    Text {
+                        text: root.text.copyright;
+                        color: Theme.lighter-foreground;
+                    }
+                }
+                VerticalLayout {
+                    width: 256px;
+                    alignment: space-between;
+                    padding-bottom: 20px;
+                    Image {
+                        width: 216px;
+                        height: 216px;
+                        source: @image-url("../assets/ApplicationIcon.png");
+                    }
+                    HorizontalLayout {
+                        alignment: center;
+                        spacing: 10px;
+                        for entry[index] in [
+                            { image: @image-url("../assets/GitHub-Icon.png"), tip: root.text.github-tip },
+                            { image: @image-url("../assets/GitHub-Issue-Icon.png"), tip: root.text.issues-tip },
+                            { image: @image-url("../assets/GitHub-Documentation-Icon.png"), tip: root.text.documentation-tip },
+                            { image: @image-url("../assets/WebSite-Icon.png"), tip: root.text.website-tip },
+                        ]: Rectangle {
+                            width: 45px;
+                            height: 45px;
+                            border-radius: 8px;
+                            border-width: 1px;
+                            background: touch.pressed ? Theme.main-lighter : touch.has-hover ? Theme.tile-hover : transparent;
+                            border-color: touch.has-hover ? Theme.tile-hover-border : transparent;
+                            accessible-role: button;
+                            accessible-label: entry.tip;
+                            accessible-action-default => { root.open-page(5 + index); }
+                            Image {
+                                width: 41px;
+                                height: 41px;
+                                source: entry.image;
+                            }
+                            touch := TouchArea {
+                                clicked => { root.open-page(5 + index); }
+                            }
+                            Tooltip { text: @markdown("\{entry.tip}"); }
+                        }
+                    }
+                }
+            }
+        }
+        HorizontalLayout {
+            height: 30px;
+            padding-top: 4px;
+            alignment: end;
+            PushButton {
+                width: 100px;
+                text: root.text.save;
+                enabled: root.can-save;
+                clicked => { root.save(); }
+            }
+        }
+    }
+}

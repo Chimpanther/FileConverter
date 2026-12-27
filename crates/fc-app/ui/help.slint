@@ -1,0 +1,46 @@
+import { Theme } from "theme.slint";
+import { PushButton } from "widgets.slint";
+
+export component HelpWindow inherits Window {
+    in property <string> window-title;
+    title: root.window-title;
+    in property <string> help1;
+    in property <string> help2;
+    in property <string> help3;
+    in property <string> ok;
+    in property <image> usage;
+    callback accepted;
+
+    icon: @image-url("../assets/ApplicationIcon.png");
+    background: Theme.window-background;
+    default-font-size: 12px;
+    width: 1000px;
+    height: 880px;
+
+    VerticalLayout {
+        padding: 5px;
+        alignment: center;
+        Text {
+            text: root.help1;
+            wrap: word-wrap;
+            font-weight: 700;
+            font-size: 13.333px;
+        }
+        Rectangle { height: 4px; }
+        Text { text: root.help2; wrap: word-wrap; }
+        Text { text: root.help3; wrap: word-wrap; }
+        Rectangle { height: 7px; }
+        Image {
+            source: root.usage;
+            width: 990px;
+            height: root.usage.width > 0 ? self.width * root.usage.height / root.usage.width : 0px;
+            image-fit: fill;
+        }
+        Rectangle { height: 7px; }
+        PushButton {
+            height: 28px;
+            text: root.ok;
+            clicked => { root.accepted(); }
+        }
+    }
+}

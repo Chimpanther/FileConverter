@@ -1,0 +1,192 @@
+import { ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { TileButton, ProgressBar } from "widgets.slint";
+
+export struct JobRow {
+    output: string,
+    input: string,
+    error: string,
+    label: string,
+    // 0 unknown, 1 ready, 2 in progress, 3 done, 4 failed.
+    state: int,
+    progress: float,
+    remaining: string,
+    cancel-enabled: bool,
+}
+
+component JobCard inherits Rectangle {
+    in property <JobRow> job;
+    in property <string> converted-from;
+    in property <string> cancel-tip;
+    callback cancel;
+
+    property <color> foreground: self.job.state == 0 ? #808080 : self.job.state == 1 ? #202020 : self.job.state == 2 ? #e9ab01 : self.job.state == 3 ? #0eaf80 : #e91101;
+
+    border-radius: 8px;
+    background: self.job.state == 2 ? #fff3d1 : self.job.state == 3 ? #bffae8 : self.job.state == 4 ? #ffd4d1 : #e0e0e0;
+
+    HorizontalLayout {
+        padding-top: 4px;
+        padding-bottom: 4px;
+        content := HorizontalLayout {
+            padding: 10px;
+            spacing: 6px;
+            horizontal-stretch: 1;
+            VerticalLayout {
+                alignment: start;
+                // The two columns share the width 2.5 to 1.
+                horizontal-stretch: 5;
+                preferred-width: 1px;
+                min-width: 300px;
+                Text {
+                    height: 20px;
+                    text: root.job.output;
+                    color: #000000dd;
+                    font-weight: 700;
+                    overflow: elide;
+                }
+                HorizontalLayout {
+                    padding-left: 10px;
+                    spacing: 5px;
+                    Text {
+                        text: root.converted-from;
+                        color: #000000aa;
+                        font-size: 11px;
+                        font-italic: true;
+                    }
+                    Text {
+                        horizontal-stretch: 1;
+                        min-width: 0px;
+                        text: root.job.input;
+                        color: #000000aa;
+                        font-size: 11px;
+                        font-italic: true;
+                        overflow: elide;
+                    }
+                }
+                HorizontalLayout {
+                    padding-left: 10px;
+                    Text {
+                        text: root.job.error;
+                        color: root.foreground;
+                        font-size: 14px;
+                        wrap: word-wrap;
+                    }
+                }
+            }
+            VerticalLayout {
+                alignment: start;
+                horizontal-stretch: 2;
+                preferred-width: 1px;
+                min-width: 100px;
+                Text {
+                    height: 20px;
+                    text: root.job.label;
+                    color: root.foreground;
+                    font-weight: 700;
+                    overflow: elide;
+                }
+                ProgressBar {
+                    value: root.job.progress;
+                    fill: root.foreground;
+                }
+                Text {
+                    text: root.job.remaining;
+                    color: root.foreground;
+                }
+            }
+        }
+        Rectangle {
+            width: 64px;
+            if root.job.state == 2: TileButton {
+                x: 0px;
+                width: 58px;
+                height: 57px;
+                source: @image-url("../assets/CancelIcon.png");
+                tip: root.cancel-tip;
+                enabled: root.job.cancel-enabled;
+                clicked => { root.cancel(); }
+            }
+            if root.job.state == 3: Image {
+                width: 48px;
+                height: 48px;
+                source: @image-url("../assets/SuccessIcon.png");
+                accessible-role: image;
+            }
+            if root.job.state == 4: Image {
+                width: 48px;
+                height: 48px;
+                source: @image-url("../assets/FailIcon.png");
+                accessible-role: image;
+            }
+        }
+    }
+}
+
+export component ConversionWindow inherits Window {
+    in property <string> window-title;
+    title: root.window-title;
+    in property <string> heading;
+    in property <string> information;
+    in property <string> converted-from;
+    in property <string> cancel-tip;
+    in property <string> logs-tip;
+    in property <string> settings-tip;
+    in property <[JobRow]> jobs;
+    callback cancel(int);
+    callback show-diagnostics;
+    callback show-settings;
+
+    icon: @image-url("../assets/ApplicationIcon.png");
+    background: Theme.window-background;
+    default-font-size: 12px;
+    preferred-width: 950px;
+    preferred-height: 500px;
+    min-width: 640px;
+    min-height: 480px;
+
+    VerticalLayout {
+        padding: 10px;
+        HorizontalLayout {
+            height: 64px;
+            Text {
+                text: root.heading;
+                font-size: 18px;
+                font-weight: 700;
+                vertical-alignment: center;
+            }
+            Text {
+                horizontal-stretch: 1;
+                text: root.information;
+                font-size: 13.333px;
+                horizontal-alignment: right;
+                vertical-alignment: center;
+                overflow: elide;
+            }
+            TileButton {
+                source: @image-url("../assets/LogIcon.png");
+                tip: root.logs-tip;
+                clicked => { root.show-diagnostics(); }
+            }
+            TileButton {
+                source: @image-url("../assets/SettingsIcon.png");
+                tip: root.settings-tip;
+                clicked => { root.show-settings(); }
+            }
+        }
+        ScrollView {
+            vertical-stretch: 1;
+            VerticalLayout {
+                alignment: start;
+                padding: 5px;
+                spacing: 10px;
+                for job[index] in root.jobs: JobCard {
+                    job: job;
+                    converted-from: root.converted-from;
+                    cancel-tip: root.cancel-tip;
+                    cancel => { root.cancel(index); }
+                }
+            }
+        }
+    }
+}

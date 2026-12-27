@@ -1,0 +1,55 @@
+[package]
+name = "fc-app"
+description = "The FileConverter application: command line, user interface, diagnostics and updates"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+# Slint 1.19 needs a newer toolchain than the rest of the workspace.
+rust-version = "1.95"
+
+[lib]
+name = "fc_app"
+
+[[bin]]
+name = "FileConverter"
+path = "src/main.rs"
+
+[dependencies]
+fc-core.workspace = true
+fc-engine.workspace = true
+fc-i18n.workspace = true
+fc-settings.workspace = true
+gif = "0.14"
+thiserror = "2"
+
+[target.'cfg(windows)'.dependencies]
+fc-queue.workspace = true
+fc-windows.workspace = true
+# Used under its GPL-3.0 option.
+slint = { version = "1.19", default-features = false, features = [
+    "std",
+    "backend-winit",
+    "renderer-femtovg",
+    "renderer-software",
+    "accessibility",
+    "compat-1-18",
+    "raw-window-handle-06",
+    "unstable-winit-030",
+] }
+rfd = { version = "0.18", default-features = false }
+raw-window-handle = "0.6"
+reqwest = { version = "0.13", default-features = false, features = [
+    "blocking",
+    "native-tls",
+    "system-proxy",
+    "http2",
+] }
+
+[build-dependencies]
+slint-build = "1.19"
+embed-resource = "3"
+
+[lints]
+workspace = true

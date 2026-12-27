@@ -1,0 +1,114 @@
+import { Theme } from "theme.slint";
+import { MarkdownView, MarkdownBlock, ProgressBar } from "widgets.slint";
+
+export struct UpgradeText {
+    title: string,
+    available: string,
+    download-title: string,
+    download-description: string,
+    progress-title: string,
+    install-title: string,
+    install-description: string,
+}
+
+component ActionButton inherits Rectangle {
+    in property <image> source;
+    in property <string> title;
+    in property <string> description;
+    callback clicked;
+
+    border-radius: 3px;
+    border-width: 1px;
+    border-color: touch.has-hover ? Theme.main : Theme.border;
+    background: touch.pressed ? Theme.main-lighter : touch.has-hover ? Theme.button-hover : Theme.button-background;
+    accessible-role: button;
+    accessible-label: root.title;
+    accessible-action-default => { root.clicked(); }
+
+    HorizontalLayout {
+        padding: 10px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        spacing: 10px;
+        Image {
+            width: 64px;
+            height: 64px;
+            source: root.source;
+        }
+        VerticalLayout {
+            alignment: center;
+            horizontal-stretch: 1;
+            Text { text: root.title; font-size: 14.667px; wrap: word-wrap; }
+            Text { text: root.description; font-size: 10.667px; wrap: word-wrap; }
+        }
+    }
+    touch := TouchArea {
+        clicked => { root.clicked(); }
+    }
+}
+
+export component UpgradeWindow inherits Window {
+    in property <UpgradeText> text;
+    in property <[MarkdownBlock]> change-log;
+    in property <bool> not-started;
+    in property <bool> in-progress;
+    in property <bool> done;
+    in property <float> progress;
+    callback download;
+    callback install;
+
+    title: root.text.title;
+    icon: @image-url("../assets/ApplicationIcon.png");
+    background: Theme.window-background;
+    default-font-size: 12px;
+    preferred-width: 450px;
+    preferred-height: 450px;
+    min-width: 450px;
+    min-height: 300px;
+
+    VerticalLayout {
+        padding: 5px;
+        spacing: 5px;
+        Text {
+            text: root.text.available;
+            wrap: word-wrap;
+        }
+        Rectangle {
+            vertical-stretch: 1;
+            background: white;
+            MarkdownView {
+                blocks: root.change-log;
+            }
+        }
+        if root.not-started: ActionButton {
+            source: @image-url("../assets/DownloadIcon.png");
+            title: root.text.download-title;
+            description: root.text.download-description;
+            clicked => { root.download(); }
+        }
+        if root.in-progress: HorizontalLayout {
+            spacing: 10px;
+            Image {
+                width: 64px;
+                height: 64px;
+                source: @image-url("../assets/DownloadIcon.png");
+            }
+            VerticalLayout {
+                alignment: center;
+                horizontal-stretch: 1;
+                spacing: 5px;
+                Text { text: root.text.progress-title; font-size: 14.667px; }
+                ProgressBar {
+                    height: 30px;
+                    value: root.progress;
+                }
+            }
+        }
+        if root.done: ActionButton {
+            source: @image-url("../assets/ApplicationIcon.png");
+            title: root.text.install-title;
+            description: root.text.install-description;
+            clicked => { root.install(); }
+        }
+    }
+}
