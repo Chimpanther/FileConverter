@@ -248,6 +248,15 @@ impl Drop for Staging {
     }
 }
 
+/// Sets the flag when dropped, so that a panic releases the watcher too.
+struct SetOnDrop<'a>(&'a AtomicBool);
+
+impl Drop for SetOnDrop<'_> {
+    fn drop(&mut self) {
+        self.0.store(true, Ordering::Release);
+    }
+}
+
 /// What Magick.NET reports when it cannot open `output` for writing, as when
 /// another job holds it. The PNG coder reports the write that then fails.
 fn refused(output: &str) -> JobFailure {
@@ -411,8 +420,10 @@ impl<'a> Magick<'a> {
         let ran = AtomicBool::new(false);
         let (result, claim) = thread::scope(|scope| {
             let watcher = scope.spawn(|| self.claim_when_opened(staging, output, &ran));
+            // The scope joins the watcher even while unwinding.
+            let over = SetOnDrop(&ran);
             let result = self.run(&arguments, on_percentage);
-            ran.store(true, Ordering::Release);
+            drop(over);
             (result, watcher.join())
         });
         let claim = claim

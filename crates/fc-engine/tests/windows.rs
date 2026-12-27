@@ -959,6 +959,35 @@ fn a_refused_job_deletes_the_output_finished_before_its_cleanup() {
     assert!(!Path::new(&target).exists());
 }
 
+/// The thread watching for the output must not outlive a conversion that
+/// panics, or the job never ends.
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_panic_while_writing_a_shared_image_output_fails_the_job() {
+    let sandbox = Sandbox::new("panic");
+    let input = sandbox.add("a.png", "photo.png");
+    let mut engine = Engine::new(Arc::new(FakePlatform::new(&sandbox)), backends());
+    engine.temp_dir = sandbox.path("temp\\");
+    // Said before magick.exe is started, so no file ever appears.
+    engine.log = Arc::new(|line| {
+        assert!(
+            !line.starts_with("Execute command: magick -monitor"),
+            "boom"
+        );
+    });
+    let engine = Arc::new(engine);
+    let preset = Arc::new(preset(OutputType::Jpg));
+    let mut first = Job::new(Arc::clone(&engine), Arc::clone(&preset), &input);
+    let mut second = Job::new(engine, preset, sandbox.path("a.bmp"));
+    first.prepare();
+    second.prepare();
+    first.run();
+    let status = first.handle().status();
+    assert_eq!(status.state, JobState::Failed, "{status:?}");
+    assert!(status.failure.unwrap().to_string().contains("boom"));
+    assert_eq!(sandbox.files_in("temp"), Vec::<String>::new());
+}
+
 fn three_page_pdf(sandbox: &Sandbox) -> PathBuf {
     sandbox.magick(&[
         "-size",
