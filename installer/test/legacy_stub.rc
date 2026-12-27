@@ -1,0 +1,6 @@
+// File version of the stand-in: pass -DVERSION=major,minor,0,0 to windres.
+1 VERSIONINFO
+FILEVERSION VERSION
+PRODUCTVERSION VERSION
+BEGIN
+END

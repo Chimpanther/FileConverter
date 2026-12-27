@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A later version for the downgrade test of wine_test.py. -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="File Converter" Language="1033" Codepage="1252" Version="3.1.0"
+           Manufacturer="Adrien Allard" UpgradeCode="E3CA717B-A897-418A-BBEF-5C7E35C76E4B">
+    <Package InstallerVersion="500" InstallScope="perMachine" />
+    <Media Id="1" Cabinet="new.cab" EmbedCab="yes" />
+    <MajorUpgrade DowngradeErrorMessage="A later version of [ProductName] is already installed. Setup will now exit." />
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="File Converter">
+          <Component Id="marker" Guid="{9A1B2C3D-4E5F-4A6B-8C7D-0E1F2A3B4C5D}">
+            <File Id="marker" Name="newer-marker.txt" Source="stage/LICENSE.md" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="Application" Level="1">
+      <ComponentRef Id="marker" />
+    </Feature>
+  </Product>
+</Wix>

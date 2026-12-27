@@ -1,0 +1,18 @@
+FFmpeg
+
+ffmpeg.exe is FFmpeg 8.0.1, the "essentials" build published by gyan.dev
+(version string 8.0.1-essentials_build-www.gyan.dev). File Converter runs it
+as a separate program and ships it unmodified.
+
+The build is configured with --enable-gpl --enable-version3 and is licensed
+under the GNU General Public License version 3. The licence text distributed
+with the build is in ffmpeg-LICENSE.txt.
+
+Source code:
+  FFmpeg:            https://ffmpeg.org/releases/ffmpeg-8.0.1.tar.xz
+  Build description: https://www.gyan.dev/ffmpeg/builds/
+
+The executable statically links further libraries. "ffmpeg.exe -version" prints
+the configuration, and "ffmpeg.exe -L" the licence.
+
+Project: https://ffmpeg.org

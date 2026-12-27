@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  File Converter 3.x installer, the counterpart of Installer/Product.wxs.
+
+  WiX 3 syntax, restricted to what msitools' wixl implements. Build it with
+  tools/release.py (through tools/build-release.sh or .ps1), which stages the
+  payload, generates the magick\ and licenses\ components and passes the
+  variables used below. See docs/rewrite/RELEASE.md.
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="File Converter" Language="1033" Codepage="1252"
+           Version="$(var.ProductVersion)" Manufacturer="Adrien Allard"
+           UpgradeCode="E3CA717B-A897-418A-BBEF-5C7E35C76E4B">
+    <Package InstallerVersion="500" InstallScope="perMachine" />
+    <Media Id="1" Cabinet="files.cab" EmbedCab="yes" />
+
+    <!-- Removes 2.2.0 and every other older version. wixl has no Schedule
+         attribute, so RemoveExistingProducts is placed below, after
+         InstallInitialize as in the original. -->
+    <MajorUpgrade DowngradeErrorMessage="A later version of [ProductName] is already installed. Setup will now exit." />
+
+    <!-- The application icon for Add/Remove Programs, and the icon the
+         original executable carried for the two shortcuts. -->
+    <Icon Id="icon.ico" SourceFile="arp.ico" />
+    <Icon Id="Icon.exe" SourceFile="shortcut.ico" />
+    <Icon Id="SettingsIcon.exe" SourceFile="shortcut.ico" />
+
+    <!-- The binaries need Windows 10 (Rust's x86_64-pc-windows targets).
+         VersionNT stops at 603 on Windows 10 and 11, so the build number
+         decides. Checked before anything of an older version is removed. -->
+    <Property Id="CURRENTBUILD">
+      <RegistrySearch Id="CurrentBuild" Root="HKLM" Win64="yes" Type="raw"
+                      Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion" Name="CurrentBuildNumber" />
+    </Property>
+    <Condition Message="[ProductName] requires Windows 10 or later.">Installed OR (CURRENTBUILD &gt;= 10240)</Condition>
+
+    <Property Id="ARPPRODUCTICON" Value="icon.ico" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="MSIUSEREALADMINDETECTION" Value="1" />
+    <!-- Explorer holds the extension DLL; the Restart Manager would ask to
+         close it and fail. -->
+    <Property Id="MSIRESTARTMANAGERCONTROL" Value="Disable" />
+    <!-- Files are compared before the previous version is removed. Without
+         this, a file that has the same version or content as the old one is
+         skipped and then deleted together with the old product. -->
+    <Property Id="REINSTALLMODE" Value="amus" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="File Converter" />
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="ApplicationStartMenuShortcut" Name="File Converter" />
+      </Directory>
+    </Directory>
+
+    <!-- Component GUIDs of files that 2.2.0 also installed are unchanged. -->
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="FileConverter.exe" Guid="{EFA8CCE9-E501-4C80-AE33-710D11CC2525}">
+        <File Id="FileConverter.exe" Source="stage/FileConverter.exe" KeyPath="yes"
+              DefaultVersion="$(var.FileConverterVersion)">
+          <Shortcut Id="ApplicationStartMenuShortcut" Directory="ApplicationStartMenuShortcut"
+                    Advertise="yes" WorkingDirectory="INSTALLFOLDER" Name="File Converter"
+                    Description="Convert and compress everything in 2 clicks!" Icon="Icon.exe" />
+          <Shortcut Id="ApplicationSettingsStartMenuShortcut" Directory="ApplicationStartMenuShortcut"
+                    Advertise="yes" WorkingDirectory="INSTALLFOLDER" Name="File Converter Settings"
+                    Description="Configure the conversion and compression presets"
+                    Arguments="--settings" Icon="SettingsIcon.exe" />
+        </File>
+      </Component>
+      <Component Id="FileConverterExtension.dll" Guid="{35B28709-C56C-4F18-9A41-4B238402EE48}">
+        <File Id="FileConverterExtension.dll" Source="stage/FileConverterExtension.dll" KeyPath="yes"
+              DefaultVersion="$(var.ExtensionVersion)" />
+      </Component>
+      <Component Id="ffmpeg.exe" Guid="{BEEAAC73-C479-4080-83B1-2B1448C7378C}">
+        <File Id="ffmpeg.exe" Source="stage/ffmpeg.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="gsdll64.dll" Guid="{6925974E-AFE0-4833-B797-36AE33DF9D4D}">
+        <File Id="gsdll64.dll" Source="stage/gsdll64.dll" KeyPath="yes"
+              DefaultVersion="$(var.GsdllVersion)" />
+      </Component>
+      <Component Id="gswin64c.exe" Guid="{DC549AF7-6004-423E-BFE3-3508F4AC4682}">
+        <File Id="gswin64c.exe" Source="stage/gswin64c.exe" KeyPath="yes"
+              DefaultVersion="$(var.GswinVersion)" />
+      </Component>
+      <Component Id="Settings.default.xml" Guid="{AD58807A-2AE2-48BE-AB55-9BDE9BBE37F3}">
+        <File Id="Settings.default.xml" Source="stage/Settings.default.xml" KeyPath="yes" />
+      </Component>
+      <Component Id="README.md" Guid="{FF6ADF7B-20A1-4222-8949-DD39D315CBEC}">
+        <File Id="README.md" Source="stage/README.md" KeyPath="yes" />
+      </Component>
+      <Component Id="CHANGELOG.md" Guid="{FF0ACDA8-DCAB-44C9-8004-CBD58EF418F6}">
+        <File Id="CHANGELOG.md" Source="stage/CHANGELOG.md" KeyPath="yes" />
+      </Component>
+      <Component Id="LICENSE.md" Guid="{F082B788-F2C8-4D86-A43E-AB09CBE04D6A}">
+        <File Id="LICENSE.md" Source="stage/LICENSE.md" KeyPath="yes" />
+      </Component>
+
+      <!-- The shell extension finds the application through this value. The
+           row named "-" deletes the whole key on uninstall (what WiX writes
+           for ForceDeleteOnUninstall="yes"). -->
+      <Component Id="RegistryEntries" Guid="{1862E9DC-1B37-4AFD-85BF-2E9CFFAFA9F8}">
+        <RegistryValue Root="HKCU" Key="Software\FileConverter" Name="Path" Type="string"
+                       Value="[INSTALLFOLDER]FileConverter.exe" KeyPath="yes" />
+        <RegistryValue Root="HKCU" Key="Software\FileConverter" Name="-" Type="string" Value="" />
+      </Component>
+    </DirectoryRef>
+
+    <!-- wixl applies RemoveFolder to the directory of its component, so the
+         Start menu folder needs a component of its own. -->
+    <DirectoryRef Id="ApplicationStartMenuShortcut">
+      <Component Id="StartMenuFolder" Guid="{7C0B5B5E-2B5D-4F0E-9C53-5C0E3F5B8A41}">
+        <CreateFolder />
+        <RemoveFolder Id="RemoveStartMenuDir" On="uninstall" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="Application" Title="Installer" Level="1">
+      <ComponentRef Id="FileConverter.exe" />
+      <ComponentRef Id="FileConverterExtension.dll" />
+      <ComponentRef Id="ffmpeg.exe" />
+      <ComponentRef Id="gsdll64.dll" />
+      <ComponentRef Id="gswin64c.exe" />
+      <ComponentRef Id="Settings.default.xml" />
+      <ComponentRef Id="README.md" />
+      <ComponentRef Id="CHANGELOG.md" />
+      <ComponentRef Id="LICENSE.md" />
+      <ComponentRef Id="RegistryEntries" />
+      <ComponentRef Id="StartMenuFolder" />
+      <!-- Generated by tools/release.py. -->
+      <ComponentGroupRef Id="Harvested" />
+    </Feature>
+
+    <!-- Registration of the shell extension, as in the original. -->
+    <CustomAction Id="InstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--register-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="deferred" Impersonate="no" Return="check" />
+    <CustomAction Id="UninstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--unregister-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="deferred" Impersonate="no" Return="check" />
+    <CustomAction Id="PostInstallInit" FileKey="FileConverter.exe"
+                  ExeCommand="--post-install-init" Execute="immediate" Return="check" />
+
+    <!-- Rollback, which the original lacked. -->
+    <CustomAction Id="RollbackInstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--unregister-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="rollback" Impersonate="no" Return="ignore" />
+    <CustomAction Id="RollbackUninstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--register-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="rollback" Impersonate="no" Return="ignore" />
+    <!-- A failed upgrade restores the previous files; this lets the restored
+         version register itself again. It is named by a property because the
+         file of this package is not yet installed where it is scheduled. -->
+    <CustomAction Id="SetPreviousExe" Property="FC_PREVIOUS_EXE"
+                  Value="[INSTALLFOLDER]FileConverter.exe" />
+    <CustomAction Id="RollbackUpgradeShell" Property="FC_PREVIOUS_EXE"
+                  ExeCommand="--register-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="rollback" Impersonate="no" Return="ignore" />
+
+    <InstallExecuteSequence>
+      <Custom Action="SetPreviousExe" Sequence="1002">NOT Installed AND WIX_UPGRADE_DETECTED</Custom>
+      <!-- Before the old product is removed, so that it runs after the old
+           files are back. -->
+      <Custom Action="RollbackUpgradeShell" Sequence="1505">NOT Installed AND WIX_UPGRADE_DETECTED</Custom>
+      <RemoveExistingProducts Sequence="1510" />
+      <Custom Action="RollbackUninstallShell" Sequence="2598">(NOT UPGRADINGPRODUCTCODE) AND (REMOVE~="ALL")</Custom>
+      <Custom Action="UninstallShell" Sequence="2599">(NOT UPGRADINGPRODUCTCODE) AND (REMOVE~="ALL")</Custom>
+      <Custom Action="RollbackInstallShell" Sequence="5001">NOT Installed AND NOT WIX_UPGRADE_DETECTED</Custom>
+      <Custom Action="InstallShell" Sequence="5002">NOT Installed</Custom>
+      <Custom Action="PostInstallInit" Sequence="6601">NOT Installed</Custom>
+    </InstallExecuteSequence>
+
+    <UIRef Id="FileConverterUI" />
+  </Product>
+</Wix>

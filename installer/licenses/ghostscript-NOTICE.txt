@@ -1,0 +1,14 @@
+GPL Ghostscript
+
+gsdll64.dll and gswin64c.exe are GPL Ghostscript 10.02.1, copyright (C) 2023
+Artifex Software, Inc. File Converter uses them, unmodified, through
+ImageMagick to read PDF documents.
+
+GPL Ghostscript is licensed under the GNU Affero General Public License,
+version 3 or later. The distribution's own statement is in
+ghostscript-LICENSE.txt and the licence text in ghostscript-AGPL-3.0.txt.
+
+Source code:
+  https://github.com/ArtifexSoftware/ghostpdl/tree/ghostpdl-10.02.1
+
+Project: https://www.ghostscript.com

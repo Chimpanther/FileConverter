@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Test stand-in for the published 2.2.0 installer, for wine_test.py. It has the
+  original's UpgradeCode, version, component GUIDs, file versions, registry
+  value, shortcuts and custom action conditions. FileConverter.exe is
+  legacy_stub.c, which only records how it was called. Never distribute it.
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="File Converter" Language="1033" Codepage="1252" Version="2.2.0"
+           Manufacturer="Adrien Allard" UpgradeCode="E3CA717B-A897-418A-BBEF-5C7E35C76E4B">
+    <Package InstallerVersion="500" InstallScope="perMachine" />
+    <Media Id="1" Cabinet="old.cab" EmbedCab="yes" />
+    <MajorUpgrade DowngradeErrorMessage="A later version of [ProductName] is already installed. Setup will now exit." />
+    <Property Id="MSIRESTARTMANAGERCONTROL" Value="Disable" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="File Converter">
+          <Directory Id="LanguagesDir" Name="Languages">
+            <Directory Id="FrenchDir" Name="fr-FR">
+              <Component Id="fr.resources" Guid="{3D0C1F0A-6F0E-4B8C-9E5B-1C2A3B4C5D6E}">
+                <File Id="fr.resources" Source="old/FileConverter.resources.dll" KeyPath="yes" DefaultVersion="2.2.0.0" />
+              </Component>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="ApplicationStartMenuShortcut" Name="File Converter" />
+      </Directory>
+    </Directory>
+
+    <DirectoryRef Id="INSTALLFOLDER">
+      <Component Id="FileConverter.exe" Guid="{EFA8CCE9-E501-4C80-AE33-710D11CC2525}">
+        <File Id="FileConverter.exe" Source="old/FileConverter.exe" KeyPath="yes" DefaultVersion="2.2.0.0">
+          <Shortcut Id="ApplicationStartMenuShortcut" Directory="ApplicationStartMenuShortcut"
+                    Advertise="yes" WorkingDirectory="INSTALLFOLDER" Name="File Converter" />
+          <Shortcut Id="ApplicationSettingsStartMenuShortcut" Directory="ApplicationStartMenuShortcut"
+                    Advertise="yes" WorkingDirectory="INSTALLFOLDER" Name="File Converter Settings"
+                    Arguments="--settings" />
+        </File>
+        <RemoveFolder Id="RemoveStartMenuDir" On="uninstall" />
+      </Component>
+      <Component Id="FileConverter.exe.config" Guid="{3E003FD3-46CA-4F4F-811E-663332828229}">
+        <File Id="FileConverter.exe.config" Source="old/FileConverter.exe.config" KeyPath="yes" />
+      </Component>
+      <Component Id="FileConverterExtension.dll" Guid="{35B28709-C56C-4F18-9A41-4B238402EE48}">
+        <File Id="FileConverterExtension.dll" Source="old/FileConverterExtension.dll" KeyPath="yes" DefaultVersion="1.2.1.0" />
+      </Component>
+      <Component Id="SharpShell.dll" Guid="{566A73FB-427D-43C4-9ABC-92F2528F6D0A}">
+        <File Id="SharpShell.dll" Source="old/SharpShell.dll" KeyPath="yes" DefaultVersion="2.7.2.0" />
+      </Component>
+      <!-- These three are byte for byte what 3.0 ships. -->
+      <Component Id="ffmpeg.exe" Guid="{BEEAAC73-C479-4080-83B1-2B1448C7378C}">
+        <File Id="ffmpeg.exe" Source="stage/ffmpeg.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="gsdll64.dll" Guid="{6925974E-AFE0-4833-B797-36AE33DF9D4D}">
+        <File Id="gsdll64.dll" Source="stage/gsdll64.dll" KeyPath="yes" DefaultVersion="10.2.1.0" />
+      </Component>
+      <Component Id="gswin64c.exe" Guid="{DC549AF7-6004-423E-BFE3-3508F4AC4682}">
+        <File Id="gswin64c.exe" Source="stage/gswin64c.exe" KeyPath="yes" DefaultVersion="10.2.1.0" />
+      </Component>
+      <Component Id="LICENSE.md" Guid="{F082B788-F2C8-4D86-A43E-AB09CBE04D6A}">
+        <File Id="LICENSE.md" Source="stage/LICENSE.md" KeyPath="yes" />
+      </Component>
+      <Component Id="RegistryEntries" Guid="{1862E9DC-1B37-4AFD-85BF-2E9CFFAFA9F8}">
+        <RegistryValue Root="HKCU" Key="Software\FileConverter" Name="Path" Type="string"
+                       Value="[INSTALLFOLDER]FileConverter.exe" KeyPath="yes" />
+        <RegistryValue Root="HKCU" Key="Software\FileConverter" Name="-" Type="string" Value="" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="Application" Title="Installer" Level="1">
+      <ComponentRef Id="FileConverter.exe" />
+      <ComponentRef Id="FileConverter.exe.config" />
+      <ComponentRef Id="FileConverterExtension.dll" />
+      <ComponentRef Id="SharpShell.dll" />
+      <ComponentRef Id="ffmpeg.exe" />
+      <ComponentRef Id="gsdll64.dll" />
+      <ComponentRef Id="gswin64c.exe" />
+      <ComponentRef Id="LICENSE.md" />
+      <ComponentRef Id="fr.resources" />
+      <ComponentRef Id="RegistryEntries" />
+    </Feature>
+
+    <CustomAction Id="InstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--register-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="deferred" Impersonate="no" Return="check" />
+    <CustomAction Id="UninstallShell" FileKey="FileConverter.exe"
+                  ExeCommand="--unregister-shell-extension &quot;[INSTALLFOLDER]FileConverterExtension.dll&quot;"
+                  Execute="deferred" Impersonate="no" Return="check" />
+    <CustomAction Id="PostInstallInit" FileKey="FileConverter.exe"
+                  ExeCommand="--post-install-init" Execute="immediate" Return="check" />
+    <InstallExecuteSequence>
+      <RemoveExistingProducts Sequence="1501" />
+      <Custom Action="UninstallShell" Sequence="2599">(NOT UPGRADINGPRODUCTCODE) AND (REMOVE~="ALL")</Custom>
+      <Custom Action="InstallShell" Sequence="5001">NOT Installed</Custom>
+      <Custom Action="PostInstallInit" Sequence="6601">NOT Installed</Custom>
+    </InstallExecuteSequence>
+  </Product>
+</Wix>
