@@ -2,18 +2,54 @@
 
 use std::path::Path;
 
+use fc_windows::{AutoProxy, Route};
+
 use crate::upgrade::{Http, HttpError, save_body};
 
 pub struct Client;
 
 fn request(url: &str) -> Result<reqwest::blocking::Response, HttpError> {
-    let client = reqwest::blocking::Client::builder()
+    request_with(url, AutoProxy::of_current_user())
+}
+
+fn request_with(
+    url: &str,
+    auto: Option<AutoProxy>,
+) -> Result<reqwest::blocking::Response, HttpError> {
+    if let Some(auto) = auto {
+        let choices = match auto.route(url) {
+            Some(Route::Proxy(servers)) => servers.len(),
+            Some(Route::Direct) => 1,
+            None => 0,
+        };
+        // Each proxy of the answer in turn, as .NET's default proxy did.
+        for choice in 0..choices {
+            let auto = auto.clone();
+            // Asked for every address, redirections included.
+            let proxy = reqwest::Proxy::custom(move |url| match auto.route(url.as_str()) {
+                Some(Route::Proxy(servers)) => servers
+                    .get(choice)
+                    .or(servers.last())
+                    .map(|server| format!("http://{server}")),
+                Some(Route::Direct) | None => None,
+            });
+            match builder().proxy(proxy).build()?.get(url).send() {
+                Err(error) if error.is_connect() => {}
+                answer => return Ok(answer?.error_for_status()?),
+            }
+        }
+    }
+    // Without an answer from detection or the script, or with none of its
+    // proxies reachable, the library applies the fixed proxy settings.
+    Ok(builder().build()?.get(url).send()?.error_for_status()?)
+}
+
+fn builder() -> reqwest::blocking::ClientBuilder {
+    reqwest::blocking::Client::builder()
         // A download may take longer than the default limit on the whole
         // request.
         .timeout(None)
         .connect_timeout(std::time::Duration::from_secs(100))
-        .build()?;
-    Ok(client.get(url).send()?.error_for_status()?)
 }
 
 impl Http for Client {
@@ -72,6 +108,46 @@ mod tests {
         ]);
         assert_eq!(Client.get(&format!("{base}/a")).expect("body"), b"text");
         assert!(Client.get(&format!("{base}/b")).is_err());
+    }
+
+    #[test]
+    fn a_configuration_script_is_obeyed_after_redirections_too() {
+        // Stands for the proxy: it is asked for the full address.
+        let proxy = serve(vec![("200 OK", b"through the proxy".to_vec())]);
+        let proxy = proxy.trim_start_matches("http://");
+        let script = format!(
+            "function FindProxyForURL(url, host) {{\n\
+             if (host == \"proxied.invalid\") return \"PROXY {proxy}\";\n\
+             return \"DIRECT\";\n}}\n"
+        );
+        // WinHTTP may or may not keep the script between questions.
+        let scripts = serve(vec![("200 OK", script.into_bytes()); 8]);
+        // Reached directly, and sends the request on to a proxied host.
+        let origin = serve(vec![(
+            "302 Found\r\nLocation: http://proxied.invalid/version.xml",
+            Vec::new(),
+        )]);
+        let auto = AutoProxy::from_script(&format!("{scripts}/proxy.pac"));
+        let response = request_with(&format!("{origin}/version.xml"), Some(auto))
+            .expect("answered by the proxy");
+        assert_eq!(response.text().expect("body"), "through the proxy");
+    }
+
+    #[test]
+    fn an_unreachable_proxy_of_a_script_is_passed_over() {
+        // A port that was just free: nothing listens there.
+        let dead = std::net::TcpListener::bind("127.0.0.1:0")
+            .and_then(|listener| listener.local_addr())
+            .expect("a local port");
+        let origin = serve(vec![("200 OK", b"directly".to_vec())]);
+        let url = format!("{origin}/version.xml");
+        let script =
+            format!("function FindProxyForURL(url, host) {{ return \"PROXY {dead}\"; }}\n");
+        let scripts = serve(vec![("200 OK", script.into_bytes()); 8]);
+        let auto = AutoProxy::from_script(&format!("{scripts}/proxy.pac"));
+        assert_eq!(auto.route(&url), Some(Route::Proxy(vec![dead.to_string()])));
+        let response = request_with(&url, Some(auto)).expect("reached without the proxy");
+        assert_eq!(response.text().expect("body"), "directly");
     }
 
     #[test]

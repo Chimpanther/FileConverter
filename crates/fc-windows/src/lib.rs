@@ -34,7 +34,11 @@ mod locale;
 mod office;
 mod platform;
 #[allow(unsafe_code)]
+mod proxy;
+#[allow(unsafe_code)]
 mod registry;
+#[allow(unsafe_code)]
+mod session_end;
 #[allow(unsafe_code)]
 mod shell;
 #[allow(unsafe_code)]
@@ -54,6 +58,8 @@ pub use dialog::{ask_yes_no, show_error};
 pub use folders::user_data_dir;
 pub use locale::ui_culture_name;
 pub use platform::WindowsPlatform;
+pub use proxy::{AutoProxy, Route};
+pub use session_end::SessionEndListener;
 pub use shell::shell_open;
 pub use shell_extension::{
     RegistrationError, SHELL_EXTENSION_CLSID, register_shell_extension, unregister_shell_extension,

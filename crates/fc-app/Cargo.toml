@@ -47,6 +47,14 @@ reqwest = { version = "0.13", default-features = false, features = [
     "http2",
 ] }
 
+[target.'cfg(windows)'.dev-dependencies.windows]
+version = "0.101"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+]
+
 [build-dependencies]
 slint-build = "1.19"
 embed-resource = "3"

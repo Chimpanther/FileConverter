@@ -101,6 +101,8 @@ pub fn run_with(config: Config) -> ExitCode {
     {
         app.error(&chain(&error), None);
     }
+    // `finish` can block without retrieving messages.
+    app.session_end.borrow_mut().take();
     let code = app.finish();
     CURRENT.with(|current| current.borrow_mut().take());
     ExitCode::from(code)
@@ -156,6 +158,10 @@ struct App {
     change_log_link_used: Cell<bool>,
     auto_exit_cancelled: Cell<bool>,
     ending: Cell<bool>,
+    /// Windows is logging off or shutting down (`isSessionEnding`).
+    session_ending: Cell<bool>,
+    /// The window that hears of it, for the launches that open windows.
+    session_end: RefCell<Option<fc_windows::SessionEndListener>>,
 }
 
 /// Local time, with the date formats of the current language: a thread's log
@@ -214,6 +220,8 @@ impl App {
             change_log_link_used: Cell::new(false),
             auto_exit_cancelled: Cell::new(false),
             ending: Cell::new(false),
+            session_ending: Cell::new(false),
+            session_end: RefCell::default(),
         })
     }
 
@@ -365,6 +373,7 @@ impl App {
             .backend_name("winit".into())
             .select();
         let Err(error) = selected else {
+            self.watch_session_end();
             return true;
         };
         self.error(&chain(&error), None);
@@ -376,6 +385,14 @@ impl App {
         false
     }
 
+    fn watch_session_end(&self) {
+        let listener = fc_windows::SessionEndListener::new(|| with_app(|app| app.session_ending()));
+        match listener {
+            Ok(listener) => *self.session_end.borrow_mut() = Some(listener),
+            Err(error) => self.log(&format!("Cannot watch for the end of the session: {error}")),
+        }
+    }
+
     /// `RunConversions`, then the windows the request asks for.
     fn run_request(self: &Rc<Self>, request: Request) {
         if !self.ensure_settings() {
@@ -385,6 +402,10 @@ impl App {
         }
         if self.first_error.get() != 0 {
             self.error("An error happened during the initialization.", None);
+        }
+        // The session may have ended while a message box was open.
+        if self.ending.get() {
+            return;
         }
         let Some(settings) = self.settings.borrow().clone() else {
             return;
@@ -640,19 +661,46 @@ impl App {
         }
     }
 
-    /// `OnExit`: wait for the conversions, start the downloaded installer,
-    /// save `Registry.xml` and close the logs. Returns the exit code.
+    /// `OnSessionEnding`: the original shuts down, which runs its exit
+    /// handling. That happens here and now, as Windows may end the process
+    /// before the event loop returns.
+    fn session_ending(&self) {
+        if self.session_ending.replace(true) {
+            return;
+        }
+        self.exit();
+        self.shutdown();
+    }
+
+    /// Closes the windows and waits for the conversions; then the exit
+    /// handling, unless the end of the session has run it. Returns the exit
+    /// code.
     fn finish(&self) -> u8 {
         let windows = std::mem::take(&mut *self.windows.borrow_mut());
         if let Some(window) = &windows.main {
             let _ = window.hide();
         }
         drop(windows);
+        // The session may end during the wait below, with nothing left to hear
+        // of it. A failure is reported by the exit handling, which saves again.
+        if !self.session_ending.get()
+            && let Some(registry) = self.registry.borrow().as_ref()
+        {
+            let _ = self.store.save_registry(registry);
+        }
         // Conversions continue after their window is closed.
         conversion::wait(self);
+        if !self.session_ending.get() {
+            self.exit();
+        }
+        u8::try_from(self.first_error.get()).unwrap_or(1)
+    }
 
+    /// `OnExit`: start the downloaded installer unless the session is ending,
+    /// save `Registry.xml` and close the logs.
+    fn exit(&self) {
         self.log("Exit application.");
-        let step = self.upgrade.borrow().exit_step(false);
+        let step = self.upgrade.borrow().exit_step(self.session_ending.get());
         match step {
             ExitStep::Nothing => {}
             ExitStep::InvalidPath => self.error(english::INVALID_INSTALLER_PATH, None),
@@ -663,10 +711,15 @@ impl App {
         if let Some(registry) = registry
             && let Err(error) = self.store.save_registry(&registry)
         {
-            self.error(&english::cant_save_registry(chain(&error)), None);
+            let message = english::cant_save_registry(chain(&error));
+            if self.session_ending.get() {
+                // A message box would hold up the log off.
+                self.diagnostics.error(&message);
+            } else {
+                self.error(&message, None);
+            }
         }
         self.diagnostics.release();
-        u8::try_from(self.first_error.get()).unwrap_or(1)
     }
 
     fn install(&self, installer: &std::path::Path) {
