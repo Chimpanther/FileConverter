@@ -28,6 +28,32 @@ const FOREIGN_VARIABLES: [&str; 4] = [
 /// Prefixes ImageMagick puts before its messages.
 const PROGRAM_PREFIXES: [&str; 4] = ["magick.exe: ", "magick: ", "identify.exe: ", "identify: "];
 
+/// `input` as `magick` has to be given it to read that very file: it expands `%`
+/// escapes in the name of an image it is asked to convert (`y%d.png` reads
+/// `y0.png`), which Magick.NET did not. `identify` takes names literally, and
+/// output names are expanded by both, so neither goes through this.
+fn literal(input: &str) -> String {
+    input.replace('%', "%%")
+}
+
+/// Fails unless `input` is a file. `magick` takes a missing name containing
+/// `[..]` or `{..}` as a pattern and would read another file, where Magick.NET
+/// reports the missing one.
+pub(crate) fn require_input(input: &str) -> Result<(), JobFailure> {
+    if files::is_file(input) {
+        Ok(())
+    } else {
+        Err(JobFailure::Exception(format!(
+            "unable to open image '{input}': No such file or directory"
+        )))
+    }
+}
+
+/// The input argument for one page of a document.
+pub(crate) fn page_spec(input: &str, page: usize) -> String {
+    format!("{}[{page}]", literal(input))
+}
+
 /// The input argument for a single-image read: the forced format the original
 /// sets for some extensions, and the first frame.
 pub(crate) fn read_spec(input: &str) -> String {
@@ -37,7 +63,7 @@ pub(crate) fn read_spec(input: &str) -> String {
         ".dng" => "dng:",
         _ => "",
     };
-    format!("{format}{input}[0]")
+    format!("{format}{}[0]", literal(input))
 }
 
 /// The percentage Magick.NET applies for a scale factor: a whole number,
@@ -243,6 +269,7 @@ impl<'a> Magick<'a> {
 
     /// The number of images in a document.
     pub(crate) fn page_count(&self, input: &str) -> Result<usize, JobFailure> {
+        require_input(input)?;
         let arguments = ["identify", "-format", "x\\n", input].map(str::to_owned);
         let output = self.run(&arguments, |_| {})?;
         Ok(output.lines().filter(|line| !line.is_empty()).count())
@@ -327,6 +354,13 @@ mod tests {
         assert_eq!(read_spec("C:\\a\\p.CR2"), "cr2:C:\\a\\p.CR2[0]");
         assert_eq!(read_spec("C:\\a\\p.avif"), "avif:C:\\a\\p.avif[0]");
         assert_eq!(read_spec("C:\\a\\p.gif"), "C:\\a\\p.gif[0]");
+    }
+
+    #[test]
+    fn percent_signs_in_input_names_are_not_expanded() {
+        assert_eq!(read_spec("C:\\a%d\\y%%.png"), "C:\\a%%d\\y%%%%.png[0]");
+        assert_eq!(read_spec("C:\\100%.dng"), "dng:C:\\100%%.dng[0]");
+        assert_eq!(page_spec("C:\\y%d.pdf", 2), "C:\\y%%d.pdf[2]");
     }
 
     #[test]

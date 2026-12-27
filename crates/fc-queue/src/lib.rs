@@ -180,6 +180,11 @@ impl<H: JobControl> QueueHandle<H> {
         &self.jobs
     }
 
+    /// Whether [`wait`](Self::wait) would return without blocking.
+    pub fn is_finished(&self) -> bool {
+        self.scheduler.is_finished()
+    }
+
     /// Blocks until every job's thread has returned, including failed jobs
     /// that are still cleaning up after the queue reported it finished.
     pub fn wait(self) -> QueueOutcome {

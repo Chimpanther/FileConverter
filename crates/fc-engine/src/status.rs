@@ -80,6 +80,8 @@ pub(crate) struct Shared {
     sub_jobs: Mutex<Vec<Arc<Shared>>>,
     parent: Option<(Weak<Shared>, Mirror)>,
     user_can_cancel: bool,
+    /// Set on a sub-job whose success settles its owner's result too.
+    decides_for_owner: AtomicBool,
 }
 
 impl fmt::Debug for Shared {
@@ -131,6 +133,7 @@ impl Shared {
             sub_jobs: Mutex::new(Vec::new()),
             parent,
             user_can_cancel,
+            decides_for_owner: AtomicBool::new(false),
         }
     }
 
@@ -249,9 +252,23 @@ impl Shared {
         })
     }
 
+    /// For a sub-job that applies the input action itself: from the moment it
+    /// commits, its owner cannot be cancelled either, and it fails instead if
+    /// the owner already was.
+    pub(crate) fn decide_for_owner(&self) {
+        self.decides_for_owner.store(true, Ordering::SeqCst);
+    }
+
     /// Decides the result of the conversion: `false` if it failed, otherwise
     /// `true`, after which it can no longer be cancelled.
     pub(crate) fn commit(&self) -> bool {
+        if self.decides_for_owner.load(Ordering::SeqCst)
+            && self.state() != JobState::Failed
+            && let Some((owner, _)) = self.parent()
+            && !owner.commit()
+        {
+            self.fail(owner.failure().unwrap_or(JobFailure::Canceled));
+        }
         self.update(|inner| {
             inner.committing = inner.status.state != JobState::Failed;
             inner.committing
@@ -409,6 +426,46 @@ mod tests {
         shared.finish();
         assert_eq!(shared.state(), JobState::Done);
         assert_eq!(shared.failure(), None);
+    }
+
+    fn running(shared: Arc<Shared>) -> Arc<Shared> {
+        shared.mark_ready();
+        assert!(shared.begin());
+        shared
+    }
+
+    #[test]
+    fn a_step_that_decides_for_its_owner_makes_it_uncancellable() {
+        let owner = running(Shared::new("C:\\a.avi", true));
+        let step = running(owner.sub_job("C:\\a.avi", true, Mirror::Nothing));
+        step.decide_for_owner();
+        assert!(owner.status().cancelable);
+        assert!(step.commit());
+        assert!(!owner.status().cancelable);
+        owner.cancel();
+        assert_eq!(owner.failure(), None);
+    }
+
+    #[test]
+    fn a_step_that_decides_for_its_owner_fails_when_the_owner_was_cancelled() {
+        let owner = running(Shared::new("C:\\a.avi", true));
+        // Cancelled before the step started, so the cancel did not reach it.
+        let step = owner.sub_job("C:\\a.avi", true, Mirror::Nothing);
+        owner.cancel();
+        let step = running(step);
+        step.decide_for_owner();
+        assert!(!step.commit());
+        assert_eq!(step.failure(), Some(JobFailure::Canceled));
+    }
+
+    #[test]
+    fn a_failed_step_leaves_its_owner_cancellable() {
+        let owner = running(Shared::new("C:\\a.avi", true));
+        let step = running(owner.sub_job("C:\\a.avi", true, Mirror::Nothing));
+        step.decide_for_owner();
+        step.fail(JobFailure::FfmpegLaunchFailed);
+        assert!(!step.commit());
+        assert!(owner.status().cancelable);
     }
 
     #[test]

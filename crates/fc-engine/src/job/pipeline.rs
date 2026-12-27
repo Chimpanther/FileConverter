@@ -355,6 +355,7 @@ impl Job {
         if is_pdf(&self.input) {
             self.convert_pdf()
         } else {
+            magick::require_input(&self.input)?;
             let read = [magick::read_spec(&self.input)];
             self.write_image(&read, false, 0, 1)
         }
@@ -385,10 +386,11 @@ impl Job {
             self.set_current_output(page);
             self.engine
                 .log(&format!("Write page {}/{pages}.", page + 1));
+            magick::require_input(&self.input)?;
             let read = [
                 "-density".to_owned(),
                 f64::from(dpi).to_string(),
-                format!("{}[{page}]", self.input),
+                magick::page_spec(&self.input, page),
             ];
             self.write_image(&read, true, page, pages)?;
         }
@@ -439,10 +441,15 @@ impl Job {
             run_step(&mut png)?;
         }
         self.engine.log("Convert png intermediate image to gif.");
+        // The FFmpeg step carries the user's preset, so it applies the input
+        // action to what it reads.
+        let consumes_input = reads_input && self.preset.post_action != PostConversionAction::None;
+        if consumes_input {
+            // A cancel accepted after that would delete the GIF as well.
+            gif.shared.decide_for_owner();
+        }
         run_step(&mut gif)?;
-        // The FFmpeg step carries the user's preset, so it has already applied
-        // the input action to what it read.
-        self.input_consumed = reads_input && self.preset.post_action != PostConversionAction::None;
+        self.input_consumed = consumes_input;
 
         match intermediate {
             Some(path) => self.delete_intermediate(&path),

@@ -22,7 +22,9 @@ use fc_core::preset::keys;
 use fc_core::template::{DateLocale, KnownFolders, LocalTime, TemplateContext};
 use fc_core::{ConversionPreset, OfficeApp, OutputType, PostConversionAction};
 use fc_engine::platform::{CdError, Platform};
-use fc_engine::{Engine, Job, JobEvent, JobFailure, JobNotice, JobStage, JobState, JobStatus};
+use fc_engine::{
+    Engine, Job, JobEvent, JobFailure, JobHandle, JobNotice, JobStage, JobState, JobStatus,
+};
 use fc_queue::{QueueEvent, QueueOptions};
 
 fn backends() -> String {
@@ -117,6 +119,30 @@ impl Sandbox {
             .unwrap();
         assert!(status.success());
     }
+
+    /// An image called exactly `name`: ImageMagick expands `%` in the names it
+    /// writes, so it is written elsewhere and renamed.
+    fn image(&self, name: &str, size: &str, frames: usize) {
+        let extension = Path::new(name).extension().unwrap().to_string_lossy();
+        let made = format!("made.{extension}");
+        let mut arguments = vec!["-size", size];
+        arguments.extend(std::iter::repeat_n("xc:red", frames));
+        arguments.push(&made);
+        self.magick(&arguments);
+        fs::rename(self.0.join(&made), self.0.join(name)).unwrap();
+    }
+
+    /// `WIDTHxHEIGHT` of the first image of a file.
+    fn size(&self, name: &str) -> String {
+        let output = Command::new(format!("{}\\magick\\bin\\magick.exe", backends()))
+            .current_dir(&self.0)
+            .args(["identify", "-format", "%wx%h\n", name])
+            .output()
+            .unwrap();
+        assert!(output.status.success(), "{name}: {output:?}");
+        let text = String::from_utf8_lossy(&output.stdout);
+        text.lines().next().unwrap().to_owned()
+    }
 }
 
 impl Drop for Sandbox {
@@ -147,6 +173,9 @@ struct FakePlatform {
     office_export: Result<PathBuf, String>,
     reading: AtomicUsize,
     most_reading: AtomicUsize,
+    /// Cancelled from inside the next timestamp copy, which is between a
+    /// conversion succeeding and its input action.
+    cancel_while_finishing: Mutex<Option<JobHandle>>,
 }
 
 impl FakePlatform {
@@ -160,6 +189,7 @@ impl FakePlatform {
             office_export: Err(String::new()),
             reading: AtomicUsize::new(0),
             most_reading: AtomicUsize::new(0),
+            cancel_while_finishing: Mutex::new(None),
         }
     }
 }
@@ -215,6 +245,9 @@ impl Platform for FakePlatform {
     }
 
     fn copy_file_times(&self, from: &str, to: &str) -> std::io::Result<()> {
+        if let Some(job) = self.cancel_while_finishing.lock().unwrap().take() {
+            job.cancel();
+        }
         let source = fs::metadata(from)?;
         let times = FileTimes::new()
             .set_accessed(source.accessed()?)
@@ -526,6 +559,128 @@ fn an_unsupported_rotation_is_noticed_and_ignored() {
     let (status, notices) = convert(&plain_engine(&sandbox), preset, &input);
     assert_done(&status);
     assert_eq!(notices, [JobNotice::UnsupportedRotation("45".to_owned())]);
+}
+
+/// A cancel arriving once the FFmpeg step of a GIF has succeeded must not
+/// delete the GIF after that step has already disposed of the input.
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_late_cancel_cannot_lose_both_the_gif_and_its_input() {
+    for action in [
+        PostConversionAction::Delete,
+        PostConversionAction::MoveInArchiveFolder,
+    ] {
+        let sandbox = Sandbox::new("late-cancel");
+        let input = sandbox.add("a.mp4", "clip.mp4");
+        let platform = Arc::new(FakePlatform::new(&sandbox));
+        let mut job = Job::new(
+            engine(&sandbox, Arc::clone(&platform)),
+            Arc::new(with_action(OutputType::Gif, action)),
+            &input,
+        );
+        job.prepare();
+        *platform.cancel_while_finishing.lock().unwrap() = Some(job.handle());
+        job.run();
+        assert!(platform.cancel_while_finishing.lock().unwrap().is_none());
+        assert_done(&job.handle().status());
+        assert!(sandbox.exists("a.gif"), "{action:?}");
+        assert!(!sandbox.exists("a.mp4"), "{action:?}");
+    }
+}
+
+#[test]
+#[ignore = "needs the Windows backends"]
+fn percent_signs_in_image_names_read_that_very_file() {
+    let sandbox = Sandbox::new("percent-input");
+    let engine = plain_engine(&sandbox);
+    fs::create_dir(sandbox.0.join("d%d")).unwrap();
+    fs::create_dir(sandbox.0.join("d0")).unwrap();
+    // The second name of each pair is what ImageMagick makes of the first.
+    for (name, decoy) in [
+        ("y%d.png", "y0.png"),
+        ("r%%.png", "r%.png"),
+        ("d%d\\a.png", "d0\\a.png"),
+    ] {
+        sandbox.image(name, "40x30", 1);
+        sandbox.image(decoy, "11x11", 1);
+        let mut preset = with_action(OutputType::Jpg, PostConversionAction::Delete);
+        // Output names are expanded, folders included, so keep `%` out of it.
+        preset.output_file_name_template = Some(sandbox.path("out"));
+        let (status, _) = convert(&engine, preset, &sandbox.path(name));
+        assert_done(&status);
+        assert_eq!(sandbox.size("out.jpg"), "40x30", "{name}");
+        assert!(!sandbox.exists(name) && sandbox.exists(decoy), "{name}");
+        fs::remove_file(sandbox.path("out.jpg")).unwrap();
+    }
+
+    // The PNG steps of GIF and icon conversions.
+    for output in [OutputType::Gif, OutputType::Ico] {
+        sandbox.image("g%d.jpg", "40x30", 1);
+        sandbox.image("g0.jpg", "11x11", 1);
+        let mut preset = preset(output);
+        preset.output_file_name_template = Some("(p)out".to_owned());
+        let (status, _) = convert(&engine, preset, &sandbox.path("g%d.jpg"));
+        assert_done(&status);
+        let path = &status.output_path;
+        if output == OutputType::Gif {
+            assert_eq!(sandbox.size(path), "40x30");
+        } else {
+            // The width and height bytes of the only directory entry: clamped
+            // from 40x30, where the decoy would give 8x8.
+            assert_eq!(fs::read(path).unwrap()[6..8], [16, 12]);
+        }
+        fs::remove_file(path).unwrap();
+    }
+
+    // Every page of a document.
+    sandbox.image("p%d.pdf", "40x30", 2);
+    sandbox.image("p0.pdf", "11x11", 1);
+    let mut preset = preset(OutputType::Png);
+    preset.output_file_name_template = Some("(p)page".to_owned());
+    preset.settings.set(keys::IMAGE_SCALE, "0.36");
+    let (status, _) = convert(&engine, preset, &sandbox.path("p%d.pdf"));
+    assert_done(&status);
+    assert_eq!(sandbox.size("page.png"), "40x30");
+    assert_eq!(sandbox.size("page (2).png"), "40x30");
+}
+
+/// `magick` reads `a1.png` when asked for a missing `a[1].png`.
+#[test]
+#[ignore = "needs the Windows backends"]
+fn a_missing_image_is_not_replaced_by_one_matching_it_as_a_pattern() {
+    let sandbox = Sandbox::new("glob");
+    let engine = plain_engine(&sandbox);
+    sandbox.image("a1.png", "11x11", 1);
+    sandbox.image("b1.pdf", "11x11", 1);
+    let missing = |status: &JobStatus| {
+        assert!(
+            matches!(&status.failure, Some(JobFailure::Exception(message))
+                if message.starts_with("unable to open image")),
+            "{status:?}"
+        );
+    };
+    for name in ["a[1].png", "a{1}.png"] {
+        let (status, _) = convert(&engine, preset(OutputType::Jpg), &sandbox.path(name));
+        missing(&status);
+        assert!(!Path::new(&status.output_path).exists(), "{name}");
+    }
+    let (status, _) = convert(&engine, preset(OutputType::Png), &sandbox.path("b[1].pdf"));
+    assert_failed(&status, &JobFailure::InitializationFailed);
+
+    // Removed while waiting in the queue.
+    for (name, fixture_name) in [("a[1].png", "alpha.png"), ("b[1].pdf", "pages.pdf")] {
+        let input = sandbox.add(name, fixture_name);
+        let mut job = Job::new(
+            Arc::clone(&engine),
+            Arc::new(preset(OutputType::Jpg)),
+            &input,
+        );
+        job.prepare();
+        fs::remove_file(&input).unwrap();
+        job.run();
+        missing(&job.handle().status());
+    }
+    assert_eq!(sandbox.files_in(""), ["a1.png", "b1.pdf", "music", "temp"]);
 }
 
 #[test]
