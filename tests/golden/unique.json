@@ -1,0 +1,149 @@
+[
+ {
+  "id": "unique/0",
+  "op": "unique",
+  "files": [],
+  "blacklist": [],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a.mp3"
+  }
+ },
+ {
+  "id": "unique/1",
+  "op": "unique",
+  "files": [
+   "a.mp3"
+  ],
+  "blacklist": [],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a (2).mp3"
+  }
+ },
+ {
+  "id": "unique/2",
+  "op": "unique",
+  "files": [
+   "a.mp3",
+   "a (2).mp3",
+   "a (3).mp3"
+  ],
+  "blacklist": [],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a (4).mp3"
+  }
+ },
+ {
+  "id": "unique/3",
+  "op": "unique",
+  "files": [
+   "a (2).mp3"
+  ],
+  "blacklist": [],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a.mp3"
+  }
+ },
+ {
+  "id": "unique/4",
+  "op": "unique",
+  "files": [],
+  "blacklist": [
+   "a.mp3"
+  ],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a (2).mp3"
+  }
+ },
+ {
+  "id": "unique/5",
+  "op": "unique",
+  "files": [
+   "a.mp3"
+  ],
+  "blacklist": [
+   "a (2).mp3"
+  ],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a (3).mp3"
+  }
+ },
+ {
+  "id": "unique/6",
+  "op": "unique",
+  "files": [],
+  "blacklist": [
+   "A.MP3"
+  ],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a.mp3"
+  }
+ },
+ {
+  "id": "unique/7",
+  "op": "unique",
+  "files": [
+   "A.MP3"
+  ],
+  "blacklist": [],
+  "path": "a.mp3",
+  "expected": {
+   "name": "a (2).mp3"
+  }
+ },
+ {
+  "id": "unique/8",
+  "op": "unique",
+  "files": [
+   "b"
+  ],
+  "blacklist": [],
+  "path": "b",
+  "expected": {
+   "name": "b (2)"
+  }
+ },
+ {
+  "id": "unique/9",
+  "op": "unique",
+  "files": [
+   ".hidden"
+  ],
+  "blacklist": [],
+  "path": ".hidden",
+  "expected": {
+   "name": " (2).hidden"
+  }
+ },
+ {
+  "id": "unique/10",
+  "op": "unique",
+  "files": [
+   "x.tar.gz"
+  ],
+  "blacklist": [],
+  "path": "x.tar.gz",
+  "expected": {
+   "name": "x.tar (2).gz"
+  }
+ },
+ {
+  "id": "unique/11",
+  "op": "unique",
+  "files": [
+   "a (2).mp3",
+   "a (2) (2).mp3"
+  ],
+  "blacklist": [],
+  "path": "a (2).mp3",
+  "expected": {
+   "name": "a (2) (3).mp3"
+  }
+ }
+]

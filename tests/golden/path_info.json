@@ -1,0 +1,474 @@
+[
+ {
+  "id": "path_info/0",
+  "op": "path_info",
+  "path": "C:\\a\\b.txt",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "b.txt",
+   "drive": "C:\\",
+   "directories": [
+    "a"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/1",
+  "op": "path_info",
+  "path": "C:\\b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/2",
+  "op": "path_info",
+  "path": "C:\\.hidden",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": ".hidden",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/3",
+  "op": "path_info",
+  "path": "C:\\a\\.hidden",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": ".hidden",
+   "drive": "C:\\",
+   "directories": [
+    "a"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/4",
+  "op": "path_info",
+  "path": "C:\\a\\b.",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "b.",
+   "drive": "C:\\",
+   "directories": [
+    "a"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/5",
+  "op": "path_info",
+  "path": "C:\\a\\ ",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": " ",
+   "drive": "C:\\",
+   "directories": [
+    "a"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/6",
+  "op": "path_info",
+  "path": "c:\\A\\B",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "c:\\",
+   "on_cd": false,
+   "file_name": "B",
+   "drive": "c:\\",
+   "directories": [
+    "A"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/7",
+  "op": "path_info",
+  "path": "C:/a/b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": false,
+   "drive_letter": "",
+   "on_cd": false,
+   "file_name": "C:/a/b",
+   "drive": null,
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/8",
+  "op": "path_info",
+  "path": "C:\\a\\\\b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "b",
+   "drive": "C:\\",
+   "directories": [
+    "a",
+    ""
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/9",
+  "op": "path_info",
+  "path": "\\\\server\\share\\f",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": false,
+   "drive_letter": "",
+   "on_cd": false,
+   "file_name": "f",
+   "drive": "\\\\server\\",
+   "directories": [
+    "share"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/10",
+  "op": "path_info",
+  "path": "\\\\server\\f",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": false,
+   "drive_letter": "",
+   "on_cd": false,
+   "file_name": "f",
+   "drive": "\\\\server\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/11",
+  "op": "path_info",
+  "path": "relative\\f",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": false,
+   "drive_letter": "",
+   "on_cd": false,
+   "file_name": "f",
+   "drive": null,
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/12",
+  "op": "path_info",
+  "path": "C:",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": false,
+   "drive_letter": "",
+   "on_cd": false,
+   "file_name": "C:",
+   "drive": null,
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/13",
+  "op": "path_info",
+  "path": "C:\\",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/14",
+  "op": "path_info",
+  "path": "C:\\a|b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a|b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/15",
+  "op": "path_info",
+  "path": "C:\\a?b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a?b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/16",
+  "op": "path_info",
+  "path": "C:\\a*b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a*b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/17",
+  "op": "path_info",
+  "path": "C:\\a\"b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a\"b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/18",
+  "op": "path_info",
+  "path": "C:\\a<b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a<b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/19",
+  "op": "path_info",
+  "path": "C:\\a:b",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "a:b",
+   "drive": "C:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/20",
+  "op": "path_info",
+  "path": "C:\\ø\\🎉.x",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "🎉.x",
+   "drive": "C:\\",
+   "directories": [
+    "ø"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/21",
+  "op": "path_info",
+  "path": "E:\\Track03.cda",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "E:\\",
+   "on_cd": true,
+   "file_name": "Track03.cda",
+   "drive": "E:\\",
+   "directories": [],
+   "cda_track": 3
+  }
+ },
+ {
+  "id": "path_info/22",
+  "op": "path_info",
+  "path": "E:\\Track123.cda",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "E:\\",
+   "on_cd": true,
+   "file_name": "Track123.cda",
+   "drive": "E:\\",
+   "directories": [],
+   "cda_track": 123
+  }
+ },
+ {
+  "id": "path_info/23",
+  "op": "path_info",
+  "path": "E:\\Music\\Track03.cda",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "E:\\",
+   "on_cd": true,
+   "file_name": "Track03.cda",
+   "drive": "E:\\",
+   "directories": [
+    "Music"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/24",
+  "op": "path_info",
+  "path": "e:\\track03.cda",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "e:\\",
+   "on_cd": false,
+   "file_name": "track03.cda",
+   "drive": "e:\\",
+   "directories": [],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/25",
+  "op": "path_info",
+  "path": "Z:\\x\\y\\z.w",
+  "cd_drives": "E",
+  "expected": {
+   "valid": true,
+   "drive_letter_valid": true,
+   "drive_letter": "Z:\\",
+   "on_cd": false,
+   "file_name": "z.w",
+   "drive": "Z:\\",
+   "directories": [
+    "x",
+    "y"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/26",
+  "op": "path_info",
+  "path": "C:\\a\\line\nbreak",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "line\nbreak",
+   "drive": "C:\\",
+   "directories": [
+    "a"
+   ],
+   "cda_track": null
+  }
+ },
+ {
+  "id": "path_info/27",
+  "op": "path_info",
+  "path": "\\\\?\\C:\\a\\b.txt",
+  "cd_drives": "E",
+  "expected": {
+   "valid": false,
+   "drive_letter_valid": true,
+   "drive_letter": "C:\\",
+   "on_cd": false,
+   "file_name": "b.txt",
+   "drive": null,
+   "directories": [],
+   "cda_track": null
+  }
+ }
+]

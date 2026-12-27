@@ -1,0 +1,1119 @@
+[
+ {
+  "id": "classify/all",
+  "op": "classify",
+  "extensions": [
+   "3gp",
+   "3gpp",
+   "aac",
+   "aiff",
+   "ape",
+   "arw",
+   "avi",
+   "avif",
+   "bik",
+   "bmp",
+   "cda",
+   "cr2",
+   "dds",
+   "dng",
+   "doc",
+   "docx",
+   "exr",
+   "flac",
+   "flv",
+   "gif",
+   "heic",
+   "ico",
+   "jfif",
+   "jpg",
+   "jpeg",
+   "m4a",
+   "m4b",
+   "m4v",
+   "mkv",
+   "mov",
+   "mp3",
+   "mp4",
+   "mpg",
+   "mpeg",
+   "nef",
+   "odp",
+   "ods",
+   "odt",
+   "oga",
+   "ogg",
+   "ogv",
+   "opus",
+   "pdf",
+   "png",
+   "ppt",
+   "pptx",
+   "psd",
+   "raf",
+   "rm",
+   "svg",
+   "tga",
+   "tif",
+   "tiff",
+   "ts",
+   "vob",
+   "wav",
+   "webm",
+   "webp",
+   "wma",
+   "wmv",
+   "xls",
+   "xlsx",
+   "xcf",
+   "JPG",
+   "Mp4",
+   "",
+   "zip",
+   "txt"
+  ],
+  "expected": {
+   "extensions": {
+    "3gp": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "3gpp": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "aac": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "aiff": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "ape": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "arw": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "avi": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "avif": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "bik": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "bmp": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "cda": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "cr2": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "dds": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "dng": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "doc": {
+     "category": "Document",
+     "office": "Word",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "docx": {
+     "category": "Document",
+     "office": "Word",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "exr": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "flac": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "flv": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "gif": {
+     "category": "Animated Image",
+     "office": "None",
+     "outputs": [
+      "Avi",
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp4",
+      "Ogv",
+      "Png",
+      "Webm",
+      "Webp"
+     ]
+    },
+    "heic": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "ico": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "jfif": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "jpg": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "jpeg": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "m4a": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "m4b": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "m4v": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "mkv": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "mov": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "mp3": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "mp4": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "mpg": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "mpeg": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "nef": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "odp": {
+     "category": "Document",
+     "office": "PowerPoint",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "ods": {
+     "category": "Document",
+     "office": "Excel",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "odt": {
+     "category": "Document",
+     "office": "Word",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "oga": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "ogg": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "ogv": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "opus": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "pdf": {
+     "category": "Document",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "png": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "ppt": {
+     "category": "Document",
+     "office": "PowerPoint",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "pptx": {
+     "category": "Document",
+     "office": "PowerPoint",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "psd": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "raf": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "rm": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "svg": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "tga": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "tif": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "tiff": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "ts": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "vob": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "wav": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "webm": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "webp": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "wma": {
+     "category": "Audio",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Flac",
+      "Mp3",
+      "Ogg",
+      "Wav"
+     ]
+    },
+    "wmv": {
+     "category": "Video",
+     "office": "None",
+     "outputs": [
+      "Aac",
+      "Avi",
+      "Flac",
+      "Gif",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Wav",
+      "Webm"
+     ]
+    },
+    "xls": {
+     "category": "Document",
+     "office": "Excel",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "xlsx": {
+     "category": "Document",
+     "office": "Excel",
+     "outputs": [
+      "Avif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "xcf": {
+     "category": "Image",
+     "office": "None",
+     "outputs": [
+      "Avif",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Pdf",
+      "Png",
+      "Webp"
+     ]
+    },
+    "JPG": {
+     "category": "Misc",
+     "office": "None",
+     "outputs": [
+      "None",
+      "Aac",
+      "Avi",
+      "Avif",
+      "Flac",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Pdf",
+      "Png",
+      "Wav",
+      "Webm",
+      "Webp"
+     ]
+    },
+    "Mp4": {
+     "category": "Misc",
+     "office": "None",
+     "outputs": [
+      "None",
+      "Aac",
+      "Avi",
+      "Avif",
+      "Flac",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Pdf",
+      "Png",
+      "Wav",
+      "Webm",
+      "Webp"
+     ]
+    },
+    "": {
+     "category": "Misc",
+     "office": "None",
+     "outputs": [
+      "None",
+      "Aac",
+      "Avi",
+      "Avif",
+      "Flac",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Pdf",
+      "Png",
+      "Wav",
+      "Webm",
+      "Webp"
+     ]
+    },
+    "zip": {
+     "category": "Misc",
+     "office": "None",
+     "outputs": [
+      "None",
+      "Aac",
+      "Avi",
+      "Avif",
+      "Flac",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Pdf",
+      "Png",
+      "Wav",
+      "Webm",
+      "Webp"
+     ]
+    },
+    "txt": {
+     "category": "Misc",
+     "office": "None",
+     "outputs": [
+      "None",
+      "Aac",
+      "Avi",
+      "Avif",
+      "Flac",
+      "Gif",
+      "Ico",
+      "Jpg",
+      "Mkv",
+      "Mp3",
+      "Mp4",
+      "Ogg",
+      "Ogv",
+      "Pdf",
+      "Png",
+      "Wav",
+      "Webm",
+      "Webp"
+     ]
+    }
+   },
+   "compatible_inputs": [
+    "3gp",
+    "3gpp",
+    "aac",
+    "aiff",
+    "ape",
+    "arw",
+    "avi",
+    "avif",
+    "bik",
+    "bmp",
+    "cda",
+    "cr2",
+    "dds",
+    "dng",
+    "doc",
+    "docx",
+    "exr",
+    "flac",
+    "flv",
+    "gif",
+    "heic",
+    "ico",
+    "jfif",
+    "jpg",
+    "jpeg",
+    "m4a",
+    "m4b",
+    "m4v",
+    "mkv",
+    "mov",
+    "mp3",
+    "mp4",
+    "mpg",
+    "mpeg",
+    "nef",
+    "odp",
+    "ods",
+    "odt",
+    "oga",
+    "ogg",
+    "ogv",
+    "opus",
+    "pdf",
+    "png",
+    "ppt",
+    "pptx",
+    "psd",
+    "raf",
+    "rm",
+    "svg",
+    "tga",
+    "tif",
+    "tiff",
+    "ts",
+    "vob",
+    "wav",
+    "webm",
+    "webp",
+    "wma",
+    "wmv",
+    "xls",
+    "xlsx"
+   ]
+  }
+ }
+]

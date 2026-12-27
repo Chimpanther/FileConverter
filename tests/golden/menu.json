@@ -1,0 +1,2461 @@
+[
+ {
+  "id": "menu/wav",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\a.wav"
+        ],
+        "raw_length": 103
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/wav-upper",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.WAV"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\a.WAV"
+        ],
+        "raw_length": 103
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/wav-flac",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav",
+   "C:\\m\\b.flac"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\a.wav",
+         "C:\\m\\b.flac"
+        ],
+        "raw_length": 115
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/wav-avi",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav",
+   "C:\\m\\b.avi"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Video",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "children": [
+        {
+         "text": "To Mp4",
+         "zero_width": 4,
+         "enabled": false,
+         "icon": false,
+         "invoke": null
+        },
+        {
+         "text": "Scaled",
+         "zero_width": 0,
+         "enabled": true,
+         "icon": true,
+         "children": [
+          {
+           "text": "Half",
+           "zero_width": 5,
+           "enabled": false,
+           "icon": false,
+           "invoke": null
+          }
+         ]
+        },
+        {
+         "text": "lowercase folder",
+         "zero_width": 6,
+         "enabled": false,
+         "icon": false,
+         "invoke": null
+        }
+       ]
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": {
+        "args": [
+         "--settings"
+        ],
+        "raw_length": 74
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/avi",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.avi"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "Video",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "children": [
+        {
+         "text": "To Mp4",
+         "zero_width": 1,
+         "enabled": true,
+         "icon": false,
+         "invoke": {
+          "args": [
+           "--conversion-preset",
+           "Video/To Mp4",
+           "C:\\m\\a.avi"
+          ],
+          "raw_length": 109
+         }
+        },
+        {
+         "text": "Scaled",
+         "zero_width": 0,
+         "enabled": true,
+         "icon": true,
+         "children": [
+          {
+           "text": "Half",
+           "zero_width": 2,
+           "enabled": true,
+           "icon": false,
+           "invoke": null
+          }
+         ]
+        },
+        {
+         "text": "lowercase folder",
+         "zero_width": 3,
+         "enabled": true,
+         "icon": false,
+         "invoke": null
+        }
+       ]
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/avi-mp4",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.avi",
+   "C:\\m\\b.mp4"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "Video",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "children": [
+        {
+         "text": "To Mp4",
+         "zero_width": 1,
+         "enabled": true,
+         "icon": false,
+         "invoke": {
+          "args": [
+           "--conversion-preset",
+           "Video/To Mp4",
+           "C:\\m\\a.avi",
+           "C:\\m\\b.mp4"
+          ],
+          "raw_length": 120
+         }
+        },
+        {
+         "text": "Scaled",
+         "zero_width": 0,
+         "enabled": true,
+         "icon": true,
+         "children": [
+          {
+           "text": "Half",
+           "zero_width": 2,
+           "enabled": false,
+           "icon": false,
+           "invoke": null
+          }
+         ]
+        },
+        {
+         "text": "lowercase folder",
+         "zero_width": 3,
+         "enabled": true,
+         "icon": false,
+         "invoke": null
+        }
+       ]
+      },
+      {
+       "text": "To Mp3",
+       "zero_width": 4,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/mixed-none",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.zip",
+   "C:\\m\\b.exe"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": false
+  }
+ },
+ {
+  "id": "menu/no-extension",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\folder"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": false
+  }
+ },
+ {
+  "id": "menu/no-extension-mixed",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\folder",
+   "C:\\m\\a.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\folder",
+         "C:\\m\\a.wav"
+        ],
+        "raw_length": 115
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/jpg-spaces",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\my pictures\\holiday 1.jpg",
+   "C:\\my pictures\\æøå 🎉.jpg"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "Images",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "children": [
+        {
+         "text": "To Png",
+         "zero_width": 1,
+         "enabled": true,
+         "icon": false,
+         "invoke": {
+          "args": [
+           "--conversion-preset",
+           "Images/To Png",
+           "C:\\my pictures\\holiday 1.jpg",
+           "C:\\my pictures\\æøå 🎉.jpg"
+          ],
+          "raw_length": 158
+         }
+        }
+       ]
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/ogg-dup-name",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.ogg",
+   "C:\\m\\a.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\a.ogg",
+         "C:\\m\\a.wav"
+        ],
+        "raw_length": 114
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": false,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/all-invocations",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav"
+  ],
+  "invoke": 10,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\m\\a.wav"
+        ],
+        "raw_length": 103
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "Spaces and & ampersand",
+         "C:\\m\\a.wav"
+        ],
+        "raw_length": 119
+       }
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "Back\\slash\" C:\\m\\a.wav"
+        ],
+        "raw_length": 109
+       }
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": {
+        "args": [
+         "--settings"
+        ],
+        "raw_length": 74
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/icons-true",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav"
+  ],
+  "display_icons": "True",
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/icons-garbage",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\m\\a.wav"
+  ],
+  "display_icons": "yes",
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-40",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\music\\a fairly long file name number 0000.wav",
+         "C:\\music\\a fairly long file name number 0001.wav",
+         "C:\\music\\a fairly long file name number 0002.wav",
+         "C:\\music\\a fairly long file name number 0003.wav",
+         "C:\\music\\a fairly long file name number 0004.wav",
+         "C:\\music\\a fairly long file name number 0005.wav",
+         "C:\\music\\a fairly long file name number 0006.wav",
+         "C:\\music\\a fairly long file name number 0007.wav",
+         "C:\\music\\a fairly long file name number 0008.wav",
+         "C:\\music\\a fairly long file name number 0009.wav",
+         "C:\\music\\a fairly long file name number 0010.wav",
+         "C:\\music\\a fairly long file name number 0011.wav",
+         "C:\\music\\a fairly long file name number 0012.wav",
+         "C:\\music\\a fairly long file name number 0013.wav",
+         "C:\\music\\a fairly long file name number 0014.wav",
+         "C:\\music\\a fairly long file name number 0015.wav",
+         "C:\\music\\a fairly long file name number 0016.wav",
+         "C:\\music\\a fairly long file name number 0017.wav",
+         "C:\\music\\a fairly long file name number 0018.wav",
+         "C:\\music\\a fairly long file name number 0019.wav",
+         "C:\\music\\a fairly long file name number 0020.wav",
+         "C:\\music\\a fairly long file name number 0021.wav",
+         "C:\\music\\a fairly long file name number 0022.wav",
+         "C:\\music\\a fairly long file name number 0023.wav",
+         "C:\\music\\a fairly long file name number 0024.wav",
+         "C:\\music\\a fairly long file name number 0025.wav",
+         "C:\\music\\a fairly long file name number 0026.wav",
+         "C:\\music\\a fairly long file name number 0027.wav",
+         "C:\\music\\a fairly long file name number 0028.wav",
+         "C:\\music\\a fairly long file name number 0029.wav",
+         "C:\\music\\a fairly long file name number 0030.wav",
+         "C:\\music\\a fairly long file name number 0031.wav",
+         "C:\\music\\a fairly long file name number 0032.wav",
+         "C:\\music\\a fairly long file name number 0033.wav",
+         "C:\\music\\a fairly long file name number 0034.wav",
+         "C:\\music\\a fairly long file name number 0035.wav",
+         "C:\\music\\a fairly long file name number 0036.wav",
+         "C:\\music\\a fairly long file name number 0037.wav",
+         "C:\\music\\a fairly long file name number 0038.wav",
+         "C:\\music\\a fairly long file name number 0039.wav"
+        ],
+        "raw_length": 2132
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-130",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav",
+   "C:\\music\\a fairly long file name number 0040.wav",
+   "C:\\music\\a fairly long file name number 0041.wav",
+   "C:\\music\\a fairly long file name number 0042.wav",
+   "C:\\music\\a fairly long file name number 0043.wav",
+   "C:\\music\\a fairly long file name number 0044.wav",
+   "C:\\music\\a fairly long file name number 0045.wav",
+   "C:\\music\\a fairly long file name number 0046.wav",
+   "C:\\music\\a fairly long file name number 0047.wav",
+   "C:\\music\\a fairly long file name number 0048.wav",
+   "C:\\music\\a fairly long file name number 0049.wav",
+   "C:\\music\\a fairly long file name number 0050.wav",
+   "C:\\music\\a fairly long file name number 0051.wav",
+   "C:\\music\\a fairly long file name number 0052.wav",
+   "C:\\music\\a fairly long file name number 0053.wav",
+   "C:\\music\\a fairly long file name number 0054.wav",
+   "C:\\music\\a fairly long file name number 0055.wav",
+   "C:\\music\\a fairly long file name number 0056.wav",
+   "C:\\music\\a fairly long file name number 0057.wav",
+   "C:\\music\\a fairly long file name number 0058.wav",
+   "C:\\music\\a fairly long file name number 0059.wav",
+   "C:\\music\\a fairly long file name number 0060.wav",
+   "C:\\music\\a fairly long file name number 0061.wav",
+   "C:\\music\\a fairly long file name number 0062.wav",
+   "C:\\music\\a fairly long file name number 0063.wav",
+   "C:\\music\\a fairly long file name number 0064.wav",
+   "C:\\music\\a fairly long file name number 0065.wav",
+   "C:\\music\\a fairly long file name number 0066.wav",
+   "C:\\music\\a fairly long file name number 0067.wav",
+   "C:\\music\\a fairly long file name number 0068.wav",
+   "C:\\music\\a fairly long file name number 0069.wav",
+   "C:\\music\\a fairly long file name number 0070.wav",
+   "C:\\music\\a fairly long file name number 0071.wav",
+   "C:\\music\\a fairly long file name number 0072.wav",
+   "C:\\music\\a fairly long file name number 0073.wav",
+   "C:\\music\\a fairly long file name number 0074.wav",
+   "C:\\music\\a fairly long file name number 0075.wav",
+   "C:\\music\\a fairly long file name number 0076.wav",
+   "C:\\music\\a fairly long file name number 0077.wav",
+   "C:\\music\\a fairly long file name number 0078.wav",
+   "C:\\music\\a fairly long file name number 0079.wav",
+   "C:\\music\\a fairly long file name number 0080.wav",
+   "C:\\music\\a fairly long file name number 0081.wav",
+   "C:\\music\\a fairly long file name number 0082.wav",
+   "C:\\music\\a fairly long file name number 0083.wav",
+   "C:\\music\\a fairly long file name number 0084.wav",
+   "C:\\music\\a fairly long file name number 0085.wav",
+   "C:\\music\\a fairly long file name number 0086.wav",
+   "C:\\music\\a fairly long file name number 0087.wav",
+   "C:\\music\\a fairly long file name number 0088.wav",
+   "C:\\music\\a fairly long file name number 0089.wav",
+   "C:\\music\\a fairly long file name number 0090.wav",
+   "C:\\music\\a fairly long file name number 0091.wav",
+   "C:\\music\\a fairly long file name number 0092.wav",
+   "C:\\music\\a fairly long file name number 0093.wav",
+   "C:\\music\\a fairly long file name number 0094.wav",
+   "C:\\music\\a fairly long file name number 0095.wav",
+   "C:\\music\\a fairly long file name number 0096.wav",
+   "C:\\music\\a fairly long file name number 0097.wav",
+   "C:\\music\\a fairly long file name number 0098.wav",
+   "C:\\music\\a fairly long file name number 0099.wav",
+   "C:\\music\\a fairly long file name number 0100.wav",
+   "C:\\music\\a fairly long file name number 0101.wav",
+   "C:\\music\\a fairly long file name number 0102.wav",
+   "C:\\music\\a fairly long file name number 0103.wav",
+   "C:\\music\\a fairly long file name number 0104.wav",
+   "C:\\music\\a fairly long file name number 0105.wav",
+   "C:\\music\\a fairly long file name number 0106.wav",
+   "C:\\music\\a fairly long file name number 0107.wav",
+   "C:\\music\\a fairly long file name number 0108.wav",
+   "C:\\music\\a fairly long file name number 0109.wav",
+   "C:\\music\\a fairly long file name number 0110.wav",
+   "C:\\music\\a fairly long file name number 0111.wav",
+   "C:\\music\\a fairly long file name number 0112.wav",
+   "C:\\music\\a fairly long file name number 0113.wav",
+   "C:\\music\\a fairly long file name number 0114.wav",
+   "C:\\music\\a fairly long file name number 0115.wav",
+   "C:\\music\\a fairly long file name number 0116.wav",
+   "C:\\music\\a fairly long file name number 0117.wav",
+   "C:\\music\\a fairly long file name number 0118.wav",
+   "C:\\music\\a fairly long file name number 0119.wav",
+   "C:\\music\\a fairly long file name number 0120.wav",
+   "C:\\music\\a fairly long file name number 0121.wav",
+   "C:\\music\\a fairly long file name number 0122.wav",
+   "C:\\music\\a fairly long file name number 0123.wav",
+   "C:\\music\\a fairly long file name number 0124.wav",
+   "C:\\music\\a fairly long file name number 0125.wav",
+   "C:\\music\\a fairly long file name number 0126.wav",
+   "C:\\music\\a fairly long file name number 0127.wav",
+   "C:\\music\\a fairly long file name number 0128.wav",
+   "C:\\music\\a fairly long file name number 0129.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "C:\\music\\a fairly long file name number 0000.wav",
+         "C:\\music\\a fairly long file name number 0001.wav",
+         "C:\\music\\a fairly long file name number 0002.wav",
+         "C:\\music\\a fairly long file name number 0003.wav",
+         "C:\\music\\a fairly long file name number 0004.wav",
+         "C:\\music\\a fairly long file name number 0005.wav",
+         "C:\\music\\a fairly long file name number 0006.wav",
+         "C:\\music\\a fairly long file name number 0007.wav",
+         "C:\\music\\a fairly long file name number 0008.wav",
+         "C:\\music\\a fairly long file name number 0009.wav",
+         "C:\\music\\a fairly long file name number 0010.wav",
+         "C:\\music\\a fairly long file name number 0011.wav",
+         "C:\\music\\a fairly long file name number 0012.wav",
+         "C:\\music\\a fairly long file name number 0013.wav",
+         "C:\\music\\a fairly long file name number 0014.wav",
+         "C:\\music\\a fairly long file name number 0015.wav",
+         "C:\\music\\a fairly long file name number 0016.wav",
+         "C:\\music\\a fairly long file name number 0017.wav",
+         "C:\\music\\a fairly long file name number 0018.wav",
+         "C:\\music\\a fairly long file name number 0019.wav",
+         "C:\\music\\a fairly long file name number 0020.wav",
+         "C:\\music\\a fairly long file name number 0021.wav",
+         "C:\\music\\a fairly long file name number 0022.wav",
+         "C:\\music\\a fairly long file name number 0023.wav",
+         "C:\\music\\a fairly long file name number 0024.wav",
+         "C:\\music\\a fairly long file name number 0025.wav",
+         "C:\\music\\a fairly long file name number 0026.wav",
+         "C:\\music\\a fairly long file name number 0027.wav",
+         "C:\\music\\a fairly long file name number 0028.wav",
+         "C:\\music\\a fairly long file name number 0029.wav",
+         "C:\\music\\a fairly long file name number 0030.wav",
+         "C:\\music\\a fairly long file name number 0031.wav",
+         "C:\\music\\a fairly long file name number 0032.wav",
+         "C:\\music\\a fairly long file name number 0033.wav",
+         "C:\\music\\a fairly long file name number 0034.wav",
+         "C:\\music\\a fairly long file name number 0035.wav",
+         "C:\\music\\a fairly long file name number 0036.wav",
+         "C:\\music\\a fairly long file name number 0037.wav",
+         "C:\\music\\a fairly long file name number 0038.wav",
+         "C:\\music\\a fairly long file name number 0039.wav",
+         "C:\\music\\a fairly long file name number 0040.wav",
+         "C:\\music\\a fairly long file name number 0041.wav",
+         "C:\\music\\a fairly long file name number 0042.wav",
+         "C:\\music\\a fairly long file name number 0043.wav",
+         "C:\\music\\a fairly long file name number 0044.wav",
+         "C:\\music\\a fairly long file name number 0045.wav",
+         "C:\\music\\a fairly long file name number 0046.wav",
+         "C:\\music\\a fairly long file name number 0047.wav",
+         "C:\\music\\a fairly long file name number 0048.wav",
+         "C:\\music\\a fairly long file name number 0049.wav",
+         "C:\\music\\a fairly long file name number 0050.wav",
+         "C:\\music\\a fairly long file name number 0051.wav",
+         "C:\\music\\a fairly long file name number 0052.wav",
+         "C:\\music\\a fairly long file name number 0053.wav",
+         "C:\\music\\a fairly long file name number 0054.wav",
+         "C:\\music\\a fairly long file name number 0055.wav",
+         "C:\\music\\a fairly long file name number 0056.wav",
+         "C:\\music\\a fairly long file name number 0057.wav",
+         "C:\\music\\a fairly long file name number 0058.wav",
+         "C:\\music\\a fairly long file name number 0059.wav",
+         "C:\\music\\a fairly long file name number 0060.wav",
+         "C:\\music\\a fairly long file name number 0061.wav",
+         "C:\\music\\a fairly long file name number 0062.wav",
+         "C:\\music\\a fairly long file name number 0063.wav",
+         "C:\\music\\a fairly long file name number 0064.wav",
+         "C:\\music\\a fairly long file name number 0065.wav",
+         "C:\\music\\a fairly long file name number 0066.wav",
+         "C:\\music\\a fairly long file name number 0067.wav",
+         "C:\\music\\a fairly long file name number 0068.wav",
+         "C:\\music\\a fairly long file name number 0069.wav",
+         "C:\\music\\a fairly long file name number 0070.wav",
+         "C:\\music\\a fairly long file name number 0071.wav",
+         "C:\\music\\a fairly long file name number 0072.wav",
+         "C:\\music\\a fairly long file name number 0073.wav",
+         "C:\\music\\a fairly long file name number 0074.wav",
+         "C:\\music\\a fairly long file name number 0075.wav",
+         "C:\\music\\a fairly long file name number 0076.wav",
+         "C:\\music\\a fairly long file name number 0077.wav",
+         "C:\\music\\a fairly long file name number 0078.wav",
+         "C:\\music\\a fairly long file name number 0079.wav",
+         "C:\\music\\a fairly long file name number 0080.wav",
+         "C:\\music\\a fairly long file name number 0081.wav",
+         "C:\\music\\a fairly long file name number 0082.wav",
+         "C:\\music\\a fairly long file name number 0083.wav",
+         "C:\\music\\a fairly long file name number 0084.wav",
+         "C:\\music\\a fairly long file name number 0085.wav",
+         "C:\\music\\a fairly long file name number 0086.wav",
+         "C:\\music\\a fairly long file name number 0087.wav",
+         "C:\\music\\a fairly long file name number 0088.wav",
+         "C:\\music\\a fairly long file name number 0089.wav",
+         "C:\\music\\a fairly long file name number 0090.wav",
+         "C:\\music\\a fairly long file name number 0091.wav",
+         "C:\\music\\a fairly long file name number 0092.wav",
+         "C:\\music\\a fairly long file name number 0093.wav",
+         "C:\\music\\a fairly long file name number 0094.wav",
+         "C:\\music\\a fairly long file name number 0095.wav",
+         "C:\\music\\a fairly long file name number 0096.wav",
+         "C:\\music\\a fairly long file name number 0097.wav",
+         "C:\\music\\a fairly long file name number 0098.wav",
+         "C:\\music\\a fairly long file name number 0099.wav",
+         "C:\\music\\a fairly long file name number 0100.wav",
+         "C:\\music\\a fairly long file name number 0101.wav",
+         "C:\\music\\a fairly long file name number 0102.wav",
+         "C:\\music\\a fairly long file name number 0103.wav",
+         "C:\\music\\a fairly long file name number 0104.wav",
+         "C:\\music\\a fairly long file name number 0105.wav",
+         "C:\\music\\a fairly long file name number 0106.wav",
+         "C:\\music\\a fairly long file name number 0107.wav",
+         "C:\\music\\a fairly long file name number 0108.wav",
+         "C:\\music\\a fairly long file name number 0109.wav",
+         "C:\\music\\a fairly long file name number 0110.wav",
+         "C:\\music\\a fairly long file name number 0111.wav",
+         "C:\\music\\a fairly long file name number 0112.wav",
+         "C:\\music\\a fairly long file name number 0113.wav",
+         "C:\\music\\a fairly long file name number 0114.wav",
+         "C:\\music\\a fairly long file name number 0115.wav",
+         "C:\\music\\a fairly long file name number 0116.wav",
+         "C:\\music\\a fairly long file name number 0117.wav",
+         "C:\\music\\a fairly long file name number 0118.wav",
+         "C:\\music\\a fairly long file name number 0119.wav",
+         "C:\\music\\a fairly long file name number 0120.wav",
+         "C:\\music\\a fairly long file name number 0121.wav",
+         "C:\\music\\a fairly long file name number 0122.wav",
+         "C:\\music\\a fairly long file name number 0123.wav",
+         "C:\\music\\a fairly long file name number 0124.wav",
+         "C:\\music\\a fairly long file name number 0125.wav",
+         "C:\\music\\a fairly long file name number 0126.wav",
+         "C:\\music\\a fairly long file name number 0127.wav",
+         "C:\\music\\a fairly long file name number 0128.wav",
+         "C:\\music\\a fairly long file name number 0129.wav"
+        ],
+        "raw_length": 6722
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-160",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav",
+   "C:\\music\\a fairly long file name number 0040.wav",
+   "C:\\music\\a fairly long file name number 0041.wav",
+   "C:\\music\\a fairly long file name number 0042.wav",
+   "C:\\music\\a fairly long file name number 0043.wav",
+   "C:\\music\\a fairly long file name number 0044.wav",
+   "C:\\music\\a fairly long file name number 0045.wav",
+   "C:\\music\\a fairly long file name number 0046.wav",
+   "C:\\music\\a fairly long file name number 0047.wav",
+   "C:\\music\\a fairly long file name number 0048.wav",
+   "C:\\music\\a fairly long file name number 0049.wav",
+   "C:\\music\\a fairly long file name number 0050.wav",
+   "C:\\music\\a fairly long file name number 0051.wav",
+   "C:\\music\\a fairly long file name number 0052.wav",
+   "C:\\music\\a fairly long file name number 0053.wav",
+   "C:\\music\\a fairly long file name number 0054.wav",
+   "C:\\music\\a fairly long file name number 0055.wav",
+   "C:\\music\\a fairly long file name number 0056.wav",
+   "C:\\music\\a fairly long file name number 0057.wav",
+   "C:\\music\\a fairly long file name number 0058.wav",
+   "C:\\music\\a fairly long file name number 0059.wav",
+   "C:\\music\\a fairly long file name number 0060.wav",
+   "C:\\music\\a fairly long file name number 0061.wav",
+   "C:\\music\\a fairly long file name number 0062.wav",
+   "C:\\music\\a fairly long file name number 0063.wav",
+   "C:\\music\\a fairly long file name number 0064.wav",
+   "C:\\music\\a fairly long file name number 0065.wav",
+   "C:\\music\\a fairly long file name number 0066.wav",
+   "C:\\music\\a fairly long file name number 0067.wav",
+   "C:\\music\\a fairly long file name number 0068.wav",
+   "C:\\music\\a fairly long file name number 0069.wav",
+   "C:\\music\\a fairly long file name number 0070.wav",
+   "C:\\music\\a fairly long file name number 0071.wav",
+   "C:\\music\\a fairly long file name number 0072.wav",
+   "C:\\music\\a fairly long file name number 0073.wav",
+   "C:\\music\\a fairly long file name number 0074.wav",
+   "C:\\music\\a fairly long file name number 0075.wav",
+   "C:\\music\\a fairly long file name number 0076.wav",
+   "C:\\music\\a fairly long file name number 0077.wav",
+   "C:\\music\\a fairly long file name number 0078.wav",
+   "C:\\music\\a fairly long file name number 0079.wav",
+   "C:\\music\\a fairly long file name number 0080.wav",
+   "C:\\music\\a fairly long file name number 0081.wav",
+   "C:\\music\\a fairly long file name number 0082.wav",
+   "C:\\music\\a fairly long file name number 0083.wav",
+   "C:\\music\\a fairly long file name number 0084.wav",
+   "C:\\music\\a fairly long file name number 0085.wav",
+   "C:\\music\\a fairly long file name number 0086.wav",
+   "C:\\music\\a fairly long file name number 0087.wav",
+   "C:\\music\\a fairly long file name number 0088.wav",
+   "C:\\music\\a fairly long file name number 0089.wav",
+   "C:\\music\\a fairly long file name number 0090.wav",
+   "C:\\music\\a fairly long file name number 0091.wav",
+   "C:\\music\\a fairly long file name number 0092.wav",
+   "C:\\music\\a fairly long file name number 0093.wav",
+   "C:\\music\\a fairly long file name number 0094.wav",
+   "C:\\music\\a fairly long file name number 0095.wav",
+   "C:\\music\\a fairly long file name number 0096.wav",
+   "C:\\music\\a fairly long file name number 0097.wav",
+   "C:\\music\\a fairly long file name number 0098.wav",
+   "C:\\music\\a fairly long file name number 0099.wav",
+   "C:\\music\\a fairly long file name number 0100.wav",
+   "C:\\music\\a fairly long file name number 0101.wav",
+   "C:\\music\\a fairly long file name number 0102.wav",
+   "C:\\music\\a fairly long file name number 0103.wav",
+   "C:\\music\\a fairly long file name number 0104.wav",
+   "C:\\music\\a fairly long file name number 0105.wav",
+   "C:\\music\\a fairly long file name number 0106.wav",
+   "C:\\music\\a fairly long file name number 0107.wav",
+   "C:\\music\\a fairly long file name number 0108.wav",
+   "C:\\music\\a fairly long file name number 0109.wav",
+   "C:\\music\\a fairly long file name number 0110.wav",
+   "C:\\music\\a fairly long file name number 0111.wav",
+   "C:\\music\\a fairly long file name number 0112.wav",
+   "C:\\music\\a fairly long file name number 0113.wav",
+   "C:\\music\\a fairly long file name number 0114.wav",
+   "C:\\music\\a fairly long file name number 0115.wav",
+   "C:\\music\\a fairly long file name number 0116.wav",
+   "C:\\music\\a fairly long file name number 0117.wav",
+   "C:\\music\\a fairly long file name number 0118.wav",
+   "C:\\music\\a fairly long file name number 0119.wav",
+   "C:\\music\\a fairly long file name number 0120.wav",
+   "C:\\music\\a fairly long file name number 0121.wav",
+   "C:\\music\\a fairly long file name number 0122.wav",
+   "C:\\music\\a fairly long file name number 0123.wav",
+   "C:\\music\\a fairly long file name number 0124.wav",
+   "C:\\music\\a fairly long file name number 0125.wav",
+   "C:\\music\\a fairly long file name number 0126.wav",
+   "C:\\music\\a fairly long file name number 0127.wav",
+   "C:\\music\\a fairly long file name number 0128.wav",
+   "C:\\music\\a fairly long file name number 0129.wav",
+   "C:\\music\\a fairly long file name number 0130.wav",
+   "C:\\music\\a fairly long file name number 0131.wav",
+   "C:\\music\\a fairly long file name number 0132.wav",
+   "C:\\music\\a fairly long file name number 0133.wav",
+   "C:\\music\\a fairly long file name number 0134.wav",
+   "C:\\music\\a fairly long file name number 0135.wav",
+   "C:\\music\\a fairly long file name number 0136.wav",
+   "C:\\music\\a fairly long file name number 0137.wav",
+   "C:\\music\\a fairly long file name number 0138.wav",
+   "C:\\music\\a fairly long file name number 0139.wav",
+   "C:\\music\\a fairly long file name number 0140.wav",
+   "C:\\music\\a fairly long file name number 0141.wav",
+   "C:\\music\\a fairly long file name number 0142.wav",
+   "C:\\music\\a fairly long file name number 0143.wav",
+   "C:\\music\\a fairly long file name number 0144.wav",
+   "C:\\music\\a fairly long file name number 0145.wav",
+   "C:\\music\\a fairly long file name number 0146.wav",
+   "C:\\music\\a fairly long file name number 0147.wav",
+   "C:\\music\\a fairly long file name number 0148.wav",
+   "C:\\music\\a fairly long file name number 0149.wav",
+   "C:\\music\\a fairly long file name number 0150.wav",
+   "C:\\music\\a fairly long file name number 0151.wav",
+   "C:\\music\\a fairly long file name number 0152.wav",
+   "C:\\music\\a fairly long file name number 0153.wav",
+   "C:\\music\\a fairly long file name number 0154.wav",
+   "C:\\music\\a fairly long file name number 0155.wav",
+   "C:\\music\\a fairly long file name number 0156.wav",
+   "C:\\music\\a fairly long file name number 0157.wav",
+   "C:\\music\\a fairly long file name number 0158.wav",
+   "C:\\music\\a fairly long file name number 0159.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "--input-files",
+         "%TEMP%\\file-converter-input-list.txt"
+        ],
+        "raw_length": 155,
+        "list_name": "file-converter-input-list.txt"
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-170",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav",
+   "C:\\music\\a fairly long file name number 0040.wav",
+   "C:\\music\\a fairly long file name number 0041.wav",
+   "C:\\music\\a fairly long file name number 0042.wav",
+   "C:\\music\\a fairly long file name number 0043.wav",
+   "C:\\music\\a fairly long file name number 0044.wav",
+   "C:\\music\\a fairly long file name number 0045.wav",
+   "C:\\music\\a fairly long file name number 0046.wav",
+   "C:\\music\\a fairly long file name number 0047.wav",
+   "C:\\music\\a fairly long file name number 0048.wav",
+   "C:\\music\\a fairly long file name number 0049.wav",
+   "C:\\music\\a fairly long file name number 0050.wav",
+   "C:\\music\\a fairly long file name number 0051.wav",
+   "C:\\music\\a fairly long file name number 0052.wav",
+   "C:\\music\\a fairly long file name number 0053.wav",
+   "C:\\music\\a fairly long file name number 0054.wav",
+   "C:\\music\\a fairly long file name number 0055.wav",
+   "C:\\music\\a fairly long file name number 0056.wav",
+   "C:\\music\\a fairly long file name number 0057.wav",
+   "C:\\music\\a fairly long file name number 0058.wav",
+   "C:\\music\\a fairly long file name number 0059.wav",
+   "C:\\music\\a fairly long file name number 0060.wav",
+   "C:\\music\\a fairly long file name number 0061.wav",
+   "C:\\music\\a fairly long file name number 0062.wav",
+   "C:\\music\\a fairly long file name number 0063.wav",
+   "C:\\music\\a fairly long file name number 0064.wav",
+   "C:\\music\\a fairly long file name number 0065.wav",
+   "C:\\music\\a fairly long file name number 0066.wav",
+   "C:\\music\\a fairly long file name number 0067.wav",
+   "C:\\music\\a fairly long file name number 0068.wav",
+   "C:\\music\\a fairly long file name number 0069.wav",
+   "C:\\music\\a fairly long file name number 0070.wav",
+   "C:\\music\\a fairly long file name number 0071.wav",
+   "C:\\music\\a fairly long file name number 0072.wav",
+   "C:\\music\\a fairly long file name number 0073.wav",
+   "C:\\music\\a fairly long file name number 0074.wav",
+   "C:\\music\\a fairly long file name number 0075.wav",
+   "C:\\music\\a fairly long file name number 0076.wav",
+   "C:\\music\\a fairly long file name number 0077.wav",
+   "C:\\music\\a fairly long file name number 0078.wav",
+   "C:\\music\\a fairly long file name number 0079.wav",
+   "C:\\music\\a fairly long file name number 0080.wav",
+   "C:\\music\\a fairly long file name number 0081.wav",
+   "C:\\music\\a fairly long file name number 0082.wav",
+   "C:\\music\\a fairly long file name number 0083.wav",
+   "C:\\music\\a fairly long file name number 0084.wav",
+   "C:\\music\\a fairly long file name number 0085.wav",
+   "C:\\music\\a fairly long file name number 0086.wav",
+   "C:\\music\\a fairly long file name number 0087.wav",
+   "C:\\music\\a fairly long file name number 0088.wav",
+   "C:\\music\\a fairly long file name number 0089.wav",
+   "C:\\music\\a fairly long file name number 0090.wav",
+   "C:\\music\\a fairly long file name number 0091.wav",
+   "C:\\music\\a fairly long file name number 0092.wav",
+   "C:\\music\\a fairly long file name number 0093.wav",
+   "C:\\music\\a fairly long file name number 0094.wav",
+   "C:\\music\\a fairly long file name number 0095.wav",
+   "C:\\music\\a fairly long file name number 0096.wav",
+   "C:\\music\\a fairly long file name number 0097.wav",
+   "C:\\music\\a fairly long file name number 0098.wav",
+   "C:\\music\\a fairly long file name number 0099.wav",
+   "C:\\music\\a fairly long file name number 0100.wav",
+   "C:\\music\\a fairly long file name number 0101.wav",
+   "C:\\music\\a fairly long file name number 0102.wav",
+   "C:\\music\\a fairly long file name number 0103.wav",
+   "C:\\music\\a fairly long file name number 0104.wav",
+   "C:\\music\\a fairly long file name number 0105.wav",
+   "C:\\music\\a fairly long file name number 0106.wav",
+   "C:\\music\\a fairly long file name number 0107.wav",
+   "C:\\music\\a fairly long file name number 0108.wav",
+   "C:\\music\\a fairly long file name number 0109.wav",
+   "C:\\music\\a fairly long file name number 0110.wav",
+   "C:\\music\\a fairly long file name number 0111.wav",
+   "C:\\music\\a fairly long file name number 0112.wav",
+   "C:\\music\\a fairly long file name number 0113.wav",
+   "C:\\music\\a fairly long file name number 0114.wav",
+   "C:\\music\\a fairly long file name number 0115.wav",
+   "C:\\music\\a fairly long file name number 0116.wav",
+   "C:\\music\\a fairly long file name number 0117.wav",
+   "C:\\music\\a fairly long file name number 0118.wav",
+   "C:\\music\\a fairly long file name number 0119.wav",
+   "C:\\music\\a fairly long file name number 0120.wav",
+   "C:\\music\\a fairly long file name number 0121.wav",
+   "C:\\music\\a fairly long file name number 0122.wav",
+   "C:\\music\\a fairly long file name number 0123.wav",
+   "C:\\music\\a fairly long file name number 0124.wav",
+   "C:\\music\\a fairly long file name number 0125.wav",
+   "C:\\music\\a fairly long file name number 0126.wav",
+   "C:\\music\\a fairly long file name number 0127.wav",
+   "C:\\music\\a fairly long file name number 0128.wav",
+   "C:\\music\\a fairly long file name number 0129.wav",
+   "C:\\music\\a fairly long file name number 0130.wav",
+   "C:\\music\\a fairly long file name number 0131.wav",
+   "C:\\music\\a fairly long file name number 0132.wav",
+   "C:\\music\\a fairly long file name number 0133.wav",
+   "C:\\music\\a fairly long file name number 0134.wav",
+   "C:\\music\\a fairly long file name number 0135.wav",
+   "C:\\music\\a fairly long file name number 0136.wav",
+   "C:\\music\\a fairly long file name number 0137.wav",
+   "C:\\music\\a fairly long file name number 0138.wav",
+   "C:\\music\\a fairly long file name number 0139.wav",
+   "C:\\music\\a fairly long file name number 0140.wav",
+   "C:\\music\\a fairly long file name number 0141.wav",
+   "C:\\music\\a fairly long file name number 0142.wav",
+   "C:\\music\\a fairly long file name number 0143.wav",
+   "C:\\music\\a fairly long file name number 0144.wav",
+   "C:\\music\\a fairly long file name number 0145.wav",
+   "C:\\music\\a fairly long file name number 0146.wav",
+   "C:\\music\\a fairly long file name number 0147.wav",
+   "C:\\music\\a fairly long file name number 0148.wav",
+   "C:\\music\\a fairly long file name number 0149.wav",
+   "C:\\music\\a fairly long file name number 0150.wav",
+   "C:\\music\\a fairly long file name number 0151.wav",
+   "C:\\music\\a fairly long file name number 0152.wav",
+   "C:\\music\\a fairly long file name number 0153.wav",
+   "C:\\music\\a fairly long file name number 0154.wav",
+   "C:\\music\\a fairly long file name number 0155.wav",
+   "C:\\music\\a fairly long file name number 0156.wav",
+   "C:\\music\\a fairly long file name number 0157.wav",
+   "C:\\music\\a fairly long file name number 0158.wav",
+   "C:\\music\\a fairly long file name number 0159.wav",
+   "C:\\music\\a fairly long file name number 0160.wav",
+   "C:\\music\\a fairly long file name number 0161.wav",
+   "C:\\music\\a fairly long file name number 0162.wav",
+   "C:\\music\\a fairly long file name number 0163.wav",
+   "C:\\music\\a fairly long file name number 0164.wav",
+   "C:\\music\\a fairly long file name number 0165.wav",
+   "C:\\music\\a fairly long file name number 0166.wav",
+   "C:\\music\\a fairly long file name number 0167.wav",
+   "C:\\music\\a fairly long file name number 0168.wav",
+   "C:\\music\\a fairly long file name number 0169.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "--input-files",
+         "%TEMP%\\file-converter-input-list.txt"
+        ],
+        "raw_length": 155,
+        "list_name": "file-converter-input-list.txt"
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-190",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav",
+   "C:\\music\\a fairly long file name number 0040.wav",
+   "C:\\music\\a fairly long file name number 0041.wav",
+   "C:\\music\\a fairly long file name number 0042.wav",
+   "C:\\music\\a fairly long file name number 0043.wav",
+   "C:\\music\\a fairly long file name number 0044.wav",
+   "C:\\music\\a fairly long file name number 0045.wav",
+   "C:\\music\\a fairly long file name number 0046.wav",
+   "C:\\music\\a fairly long file name number 0047.wav",
+   "C:\\music\\a fairly long file name number 0048.wav",
+   "C:\\music\\a fairly long file name number 0049.wav",
+   "C:\\music\\a fairly long file name number 0050.wav",
+   "C:\\music\\a fairly long file name number 0051.wav",
+   "C:\\music\\a fairly long file name number 0052.wav",
+   "C:\\music\\a fairly long file name number 0053.wav",
+   "C:\\music\\a fairly long file name number 0054.wav",
+   "C:\\music\\a fairly long file name number 0055.wav",
+   "C:\\music\\a fairly long file name number 0056.wav",
+   "C:\\music\\a fairly long file name number 0057.wav",
+   "C:\\music\\a fairly long file name number 0058.wav",
+   "C:\\music\\a fairly long file name number 0059.wav",
+   "C:\\music\\a fairly long file name number 0060.wav",
+   "C:\\music\\a fairly long file name number 0061.wav",
+   "C:\\music\\a fairly long file name number 0062.wav",
+   "C:\\music\\a fairly long file name number 0063.wav",
+   "C:\\music\\a fairly long file name number 0064.wav",
+   "C:\\music\\a fairly long file name number 0065.wav",
+   "C:\\music\\a fairly long file name number 0066.wav",
+   "C:\\music\\a fairly long file name number 0067.wav",
+   "C:\\music\\a fairly long file name number 0068.wav",
+   "C:\\music\\a fairly long file name number 0069.wav",
+   "C:\\music\\a fairly long file name number 0070.wav",
+   "C:\\music\\a fairly long file name number 0071.wav",
+   "C:\\music\\a fairly long file name number 0072.wav",
+   "C:\\music\\a fairly long file name number 0073.wav",
+   "C:\\music\\a fairly long file name number 0074.wav",
+   "C:\\music\\a fairly long file name number 0075.wav",
+   "C:\\music\\a fairly long file name number 0076.wav",
+   "C:\\music\\a fairly long file name number 0077.wav",
+   "C:\\music\\a fairly long file name number 0078.wav",
+   "C:\\music\\a fairly long file name number 0079.wav",
+   "C:\\music\\a fairly long file name number 0080.wav",
+   "C:\\music\\a fairly long file name number 0081.wav",
+   "C:\\music\\a fairly long file name number 0082.wav",
+   "C:\\music\\a fairly long file name number 0083.wav",
+   "C:\\music\\a fairly long file name number 0084.wav",
+   "C:\\music\\a fairly long file name number 0085.wav",
+   "C:\\music\\a fairly long file name number 0086.wav",
+   "C:\\music\\a fairly long file name number 0087.wav",
+   "C:\\music\\a fairly long file name number 0088.wav",
+   "C:\\music\\a fairly long file name number 0089.wav",
+   "C:\\music\\a fairly long file name number 0090.wav",
+   "C:\\music\\a fairly long file name number 0091.wav",
+   "C:\\music\\a fairly long file name number 0092.wav",
+   "C:\\music\\a fairly long file name number 0093.wav",
+   "C:\\music\\a fairly long file name number 0094.wav",
+   "C:\\music\\a fairly long file name number 0095.wav",
+   "C:\\music\\a fairly long file name number 0096.wav",
+   "C:\\music\\a fairly long file name number 0097.wav",
+   "C:\\music\\a fairly long file name number 0098.wav",
+   "C:\\music\\a fairly long file name number 0099.wav",
+   "C:\\music\\a fairly long file name number 0100.wav",
+   "C:\\music\\a fairly long file name number 0101.wav",
+   "C:\\music\\a fairly long file name number 0102.wav",
+   "C:\\music\\a fairly long file name number 0103.wav",
+   "C:\\music\\a fairly long file name number 0104.wav",
+   "C:\\music\\a fairly long file name number 0105.wav",
+   "C:\\music\\a fairly long file name number 0106.wav",
+   "C:\\music\\a fairly long file name number 0107.wav",
+   "C:\\music\\a fairly long file name number 0108.wav",
+   "C:\\music\\a fairly long file name number 0109.wav",
+   "C:\\music\\a fairly long file name number 0110.wav",
+   "C:\\music\\a fairly long file name number 0111.wav",
+   "C:\\music\\a fairly long file name number 0112.wav",
+   "C:\\music\\a fairly long file name number 0113.wav",
+   "C:\\music\\a fairly long file name number 0114.wav",
+   "C:\\music\\a fairly long file name number 0115.wav",
+   "C:\\music\\a fairly long file name number 0116.wav",
+   "C:\\music\\a fairly long file name number 0117.wav",
+   "C:\\music\\a fairly long file name number 0118.wav",
+   "C:\\music\\a fairly long file name number 0119.wav",
+   "C:\\music\\a fairly long file name number 0120.wav",
+   "C:\\music\\a fairly long file name number 0121.wav",
+   "C:\\music\\a fairly long file name number 0122.wav",
+   "C:\\music\\a fairly long file name number 0123.wav",
+   "C:\\music\\a fairly long file name number 0124.wav",
+   "C:\\music\\a fairly long file name number 0125.wav",
+   "C:\\music\\a fairly long file name number 0126.wav",
+   "C:\\music\\a fairly long file name number 0127.wav",
+   "C:\\music\\a fairly long file name number 0128.wav",
+   "C:\\music\\a fairly long file name number 0129.wav",
+   "C:\\music\\a fairly long file name number 0130.wav",
+   "C:\\music\\a fairly long file name number 0131.wav",
+   "C:\\music\\a fairly long file name number 0132.wav",
+   "C:\\music\\a fairly long file name number 0133.wav",
+   "C:\\music\\a fairly long file name number 0134.wav",
+   "C:\\music\\a fairly long file name number 0135.wav",
+   "C:\\music\\a fairly long file name number 0136.wav",
+   "C:\\music\\a fairly long file name number 0137.wav",
+   "C:\\music\\a fairly long file name number 0138.wav",
+   "C:\\music\\a fairly long file name number 0139.wav",
+   "C:\\music\\a fairly long file name number 0140.wav",
+   "C:\\music\\a fairly long file name number 0141.wav",
+   "C:\\music\\a fairly long file name number 0142.wav",
+   "C:\\music\\a fairly long file name number 0143.wav",
+   "C:\\music\\a fairly long file name number 0144.wav",
+   "C:\\music\\a fairly long file name number 0145.wav",
+   "C:\\music\\a fairly long file name number 0146.wav",
+   "C:\\music\\a fairly long file name number 0147.wav",
+   "C:\\music\\a fairly long file name number 0148.wav",
+   "C:\\music\\a fairly long file name number 0149.wav",
+   "C:\\music\\a fairly long file name number 0150.wav",
+   "C:\\music\\a fairly long file name number 0151.wav",
+   "C:\\music\\a fairly long file name number 0152.wav",
+   "C:\\music\\a fairly long file name number 0153.wav",
+   "C:\\music\\a fairly long file name number 0154.wav",
+   "C:\\music\\a fairly long file name number 0155.wav",
+   "C:\\music\\a fairly long file name number 0156.wav",
+   "C:\\music\\a fairly long file name number 0157.wav",
+   "C:\\music\\a fairly long file name number 0158.wav",
+   "C:\\music\\a fairly long file name number 0159.wav",
+   "C:\\music\\a fairly long file name number 0160.wav",
+   "C:\\music\\a fairly long file name number 0161.wav",
+   "C:\\music\\a fairly long file name number 0162.wav",
+   "C:\\music\\a fairly long file name number 0163.wav",
+   "C:\\music\\a fairly long file name number 0164.wav",
+   "C:\\music\\a fairly long file name number 0165.wav",
+   "C:\\music\\a fairly long file name number 0166.wav",
+   "C:\\music\\a fairly long file name number 0167.wav",
+   "C:\\music\\a fairly long file name number 0168.wav",
+   "C:\\music\\a fairly long file name number 0169.wav",
+   "C:\\music\\a fairly long file name number 0170.wav",
+   "C:\\music\\a fairly long file name number 0171.wav",
+   "C:\\music\\a fairly long file name number 0172.wav",
+   "C:\\music\\a fairly long file name number 0173.wav",
+   "C:\\music\\a fairly long file name number 0174.wav",
+   "C:\\music\\a fairly long file name number 0175.wav",
+   "C:\\music\\a fairly long file name number 0176.wav",
+   "C:\\music\\a fairly long file name number 0177.wav",
+   "C:\\music\\a fairly long file name number 0178.wav",
+   "C:\\music\\a fairly long file name number 0179.wav",
+   "C:\\music\\a fairly long file name number 0180.wav",
+   "C:\\music\\a fairly long file name number 0181.wav",
+   "C:\\music\\a fairly long file name number 0182.wav",
+   "C:\\music\\a fairly long file name number 0183.wav",
+   "C:\\music\\a fairly long file name number 0184.wav",
+   "C:\\music\\a fairly long file name number 0185.wav",
+   "C:\\music\\a fairly long file name number 0186.wav",
+   "C:\\music\\a fairly long file name number 0187.wav",
+   "C:\\music\\a fairly long file name number 0188.wav",
+   "C:\\music\\a fairly long file name number 0189.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "--input-files",
+         "%TEMP%\\file-converter-input-list.txt"
+        ],
+        "raw_length": 155,
+        "list_name": "file-converter-input-list.txt"
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/many-400",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><InputTypes>flac</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/To Mp4\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Video/Scaled/Half\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"video/lowercase folder\" OutputType=\"Mp4\"><InputTypes>avi</InputTypes><InputTypes>mp4</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Images/To Png\" OutputType=\"Png\"><InputTypes>jpg</InputTypes><InputTypes>bmp</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"To Mp3\" OutputType=\"Mp3\"><InputTypes>ogg</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Spaces and &amp; ampersand\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset><ConversionPreset Name=\"Back\\slash\\\" OutputType=\"Mp3\"><InputTypes>wav</InputTypes><OutputFileNameTemplate>(p)(f)</OutputFileNameTemplate></ConversionPreset></Settings>",
+  "files": [
+   "C:\\music\\a fairly long file name number 0000.wav",
+   "C:\\music\\a fairly long file name number 0001.wav",
+   "C:\\music\\a fairly long file name number 0002.wav",
+   "C:\\music\\a fairly long file name number 0003.wav",
+   "C:\\music\\a fairly long file name number 0004.wav",
+   "C:\\music\\a fairly long file name number 0005.wav",
+   "C:\\music\\a fairly long file name number 0006.wav",
+   "C:\\music\\a fairly long file name number 0007.wav",
+   "C:\\music\\a fairly long file name number 0008.wav",
+   "C:\\music\\a fairly long file name number 0009.wav",
+   "C:\\music\\a fairly long file name number 0010.wav",
+   "C:\\music\\a fairly long file name number 0011.wav",
+   "C:\\music\\a fairly long file name number 0012.wav",
+   "C:\\music\\a fairly long file name number 0013.wav",
+   "C:\\music\\a fairly long file name number 0014.wav",
+   "C:\\music\\a fairly long file name number 0015.wav",
+   "C:\\music\\a fairly long file name number 0016.wav",
+   "C:\\music\\a fairly long file name number 0017.wav",
+   "C:\\music\\a fairly long file name number 0018.wav",
+   "C:\\music\\a fairly long file name number 0019.wav",
+   "C:\\music\\a fairly long file name number 0020.wav",
+   "C:\\music\\a fairly long file name number 0021.wav",
+   "C:\\music\\a fairly long file name number 0022.wav",
+   "C:\\music\\a fairly long file name number 0023.wav",
+   "C:\\music\\a fairly long file name number 0024.wav",
+   "C:\\music\\a fairly long file name number 0025.wav",
+   "C:\\music\\a fairly long file name number 0026.wav",
+   "C:\\music\\a fairly long file name number 0027.wav",
+   "C:\\music\\a fairly long file name number 0028.wav",
+   "C:\\music\\a fairly long file name number 0029.wav",
+   "C:\\music\\a fairly long file name number 0030.wav",
+   "C:\\music\\a fairly long file name number 0031.wav",
+   "C:\\music\\a fairly long file name number 0032.wav",
+   "C:\\music\\a fairly long file name number 0033.wav",
+   "C:\\music\\a fairly long file name number 0034.wav",
+   "C:\\music\\a fairly long file name number 0035.wav",
+   "C:\\music\\a fairly long file name number 0036.wav",
+   "C:\\music\\a fairly long file name number 0037.wav",
+   "C:\\music\\a fairly long file name number 0038.wav",
+   "C:\\music\\a fairly long file name number 0039.wav",
+   "C:\\music\\a fairly long file name number 0040.wav",
+   "C:\\music\\a fairly long file name number 0041.wav",
+   "C:\\music\\a fairly long file name number 0042.wav",
+   "C:\\music\\a fairly long file name number 0043.wav",
+   "C:\\music\\a fairly long file name number 0044.wav",
+   "C:\\music\\a fairly long file name number 0045.wav",
+   "C:\\music\\a fairly long file name number 0046.wav",
+   "C:\\music\\a fairly long file name number 0047.wav",
+   "C:\\music\\a fairly long file name number 0048.wav",
+   "C:\\music\\a fairly long file name number 0049.wav",
+   "C:\\music\\a fairly long file name number 0050.wav",
+   "C:\\music\\a fairly long file name number 0051.wav",
+   "C:\\music\\a fairly long file name number 0052.wav",
+   "C:\\music\\a fairly long file name number 0053.wav",
+   "C:\\music\\a fairly long file name number 0054.wav",
+   "C:\\music\\a fairly long file name number 0055.wav",
+   "C:\\music\\a fairly long file name number 0056.wav",
+   "C:\\music\\a fairly long file name number 0057.wav",
+   "C:\\music\\a fairly long file name number 0058.wav",
+   "C:\\music\\a fairly long file name number 0059.wav",
+   "C:\\music\\a fairly long file name number 0060.wav",
+   "C:\\music\\a fairly long file name number 0061.wav",
+   "C:\\music\\a fairly long file name number 0062.wav",
+   "C:\\music\\a fairly long file name number 0063.wav",
+   "C:\\music\\a fairly long file name number 0064.wav",
+   "C:\\music\\a fairly long file name number 0065.wav",
+   "C:\\music\\a fairly long file name number 0066.wav",
+   "C:\\music\\a fairly long file name number 0067.wav",
+   "C:\\music\\a fairly long file name number 0068.wav",
+   "C:\\music\\a fairly long file name number 0069.wav",
+   "C:\\music\\a fairly long file name number 0070.wav",
+   "C:\\music\\a fairly long file name number 0071.wav",
+   "C:\\music\\a fairly long file name number 0072.wav",
+   "C:\\music\\a fairly long file name number 0073.wav",
+   "C:\\music\\a fairly long file name number 0074.wav",
+   "C:\\music\\a fairly long file name number 0075.wav",
+   "C:\\music\\a fairly long file name number 0076.wav",
+   "C:\\music\\a fairly long file name number 0077.wav",
+   "C:\\music\\a fairly long file name number 0078.wav",
+   "C:\\music\\a fairly long file name number 0079.wav",
+   "C:\\music\\a fairly long file name number 0080.wav",
+   "C:\\music\\a fairly long file name number 0081.wav",
+   "C:\\music\\a fairly long file name number 0082.wav",
+   "C:\\music\\a fairly long file name number 0083.wav",
+   "C:\\music\\a fairly long file name number 0084.wav",
+   "C:\\music\\a fairly long file name number 0085.wav",
+   "C:\\music\\a fairly long file name number 0086.wav",
+   "C:\\music\\a fairly long file name number 0087.wav",
+   "C:\\music\\a fairly long file name number 0088.wav",
+   "C:\\music\\a fairly long file name number 0089.wav",
+   "C:\\music\\a fairly long file name number 0090.wav",
+   "C:\\music\\a fairly long file name number 0091.wav",
+   "C:\\music\\a fairly long file name number 0092.wav",
+   "C:\\music\\a fairly long file name number 0093.wav",
+   "C:\\music\\a fairly long file name number 0094.wav",
+   "C:\\music\\a fairly long file name number 0095.wav",
+   "C:\\music\\a fairly long file name number 0096.wav",
+   "C:\\music\\a fairly long file name number 0097.wav",
+   "C:\\music\\a fairly long file name number 0098.wav",
+   "C:\\music\\a fairly long file name number 0099.wav",
+   "C:\\music\\a fairly long file name number 0100.wav",
+   "C:\\music\\a fairly long file name number 0101.wav",
+   "C:\\music\\a fairly long file name number 0102.wav",
+   "C:\\music\\a fairly long file name number 0103.wav",
+   "C:\\music\\a fairly long file name number 0104.wav",
+   "C:\\music\\a fairly long file name number 0105.wav",
+   "C:\\music\\a fairly long file name number 0106.wav",
+   "C:\\music\\a fairly long file name number 0107.wav",
+   "C:\\music\\a fairly long file name number 0108.wav",
+   "C:\\music\\a fairly long file name number 0109.wav",
+   "C:\\music\\a fairly long file name number 0110.wav",
+   "C:\\music\\a fairly long file name number 0111.wav",
+   "C:\\music\\a fairly long file name number 0112.wav",
+   "C:\\music\\a fairly long file name number 0113.wav",
+   "C:\\music\\a fairly long file name number 0114.wav",
+   "C:\\music\\a fairly long file name number 0115.wav",
+   "C:\\music\\a fairly long file name number 0116.wav",
+   "C:\\music\\a fairly long file name number 0117.wav",
+   "C:\\music\\a fairly long file name number 0118.wav",
+   "C:\\music\\a fairly long file name number 0119.wav",
+   "C:\\music\\a fairly long file name number 0120.wav",
+   "C:\\music\\a fairly long file name number 0121.wav",
+   "C:\\music\\a fairly long file name number 0122.wav",
+   "C:\\music\\a fairly long file name number 0123.wav",
+   "C:\\music\\a fairly long file name number 0124.wav",
+   "C:\\music\\a fairly long file name number 0125.wav",
+   "C:\\music\\a fairly long file name number 0126.wav",
+   "C:\\music\\a fairly long file name number 0127.wav",
+   "C:\\music\\a fairly long file name number 0128.wav",
+   "C:\\music\\a fairly long file name number 0129.wav",
+   "C:\\music\\a fairly long file name number 0130.wav",
+   "C:\\music\\a fairly long file name number 0131.wav",
+   "C:\\music\\a fairly long file name number 0132.wav",
+   "C:\\music\\a fairly long file name number 0133.wav",
+   "C:\\music\\a fairly long file name number 0134.wav",
+   "C:\\music\\a fairly long file name number 0135.wav",
+   "C:\\music\\a fairly long file name number 0136.wav",
+   "C:\\music\\a fairly long file name number 0137.wav",
+   "C:\\music\\a fairly long file name number 0138.wav",
+   "C:\\music\\a fairly long file name number 0139.wav",
+   "C:\\music\\a fairly long file name number 0140.wav",
+   "C:\\music\\a fairly long file name number 0141.wav",
+   "C:\\music\\a fairly long file name number 0142.wav",
+   "C:\\music\\a fairly long file name number 0143.wav",
+   "C:\\music\\a fairly long file name number 0144.wav",
+   "C:\\music\\a fairly long file name number 0145.wav",
+   "C:\\music\\a fairly long file name number 0146.wav",
+   "C:\\music\\a fairly long file name number 0147.wav",
+   "C:\\music\\a fairly long file name number 0148.wav",
+   "C:\\music\\a fairly long file name number 0149.wav",
+   "C:\\music\\a fairly long file name number 0150.wav",
+   "C:\\music\\a fairly long file name number 0151.wav",
+   "C:\\music\\a fairly long file name number 0152.wav",
+   "C:\\music\\a fairly long file name number 0153.wav",
+   "C:\\music\\a fairly long file name number 0154.wav",
+   "C:\\music\\a fairly long file name number 0155.wav",
+   "C:\\music\\a fairly long file name number 0156.wav",
+   "C:\\music\\a fairly long file name number 0157.wav",
+   "C:\\music\\a fairly long file name number 0158.wav",
+   "C:\\music\\a fairly long file name number 0159.wav",
+   "C:\\music\\a fairly long file name number 0160.wav",
+   "C:\\music\\a fairly long file name number 0161.wav",
+   "C:\\music\\a fairly long file name number 0162.wav",
+   "C:\\music\\a fairly long file name number 0163.wav",
+   "C:\\music\\a fairly long file name number 0164.wav",
+   "C:\\music\\a fairly long file name number 0165.wav",
+   "C:\\music\\a fairly long file name number 0166.wav",
+   "C:\\music\\a fairly long file name number 0167.wav",
+   "C:\\music\\a fairly long file name number 0168.wav",
+   "C:\\music\\a fairly long file name number 0169.wav",
+   "C:\\music\\a fairly long file name number 0170.wav",
+   "C:\\music\\a fairly long file name number 0171.wav",
+   "C:\\music\\a fairly long file name number 0172.wav",
+   "C:\\music\\a fairly long file name number 0173.wav",
+   "C:\\music\\a fairly long file name number 0174.wav",
+   "C:\\music\\a fairly long file name number 0175.wav",
+   "C:\\music\\a fairly long file name number 0176.wav",
+   "C:\\music\\a fairly long file name number 0177.wav",
+   "C:\\music\\a fairly long file name number 0178.wav",
+   "C:\\music\\a fairly long file name number 0179.wav",
+   "C:\\music\\a fairly long file name number 0180.wav",
+   "C:\\music\\a fairly long file name number 0181.wav",
+   "C:\\music\\a fairly long file name number 0182.wav",
+   "C:\\music\\a fairly long file name number 0183.wav",
+   "C:\\music\\a fairly long file name number 0184.wav",
+   "C:\\music\\a fairly long file name number 0185.wav",
+   "C:\\music\\a fairly long file name number 0186.wav",
+   "C:\\music\\a fairly long file name number 0187.wav",
+   "C:\\music\\a fairly long file name number 0188.wav",
+   "C:\\music\\a fairly long file name number 0189.wav",
+   "C:\\music\\a fairly long file name number 0190.wav",
+   "C:\\music\\a fairly long file name number 0191.wav",
+   "C:\\music\\a fairly long file name number 0192.wav",
+   "C:\\music\\a fairly long file name number 0193.wav",
+   "C:\\music\\a fairly long file name number 0194.wav",
+   "C:\\music\\a fairly long file name number 0195.wav",
+   "C:\\music\\a fairly long file name number 0196.wav",
+   "C:\\music\\a fairly long file name number 0197.wav",
+   "C:\\music\\a fairly long file name number 0198.wav",
+   "C:\\music\\a fairly long file name number 0199.wav",
+   "C:\\music\\a fairly long file name number 0200.wav",
+   "C:\\music\\a fairly long file name number 0201.wav",
+   "C:\\music\\a fairly long file name number 0202.wav",
+   "C:\\music\\a fairly long file name number 0203.wav",
+   "C:\\music\\a fairly long file name number 0204.wav",
+   "C:\\music\\a fairly long file name number 0205.wav",
+   "C:\\music\\a fairly long file name number 0206.wav",
+   "C:\\music\\a fairly long file name number 0207.wav",
+   "C:\\music\\a fairly long file name number 0208.wav",
+   "C:\\music\\a fairly long file name number 0209.wav",
+   "C:\\music\\a fairly long file name number 0210.wav",
+   "C:\\music\\a fairly long file name number 0211.wav",
+   "C:\\music\\a fairly long file name number 0212.wav",
+   "C:\\music\\a fairly long file name number 0213.wav",
+   "C:\\music\\a fairly long file name number 0214.wav",
+   "C:\\music\\a fairly long file name number 0215.wav",
+   "C:\\music\\a fairly long file name number 0216.wav",
+   "C:\\music\\a fairly long file name number 0217.wav",
+   "C:\\music\\a fairly long file name number 0218.wav",
+   "C:\\music\\a fairly long file name number 0219.wav",
+   "C:\\music\\a fairly long file name number 0220.wav",
+   "C:\\music\\a fairly long file name number 0221.wav",
+   "C:\\music\\a fairly long file name number 0222.wav",
+   "C:\\music\\a fairly long file name number 0223.wav",
+   "C:\\music\\a fairly long file name number 0224.wav",
+   "C:\\music\\a fairly long file name number 0225.wav",
+   "C:\\music\\a fairly long file name number 0226.wav",
+   "C:\\music\\a fairly long file name number 0227.wav",
+   "C:\\music\\a fairly long file name number 0228.wav",
+   "C:\\music\\a fairly long file name number 0229.wav",
+   "C:\\music\\a fairly long file name number 0230.wav",
+   "C:\\music\\a fairly long file name number 0231.wav",
+   "C:\\music\\a fairly long file name number 0232.wav",
+   "C:\\music\\a fairly long file name number 0233.wav",
+   "C:\\music\\a fairly long file name number 0234.wav",
+   "C:\\music\\a fairly long file name number 0235.wav",
+   "C:\\music\\a fairly long file name number 0236.wav",
+   "C:\\music\\a fairly long file name number 0237.wav",
+   "C:\\music\\a fairly long file name number 0238.wav",
+   "C:\\music\\a fairly long file name number 0239.wav",
+   "C:\\music\\a fairly long file name number 0240.wav",
+   "C:\\music\\a fairly long file name number 0241.wav",
+   "C:\\music\\a fairly long file name number 0242.wav",
+   "C:\\music\\a fairly long file name number 0243.wav",
+   "C:\\music\\a fairly long file name number 0244.wav",
+   "C:\\music\\a fairly long file name number 0245.wav",
+   "C:\\music\\a fairly long file name number 0246.wav",
+   "C:\\music\\a fairly long file name number 0247.wav",
+   "C:\\music\\a fairly long file name number 0248.wav",
+   "C:\\music\\a fairly long file name number 0249.wav",
+   "C:\\music\\a fairly long file name number 0250.wav",
+   "C:\\music\\a fairly long file name number 0251.wav",
+   "C:\\music\\a fairly long file name number 0252.wav",
+   "C:\\music\\a fairly long file name number 0253.wav",
+   "C:\\music\\a fairly long file name number 0254.wav",
+   "C:\\music\\a fairly long file name number 0255.wav",
+   "C:\\music\\a fairly long file name number 0256.wav",
+   "C:\\music\\a fairly long file name number 0257.wav",
+   "C:\\music\\a fairly long file name number 0258.wav",
+   "C:\\music\\a fairly long file name number 0259.wav",
+   "C:\\music\\a fairly long file name number 0260.wav",
+   "C:\\music\\a fairly long file name number 0261.wav",
+   "C:\\music\\a fairly long file name number 0262.wav",
+   "C:\\music\\a fairly long file name number 0263.wav",
+   "C:\\music\\a fairly long file name number 0264.wav",
+   "C:\\music\\a fairly long file name number 0265.wav",
+   "C:\\music\\a fairly long file name number 0266.wav",
+   "C:\\music\\a fairly long file name number 0267.wav",
+   "C:\\music\\a fairly long file name number 0268.wav",
+   "C:\\music\\a fairly long file name number 0269.wav",
+   "C:\\music\\a fairly long file name number 0270.wav",
+   "C:\\music\\a fairly long file name number 0271.wav",
+   "C:\\music\\a fairly long file name number 0272.wav",
+   "C:\\music\\a fairly long file name number 0273.wav",
+   "C:\\music\\a fairly long file name number 0274.wav",
+   "C:\\music\\a fairly long file name number 0275.wav",
+   "C:\\music\\a fairly long file name number 0276.wav",
+   "C:\\music\\a fairly long file name number 0277.wav",
+   "C:\\music\\a fairly long file name number 0278.wav",
+   "C:\\music\\a fairly long file name number 0279.wav",
+   "C:\\music\\a fairly long file name number 0280.wav",
+   "C:\\music\\a fairly long file name number 0281.wav",
+   "C:\\music\\a fairly long file name number 0282.wav",
+   "C:\\music\\a fairly long file name number 0283.wav",
+   "C:\\music\\a fairly long file name number 0284.wav",
+   "C:\\music\\a fairly long file name number 0285.wav",
+   "C:\\music\\a fairly long file name number 0286.wav",
+   "C:\\music\\a fairly long file name number 0287.wav",
+   "C:\\music\\a fairly long file name number 0288.wav",
+   "C:\\music\\a fairly long file name number 0289.wav",
+   "C:\\music\\a fairly long file name number 0290.wav",
+   "C:\\music\\a fairly long file name number 0291.wav",
+   "C:\\music\\a fairly long file name number 0292.wav",
+   "C:\\music\\a fairly long file name number 0293.wav",
+   "C:\\music\\a fairly long file name number 0294.wav",
+   "C:\\music\\a fairly long file name number 0295.wav",
+   "C:\\music\\a fairly long file name number 0296.wav",
+   "C:\\music\\a fairly long file name number 0297.wav",
+   "C:\\music\\a fairly long file name number 0298.wav",
+   "C:\\music\\a fairly long file name number 0299.wav",
+   "C:\\music\\a fairly long file name number 0300.wav",
+   "C:\\music\\a fairly long file name number 0301.wav",
+   "C:\\music\\a fairly long file name number 0302.wav",
+   "C:\\music\\a fairly long file name number 0303.wav",
+   "C:\\music\\a fairly long file name number 0304.wav",
+   "C:\\music\\a fairly long file name number 0305.wav",
+   "C:\\music\\a fairly long file name number 0306.wav",
+   "C:\\music\\a fairly long file name number 0307.wav",
+   "C:\\music\\a fairly long file name number 0308.wav",
+   "C:\\music\\a fairly long file name number 0309.wav",
+   "C:\\music\\a fairly long file name number 0310.wav",
+   "C:\\music\\a fairly long file name number 0311.wav",
+   "C:\\music\\a fairly long file name number 0312.wav",
+   "C:\\music\\a fairly long file name number 0313.wav",
+   "C:\\music\\a fairly long file name number 0314.wav",
+   "C:\\music\\a fairly long file name number 0315.wav",
+   "C:\\music\\a fairly long file name number 0316.wav",
+   "C:\\music\\a fairly long file name number 0317.wav",
+   "C:\\music\\a fairly long file name number 0318.wav",
+   "C:\\music\\a fairly long file name number 0319.wav",
+   "C:\\music\\a fairly long file name number 0320.wav",
+   "C:\\music\\a fairly long file name number 0321.wav",
+   "C:\\music\\a fairly long file name number 0322.wav",
+   "C:\\music\\a fairly long file name number 0323.wav",
+   "C:\\music\\a fairly long file name number 0324.wav",
+   "C:\\music\\a fairly long file name number 0325.wav",
+   "C:\\music\\a fairly long file name number 0326.wav",
+   "C:\\music\\a fairly long file name number 0327.wav",
+   "C:\\music\\a fairly long file name number 0328.wav",
+   "C:\\music\\a fairly long file name number 0329.wav",
+   "C:\\music\\a fairly long file name number 0330.wav",
+   "C:\\music\\a fairly long file name number 0331.wav",
+   "C:\\music\\a fairly long file name number 0332.wav",
+   "C:\\music\\a fairly long file name number 0333.wav",
+   "C:\\music\\a fairly long file name number 0334.wav",
+   "C:\\music\\a fairly long file name number 0335.wav",
+   "C:\\music\\a fairly long file name number 0336.wav",
+   "C:\\music\\a fairly long file name number 0337.wav",
+   "C:\\music\\a fairly long file name number 0338.wav",
+   "C:\\music\\a fairly long file name number 0339.wav",
+   "C:\\music\\a fairly long file name number 0340.wav",
+   "C:\\music\\a fairly long file name number 0341.wav",
+   "C:\\music\\a fairly long file name number 0342.wav",
+   "C:\\music\\a fairly long file name number 0343.wav",
+   "C:\\music\\a fairly long file name number 0344.wav",
+   "C:\\music\\a fairly long file name number 0345.wav",
+   "C:\\music\\a fairly long file name number 0346.wav",
+   "C:\\music\\a fairly long file name number 0347.wav",
+   "C:\\music\\a fairly long file name number 0348.wav",
+   "C:\\music\\a fairly long file name number 0349.wav",
+   "C:\\music\\a fairly long file name number 0350.wav",
+   "C:\\music\\a fairly long file name number 0351.wav",
+   "C:\\music\\a fairly long file name number 0352.wav",
+   "C:\\music\\a fairly long file name number 0353.wav",
+   "C:\\music\\a fairly long file name number 0354.wav",
+   "C:\\music\\a fairly long file name number 0355.wav",
+   "C:\\music\\a fairly long file name number 0356.wav",
+   "C:\\music\\a fairly long file name number 0357.wav",
+   "C:\\music\\a fairly long file name number 0358.wav",
+   "C:\\music\\a fairly long file name number 0359.wav",
+   "C:\\music\\a fairly long file name number 0360.wav",
+   "C:\\music\\a fairly long file name number 0361.wav",
+   "C:\\music\\a fairly long file name number 0362.wav",
+   "C:\\music\\a fairly long file name number 0363.wav",
+   "C:\\music\\a fairly long file name number 0364.wav",
+   "C:\\music\\a fairly long file name number 0365.wav",
+   "C:\\music\\a fairly long file name number 0366.wav",
+   "C:\\music\\a fairly long file name number 0367.wav",
+   "C:\\music\\a fairly long file name number 0368.wav",
+   "C:\\music\\a fairly long file name number 0369.wav",
+   "C:\\music\\a fairly long file name number 0370.wav",
+   "C:\\music\\a fairly long file name number 0371.wav",
+   "C:\\music\\a fairly long file name number 0372.wav",
+   "C:\\music\\a fairly long file name number 0373.wav",
+   "C:\\music\\a fairly long file name number 0374.wav",
+   "C:\\music\\a fairly long file name number 0375.wav",
+   "C:\\music\\a fairly long file name number 0376.wav",
+   "C:\\music\\a fairly long file name number 0377.wav",
+   "C:\\music\\a fairly long file name number 0378.wav",
+   "C:\\music\\a fairly long file name number 0379.wav",
+   "C:\\music\\a fairly long file name number 0380.wav",
+   "C:\\music\\a fairly long file name number 0381.wav",
+   "C:\\music\\a fairly long file name number 0382.wav",
+   "C:\\music\\a fairly long file name number 0383.wav",
+   "C:\\music\\a fairly long file name number 0384.wav",
+   "C:\\music\\a fairly long file name number 0385.wav",
+   "C:\\music\\a fairly long file name number 0386.wav",
+   "C:\\music\\a fairly long file name number 0387.wav",
+   "C:\\music\\a fairly long file name number 0388.wav",
+   "C:\\music\\a fairly long file name number 0389.wav",
+   "C:\\music\\a fairly long file name number 0390.wav",
+   "C:\\music\\a fairly long file name number 0391.wav",
+   "C:\\music\\a fairly long file name number 0392.wav",
+   "C:\\music\\a fairly long file name number 0393.wav",
+   "C:\\music\\a fairly long file name number 0394.wav",
+   "C:\\music\\a fairly long file name number 0395.wav",
+   "C:\\music\\a fairly long file name number 0396.wav",
+   "C:\\music\\a fairly long file name number 0397.wav",
+   "C:\\music\\a fairly long file name number 0398.wav",
+   "C:\\music\\a fairly long file name number 0399.wav"
+  ],
+  "invoke": 1,
+  "expected": {
+   "can_show": true,
+   "items": [
+    {
+     "text": "File Converter",
+     "zero_width": 0,
+     "enabled": true,
+     "icon": true,
+     "children": [
+      {
+       "text": "To Mp3",
+       "zero_width": 1,
+       "enabled": true,
+       "icon": false,
+       "invoke": {
+        "args": [
+         "--conversion-preset",
+         "To Mp3",
+         "--input-files",
+         "%TEMP%\\file-converter-input-list.txt"
+        ],
+        "raw_length": 155,
+        "list_name": "file-converter-input-list.txt"
+       }
+      },
+      {
+       "text": "Spaces and & ampersand",
+       "zero_width": 2,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "text": "Back\\slash\\",
+       "zero_width": 3,
+       "enabled": true,
+       "icon": false,
+       "invoke": null
+      },
+      {
+       "separator": true
+      },
+      {
+       "text": "Configure presets...",
+       "zero_width": 0,
+       "enabled": true,
+       "icon": true,
+       "invoke": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "menu/empty-presets",
+  "op": "menu",
+  "user_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Settings SerializationVersion=\"4\"></Settings>",
+  "files": [
+   "C:\\m\\a.wav"
+  ],
+  "expected": {
+   "can_show": false
+  }
+ }
+]

@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "defaults/no-inputs",
+  "op": "defaults",
+  "inputs": [],
+  "expected": {
+   "Aac": {
+    "settings": [
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Avi": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "20"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "190"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Avif": {
+    "settings": [
+     [
+      "ImageQuality",
+      "50"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Flac": {
+    "settings": [
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Gif": {
+    "settings": [
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "VideoFramesPerSecond",
+      "15"
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Ico": {
+    "settings": [],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Jpg": {
+    "settings": [
+     [
+      "ImageQuality",
+      "90"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Mkv": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "28"
+     ],
+     [
+      "VideoEncodingSpeed",
+      "Medium"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Mp3": {
+    "settings": [
+     [
+      "AudioEncodingMode",
+      "Mp3VBR"
+     ],
+     [
+      "AudioBitrate",
+      "190"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Mp4": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "28"
+     ],
+     [
+      "VideoEncodingSpeed",
+      "Medium"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Ogg": {
+    "settings": [
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Ogv": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "7"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Pdf": {
+    "settings": [],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Png": {
+    "settings": [
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Wav": {
+    "settings": [
+     [
+      "AudioEncodingMode",
+      "Wav16"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Webm": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "VideoQuality",
+      "40"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   },
+   "Webp": {
+    "settings": [
+     [
+      "ImageQuality",
+      "40"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [],
+    "template": "(p)(f)"
+   }
+  }
+ },
+ {
+  "id": "defaults/mixed-inputs",
+  "op": "defaults",
+  "inputs": [
+   "MP4",
+   "mp3",
+   "png",
+   "pdf",
+   "gif",
+   "docx",
+   "zzz",
+   "cda",
+   "svg"
+  ],
+  "expected": {
+   "Aac": {
+    "settings": [
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Avi": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "20"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "190"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Avif": {
+    "settings": [
+     [
+      "ImageQuality",
+      "50"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Flac": {
+    "settings": [
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Gif": {
+    "settings": [
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "VideoFramesPerSecond",
+      "15"
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Ico": {
+    "settings": [],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Jpg": {
+    "settings": [
+     [
+      "ImageQuality",
+      "90"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Mkv": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "28"
+     ],
+     [
+      "VideoEncodingSpeed",
+      "Medium"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Mp3": {
+    "settings": [
+     [
+      "AudioEncodingMode",
+      "Mp3VBR"
+     ],
+     [
+      "AudioBitrate",
+      "190"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Mp4": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "28"
+     ],
+     [
+      "VideoEncodingSpeed",
+      "Medium"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "128"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Ogg": {
+    "settings": [
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Ogv": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "VideoQuality",
+      "7"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Pdf": {
+    "settings": [],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Png": {
+    "settings": [
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Wav": {
+    "settings": [
+     [
+      "AudioEncodingMode",
+      "Wav16"
+     ],
+     [
+      "AudioChannelCount",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Webm": {
+    "settings": [
+     [
+      "EnableAudio",
+      "True"
+     ],
+     [
+      "AudioBitrate",
+      "160"
+     ],
+     [
+      "VideoQuality",
+      "40"
+     ],
+     [
+      "VideoScale",
+      "1"
+     ],
+     [
+      "VideoRotation",
+      "0"
+     ],
+     [
+      "EnableFFMPEGCustomCommand",
+      "False"
+     ],
+     [
+      "FFMPEGCustomCommand",
+      ""
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   },
+   "Webp": {
+    "settings": [
+     [
+      "ImageQuality",
+      "40"
+     ],
+     [
+      "ImageScale",
+      "1"
+     ],
+     [
+      "ImageRotation",
+      "0"
+     ],
+     [
+      "ImageClampSizePowerOf2",
+      "False"
+     ],
+     [
+      "ImageMaximumSize",
+      "0"
+     ]
+    ],
+    "inputs": [
+     "mp4",
+     "mp3",
+     "png",
+     "pdf",
+     "gif",
+     "docx",
+     "zzz",
+     "cda",
+     "svg"
+    ],
+    "template": "(p)(f)"
+   }
+  }
+ }
+]

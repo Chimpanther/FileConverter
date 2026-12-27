@@ -1,0 +1,4494 @@
+[
+ {
+  "id": "template/0",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/1",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/2",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/3",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/4",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\HOLIDAY gif.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/5",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday_icoICOmp4MP4mp4ICO.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/6",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\holiday.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/7",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\holiday.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/8",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\holiday.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/9",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\holiday.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/10",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\holiday.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/11",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\holiday.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/12",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\holiday.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/13",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\holiday.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/14",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\Videos\\me\\VIDEOS\\holiday.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/15",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\(d9)holiday.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/16",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\Users-ME.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/17",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday 2 of 13.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/18",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holidayholiday.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/19",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)holiday.avif",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/20",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.flac",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/21",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "holiday.gif",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/22",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\sub\\holiday.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/23",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\holiday?.jpg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/24",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\..\\holiday.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/25",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\holiday.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/26",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\2026-holiday.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/27",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\2026-12-27holiday.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/28",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\2026-12-27holiday.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/29",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\Decemberholiday.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/30",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\Sunday 27 Dec 26holiday.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/31",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\12-27-2026holiday.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/32",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\Sunday, December 27, 2026holiday.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/33",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\12-27-2026 12'01'28 AMholiday.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/34",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\x2026holiday.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/35",
+  "op": "template",
+  "input": "C:\\Users\\me\\Videos\\holiday.mp4",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\Users\\me\\Videos\\2026 12holiday.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/36",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/37",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/38",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/39",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/40",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\PHOTO jpg.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/41",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo_mkvMKVJPGJPGJPGMKV.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/42",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\Photo.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/43",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\Photo.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/44",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\Photo.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/45",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\Photo.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/46",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\Photo.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/47",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\Photo.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/48",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\Photo.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/49",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\Photo.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/50",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\d\\c\\D\\Photo.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/51",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\(d9)Photo.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/52",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\b-C.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/53",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo 2 of 13.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/54",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\PhotoPhoto.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/55",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)Photo.gif",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/56",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.ico",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/57",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "Photo.jpg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/58",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\sub\\Photo.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/59",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Photo?.mp3",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/60",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\..\\Photo.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/61",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\Photo.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/62",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\2026-Photo.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/63",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\2026-12-27Photo.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/64",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\2026-12-27Photo.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/65",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\DecemberPhoto.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/66",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Sunday 27 Dec 26Photo.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/67",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\12-27-2026Photo.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/68",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\Sunday, December 27, 2026Photo.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/69",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\12-27-2026 12'01'28 AMPhoto.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/70",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\x2026Photo.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/71",
+  "op": "template",
+  "input": "D:\\a\\b\\c\\d\\Photo.JPG",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "D:\\a\\b\\c\\d\\2026 12Photo.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/72",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\root.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/73",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\root.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/74",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\root.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/75",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\root.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/76",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\ROOT mp3.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/77",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\root_mp4MP4mp3MP3mp3MP4.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/78",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\root.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/79",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\root.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/80",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\root.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/81",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\root.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/82",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\root.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/83",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\root.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/84",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\root.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/85",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\root.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/86",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\C:\\(d1)\\C:\\root.avi",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/87",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\(d9)root.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/88",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\(d2)-(D1).flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/89",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\root 2 of 13.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/90",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\rootroot.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/91",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)root.jpg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/92",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.mkv",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/93",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "root.mp3",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/94",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\sub\\root.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/95",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\root?.ogg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/96",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\..\\root.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/97",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\root.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/98",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\2026-root.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/99",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\2026-12-27root.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/100",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\2026-12-27root.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/101",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\Decemberroot.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/102",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\Sunday 27 Dec 26root.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/103",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\12-27-2026root.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/104",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\Sunday, December 27, 2026root.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/105",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\12-27-2026 12'01'28 AMroot.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/106",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\x2026root.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/107",
+  "op": "template",
+  "input": "C:\\root.mp3",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\2026 12root.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/108",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/109",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/110",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/111",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/112",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\TRACK ogg.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/113",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track_ogvOGVwavWAVwavOGV.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/114",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\track.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/115",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\track.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/116",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\track.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/117",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\track.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/118",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\track.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/119",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\track.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/120",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\track.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/121",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\track.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/122",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\dir\\share\\DIR\\track.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/123",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\(d9)track.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/124",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\server-SHARE.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/125",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track 2 of 13.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/126",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\tracktrack.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/127",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)track.mp3",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/128",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.mp4",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/129",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "track.ogg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/130",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\sub\\track.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/131",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\track?.pdf",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/132",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\..\\track.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/133",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\track.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/134",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\2026-track.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/135",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\2026-12-27track.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/136",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\2026-12-27track.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/137",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\Decembertrack.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/138",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\Sunday 27 Dec 26track.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/139",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\12-27-2026track.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/140",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\Sunday, December 27, 2026track.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/141",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\12-27-2026 12'01'28 AMtrack.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/142",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\x2026track.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/143",
+  "op": "template",
+  "input": "\\\\server\\share\\dir\\track.wav",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "\\\\server\\share\\dir\\2026 12track.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/144",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/145",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/146",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/147",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/148",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\ARCHIVE.TAR pdf.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/149",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar_pngPNGgzGZgzPNG.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/150",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\archive.tar.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/151",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\archive.tar.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/152",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\archive.tar.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/153",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\archive.tar.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/154",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\archive.tar.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/155",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\archive.tar.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/156",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\archive.tar.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/157",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\archive.tar.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/158",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\dir.with.dots\\C:\\DIR.WITH.DOTS\\archive.tar.ico",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/159",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\(d9)archive.tar.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/160",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\(d2)-C:.mkv",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/161",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar 2 of 13.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/162",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tararchive.tar.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/163",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)archive.tar.ogg",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/164",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.ogv",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/165",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "archive.tar.pdf",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/166",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\sub\\archive.tar.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/167",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\dir.with.dots\\archive.tar?.wav",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/168",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\..\\archive.tar.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/169",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\archive.tar.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/170",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\2026-archive.tar.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/171",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\2026-12-27archive.tar.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/172",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\2026-12-27archive.tar.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/173",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\Decemberarchive.tar.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/174",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\Sunday 27 Dec 26archive.tar.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/175",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\12-27-2026archive.tar.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/176",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\Sunday, December 27, 2026archive.tar.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/177",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\12-27-2026 12'01'28 AMarchive.tar.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/178",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\x2026archive.tar.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/179",
+  "op": "template",
+  "input": "C:\\dir.with.dots\\archive.tar.gz",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\dir.with.dots\\2026 12archive.tar.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/180",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/181",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/182",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/183",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/184",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\BLÅBÆR 🎉 wav.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/185",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉_webmWEBMpngPNGpngWEBM.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/186",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\blåbær 🎉.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/187",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\blåbær 🎉.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/188",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\blåbær 🎉.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/189",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\blåbær 🎉.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/190",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\blåbær 🎉.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/191",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\blåbær 🎉.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/192",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\blåbær 🎉.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/193",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\blåbær 🎉.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/194",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\Ærø på sjøen\\Bilder\\ÆRØ PÅ SJØEN\\blåbær 🎉.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/195",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\(d9)blåbær 🎉.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/196",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\C:-BILDER.mp4",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/197",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉 2 of 13.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/198",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉blåbær 🎉.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/199",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)blåbær 🎉.pdf",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/200",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.png",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/201",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "blåbær 🎉.wav",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/202",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\sub\\blåbær 🎉.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/203",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉?.webp",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/204",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\..\\blåbær 🎉.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/205",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\blåbær 🎉.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/206",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\2026-blåbær 🎉.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/207",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\2026-12-27blåbær 🎉.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/208",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\2026-12-27blåbær 🎉.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/209",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\Decemberblåbær 🎉.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/210",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\Sunday 27 Dec 26blåbær 🎉.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/211",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\12-27-2026blåbær 🎉.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/212",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\Sunday, December 27, 2026blåbær 🎉.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/213",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\12-27-2026 12'01'28 AMblåbær 🎉.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/214",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\x2026blåbær 🎉.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/215",
+  "op": "template",
+  "input": "C:\\Bilder\\Ærø på sjøen\\blåbær 🎉.png",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\Bilder\\Ærø på sjøen\\2026 12blåbær 🎉.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/216",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\tricky\\(p)(o) name (d0).pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/217",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\tricky\\(p)(o) name (d0).png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/218",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\tricky\\(p)wav name tricky.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/219",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\tricky\\(p)webm name tricky.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/220",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\tricky\\(P)WEBP NAME TRICKY webp.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/221",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\tricky\\(p)aac name tricky_aacAACpngPNGpngAAC.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/222",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\(p)avi name tricky.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/223",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\(p)avif name tricky.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/224",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\(p)flac name tricky.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/225",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\(p)gif name tricky.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/226",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\(p)ico name tricky.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/227",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\(p)jpg name tricky.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/228",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\(p)mkv name tricky.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/229",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\(p)mp3 name tricky.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/230",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\tricky\\C:\\TRICKY\\(p)mp4 name tricky.mp4",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/231",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\tricky\\(d9)(p)ogg name tricky.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/232",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\tricky\\(d2)-C:.ogv",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/233",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\tricky\\(p)pdf name tricky 2 of 13.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/234",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\tricky\\(p)png name tricky(p)png name tricky.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/235",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)(p)wav name tricky.wav",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/236",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.webm",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/237",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "(p)webp name tricky.webp",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/238",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\tricky\\sub\\(p)aac name tricky.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/239",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\tricky\\(p)avi name tricky?.avi",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/240",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\tricky\\..\\(p)avif name tricky.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/241",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\(p)flac name tricky.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/242",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\tricky\\2026-(p)gif name tricky.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/243",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\tricky\\2026-12-27(p)ico name tricky.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/244",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\tricky\\2026-12-27(p)jpg name tricky.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/245",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\tricky\\December(p)mkv name tricky.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/246",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\tricky\\Sunday 27 Dec 26(p)mp3 name tricky.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/247",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\tricky\\12-27-2026(p)mp4 name tricky.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/248",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\tricky\\Sunday, December 27, 2026(p)ogg name tricky.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/249",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\tricky\\12-27-2026 12'01'28 AM(p)ogv name tricky.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/250",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\tricky\\x2026(p)pdf name tricky.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/251",
+  "op": "template",
+  "input": "C:\\tricky\\(p)(o) name (d0).png",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\tricky\\2026 12(p)png name tricky.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/252",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/253",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/254",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.webp",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/255",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "(path)(filename)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.aac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/256",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(F) (outputext)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\LONG FILE avi.avi",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/257",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)_(o)(O)(i)(I)(inputext)(O)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file_avifAVIFflacFLACflacAVIF.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/258",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p:d)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\long file.flac",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/259",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p:documents)x\\(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Documents\\x\\long file.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/260",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "(p:m)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\long file.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/261",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:music)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Music\\long file.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/262",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p:v)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\long file.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/263",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p:videos)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Videos\\long file.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/264",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p:p)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\long file.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/265",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p:pictures)(f)",
+  "expected": {
+   "path": "C:\\users\\root\\Pictures\\long file.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/266",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\out\\(d0)\\(d1)\\(D0)\\(f)",
+  "expected": {
+   "path": "C:\\out\\very_long_directory_name_segment\\very_long_directory_name_segment\\VERY_LONG_DIRECTORY_NAME_SEGMENT\\long file.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/267",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d9)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\C:long file.pdf",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/268",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d2)-(D1)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment-VERY_LONG_DIRECTORY_NAME_SEGMENT.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/269",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f) (n:i) of (n:c)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file 2 of 13.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/270",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long filelong file.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/271",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Webp",
+  "index": 2,
+  "count": 13,
+  "template": "(P)(f)",
+  "expected": {
+   "path": "(P)long file.webp",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/272",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Aac",
+  "index": 2,
+  "count": 13,
+  "template": "output",
+  "expected": {
+   "path": "output.aac",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/273",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Avi",
+  "index": 2,
+  "count": 13,
+  "template": "(f)",
+  "expected": {
+   "path": "long file.avi",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/274",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Avif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)sub\\(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\sub\\long file.avif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/275",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Flac",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(f)?",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file?.flac",
+   "valid": false,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/276",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Gif",
+  "index": 2,
+  "count": 13,
+  "template": "(p)..\\(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\..\\long file.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/277",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ico",
+  "index": 2,
+  "count": 13,
+  "template": "C:\\(f)",
+  "expected": {
+   "path": "C:\\long file.ico",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/278",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Jpg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy)-(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-long file.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/279",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mkv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy-MM-dd)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-12-27long file.mkv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/280",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mp3",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026-12-27long file.mp3",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/281",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Mp4",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:MMMM)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Decemberlong file.mp4",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/282",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ogg",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:dddd dd MMM yy)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Sunday 27 Dec 26long file.ogg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/283",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Ogv",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:d)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\12-27-2026long file.ogv",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/284",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Pdf",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:D)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\Sunday, December 27, 2026long file.pdf",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/285",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Png",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\12-27-2026 12'01'28 AMlong file.png",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/286",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Wav",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:'x'yyyy)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\x2026long file.wav",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/287",
+  "op": "template",
+  "input": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\long file.flac",
+  "output_type": "Webm",
+  "index": 2,
+  "count": 13,
+  "template": "(p)(d:yyyy) (d:MM)(f)",
+  "expected": {
+   "path": "C:\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\very_long_directory_name_segment\\2026 12long file.webm",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-288",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-289",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-290",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\décembre dimancheistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-291",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\dimanche 27 décembre 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-292",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "fr-FR",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-293",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-294",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-295",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Dezember Sonntagistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-296",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\Sonntag, 27. Dezember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-297",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "de-DE",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-298",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-299",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-300",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\desember søndagistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-301",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\søndag 27. desember 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-302",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "nb-NO",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-303",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-304",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-305",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\12月 日曜日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-306",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日日曜日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-307",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "ja-JP",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-308",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-309",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-310",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\十二月 星期日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-311",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\2026年12月27日星期日istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-312",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "zh-CN",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-313",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\2026.12.27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-314",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\27.12.2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-315",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\декабрь воскресеньеistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-316",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\воскресенье, 27 декабря 2026 г.istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-317",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "ru-RU",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-318",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:yyyy/MM/dd)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\2026-12-27istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-319",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:d)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\27-12-2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-320",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:MMMM dddd)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\December Sundayistanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-321",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(d:D)(f)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\Sunday 27 December 2026istanbul ß ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/culture-322",
+  "op": "template",
+  "input": "C:\\t\\istanbul ß ǆ.png",
+  "output_type": "Jpg",
+  "template": "(p)(F)",
+  "culture": "en-GB",
+  "expected": {
+   "path": "C:\\t\\ISTANBUL ß Ǆ.jpg",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ },
+ {
+  "id": "template/turkish-upper",
+  "op": "template",
+  "input": "C:\\t\\istanbul.gif",
+  "output_type": "Gif",
+  "template": "(p)(F)(O)(I)",
+  "culture": "tr-TR",
+  "expected": {
+   "path": "C:\\t\\ISTANBULGIFGIF.gif",
+   "valid": true,
+   "now": "2026-12-27T00:01:28"
+  }
+ }
+]

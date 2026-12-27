@@ -1,0 +1,2294 @@
+[
+ {
+  "id": "run/wav-Mp3",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Ogg",
+  "op": "run",
+  "output_type": "Ogg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.ogg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.ogg": {
+     "size": 6544,
+     "mtime_copied": true,
+     "sha256": "466AB5AFD47A0F71337C67716420EB7665ED172E6108E05D4CCB5FC2063BDB03"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Flac",
+  "op": "run",
+  "output_type": "Flac",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.flac",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.flac": {
+     "size": 14398,
+     "mtime_copied": true,
+     "sha256": "46ECF1C181DC6962FD153715608AEB7FC281B8A046B3FC59E55D717E71AE662B"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Aac",
+  "op": "run",
+  "output_type": "Aac",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.aac",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.aac": {
+     "size": 7266,
+     "mtime_copied": true,
+     "sha256": "42D82120A4438120553F1F9CA8540E8526D6EF1191CDC4180F64D31C37BF5E2C"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Wav",
+  "op": "run",
+  "output_type": "Wav",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone (2).wav",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone (2).wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "F242CBBFF83828216C8D8682C3E8F15801987F9C624E8BFC1A8A4FA8923657FB"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Mp3-cbr",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {
+   "AudioEncodingMode": "Mp3CBR",
+   "AudioBitrate": "128",
+   "AudioChannelCount": "1"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.mp3": {
+     "size": 9238,
+     "mtime_copied": true,
+     "sha256": "C475B708E8B23B1AAD245112DD9F466ADD822AB6AA2E6DFC9FB4E1EB69A75669"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/wav-Wav24",
+  "op": "run",
+  "output_type": "Wav",
+  "inputs": [],
+  "settings": {
+   "AudioEncodingMode": "Wav24"
+  },
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone (2).wav",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone (2).wav": {
+     "size": 132402,
+     "mtime_copied": true,
+     "sha256": "C4E5005ED0880433C779F7131C57BC7CC920B21CD57A64D2D76C547F1C144B6F"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Mp4",
+  "op": "run",
+  "output_type": "Mp4",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip (2).mp4",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip (2).mp4": {
+     "size": 13412,
+     "mtime_copied": true,
+     "sha256": "F5F0FACC926FF1E4536D18A808AB5C620C1D9BA0719B3DDE0A9CCD05D52F659C"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Webm",
+  "op": "run",
+  "output_type": "Webm",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.webm",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    },
+    "clip.webm": {
+     "size": 10259,
+     "mtime_copied": true,
+     "sha256": "5B42D77E1073E3C4185558B3364CD0456530B50581060EC95D6734FC7B1A049D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Mkv",
+  "op": "run",
+  "output_type": "Mkv",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.mkv",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.mkv": {
+     "size": 12988,
+     "mtime_copied": true,
+     "sha256": "947596AFB005FEDCD8486C38FB7201C5DE27F24393FFC82F4C5D31B298E658AF"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Avi",
+  "op": "run",
+  "output_type": "Avi",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.avi",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.avi": {
+     "size": 18538,
+     "mtime_copied": true,
+     "sha256": "F57F06F4E100FDE899370ED79A5EF1F19CEAF4069604A257A559BF90B055EAB0"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Ogv",
+  "op": "run",
+  "output_type": "Ogv",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.ogv",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    },
+    "clip.ogv": {
+     "size": 12960,
+     "mtime_copied": true,
+     "sha256": "44C7DEF54119D73A91A2202CF43CA8BF6C9F1A9D4ADCC8F5184C8AD6DDC57F1B"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.gif": {
+     "size": 11777,
+     "mtime_copied": true,
+     "sha256": "48BA9792CE7C6F0BAB365BFCA3D560CE77BCCC0345D0B4BF4132228CE825190B"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Mp3",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip.mp3": {
+     "size": 5663,
+     "mtime_copied": true,
+     "sha256": "7E8A467C47A1025E3BEBD6F9A1981CA3B6CCC8C201C79B9CB2A6C7994A472BC0"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/mp4-Mp4-rot-scale",
+  "op": "run",
+  "output_type": "Mp4",
+  "inputs": [],
+  "settings": {
+   "VideoRotation": "90",
+   "VideoScale": "0.5"
+  },
+  "files": {
+   "clip.mp4": "clip.mp4"
+  },
+  "run_inputs": [
+   "clip.mp4"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\clip (2).mp4",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "clip (2).mp4": {
+     "size": 12392,
+     "mtime_copied": true,
+     "sha256": "EA15DBE23188F0DAB6A538B68EE5FF3F59B6B01CB1CA8E9DA641449E038DD8B2"
+    },
+    "clip.mp4": {
+     "size": 13448,
+     "mtime_copied": true,
+     "sha256": "6B4BE49424F2DC62DCC576C0B7B2193DBB2D661DB79FB3565296818997EDF2BF"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 13938,
+     "mtime_copied": true,
+     "sha256": "39E9810B9AFADAE762FC494C97E259701D4DE0748ABF477518A9ED7686740C68"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha (2).png": {
+     "size": 860,
+     "mtime_copied": true,
+     "sha256": "CD60CCFE96BCE00C929D045435B6D43D657FC003974DBE4DAD3B098A9AA4128C"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).jpg": {
+     "size": 13258,
+     "mtime_copied": true,
+     "sha256": "F26E312FE9346A236A4124DB5CE2D99FE9A063DC9C9225976BA25BF90F27F626"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.jpg": {
+     "size": 2492,
+     "mtime_copied": true,
+     "sha256": "4F970A741CAD288075FC37B8D0ABA84C7C5407B4DBF609BFA050774007582912"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Webp",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.webp": {
+     "size": 2540,
+     "mtime_copied": true,
+     "sha256": "4B21955E2B140EE0960A8BB7C518AC97F3B72E6E1FD68B9EAAC88238B5B00A7D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Webp",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    },
+    "alpha.webp": {
+     "size": 788,
+     "mtime_copied": true,
+     "sha256": "1749066AAFACBC95EAB43430EB90B3720F73042C27163D5DEE5A9BF0F6DF16D8"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Avif",
+  "op": "run",
+  "output_type": "Avif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.avif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.avif": {
+     "size": 1611,
+     "mtime_copied": true,
+     "sha256": "6B432C7C7FA445362ECD1EA78CD32CC5B280431FD591AF71EBEEB50F4C253ED2"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Avif",
+  "op": "run",
+  "output_type": "Avif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.avif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.avif": {
+     "size": 971,
+     "mtime_copied": true,
+     "sha256": "CC67BDC8B62876C453E590F244F70DBBB92784447D43D20EA5CFE40C1541B553"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.ico": {
+     "size": 30929,
+     "mtime_copied": true,
+     "sha256": "C6FF5A5506519A3B4EE457B82FC7529B2E0A3F12C7A1E17859586DC53117432D"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.ico": {
+     "size": 4219,
+     "mtime_copied": true,
+     "sha256": "9CD174BEB96E554ABFFECC233A31576424C7AEBE9E2D220EE8850A86B72F9BEE"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.gif": {
+     "size": 13960,
+     "mtime_copied": true,
+     "sha256": "1E106D8803FA6BE32576FF8A40C8C1525B1419AF67E273CA1AD0A5C8E8A9CBF6"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.gif": {
+     "size": 1142,
+     "mtime_copied": true,
+     "sha256": "7EE2EC2F41E8195F04AA91157BF2645E83370246F5AADE38BB28604F34E83569"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.pdf": {
+     "size": 15359,
+     "mtime_copied": true,
+     "sha256": "14EABC488737515282CBB18E5CA7FA18DF64212728FA9A3ED5533A68860DBAA0"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha.pdf",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha.pdf": {
+     "size": 3075,
+     "mtime_copied": true,
+     "sha256": "240B9801FEBB1839614D444F5502C2BD97111122DB835A1F7A578B286368366F"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Jpg-small",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {
+   "ImageQuality": "50",
+   "ImageScale": "0.5"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).jpg": {
+     "size": 3344,
+     "mtime_copied": true,
+     "sha256": "0CACAF9BA9A492E8DEEB323CE40B3C89A29D952A7925D6BB8EFCB6DC03DDEB6C"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Png-pow2",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageClampSizePowerOf2": "True"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 4071,
+     "mtime_copied": true,
+     "sha256": "C580FA02763B94E9C13CA09E1F084D86EB5DFBEA5F0BEECB0B586030258FBA2D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/jpg-Png-max",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageMaximumSize": "100"
+  },
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 2851,
+     "mtime_copied": true,
+     "sha256": "CEFAD55BEA3E8DDE581119EF7CD8DAFFD51093E31537A5D861967C0AF80A7C29"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/alpha-Png-rot90",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageRotation": "90"
+  },
+  "files": {
+   "alpha.png": "alpha.png"
+  },
+  "run_inputs": [
+   "alpha.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\alpha (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "alpha (2).png": {
+     "size": 836,
+     "mtime_copied": true,
+     "sha256": "29BEB54242069BEEB96078F41330C37892C992B3374D7B99B05DBE7C2BE6A7E6"
+    },
+    "alpha.png": {
+     "size": 747,
+     "mtime_copied": true,
+     "sha256": "F75EB965389AE09A9D657E52DC1609C0DC67071D4295382FAC0A1C546EE26DD9"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/gif-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    },
+    "anim.png": {
+     "size": 310,
+     "mtime_copied": true,
+     "sha256": "C6D30F64A5AAA9711D35A6FF407FE5B650D4F0E423F277B8860C839BD3416110"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/gif-Mp4",
+  "op": "run",
+  "output_type": "Mp4",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.mp4",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    },
+    "anim.mp4": {
+     "size": 1667,
+     "mtime_copied": true,
+     "sha256": "14015B8CC6C36D5C1468DD17D5395039334B2930CEBAA5F375F53C37A0293E0C"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/gif-Gif",
+  "op": "run",
+  "output_type": "Gif",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Gif",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim (2).gif",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim (2).gif": {
+     "size": 1200,
+     "mtime_copied": true,
+     "sha256": "4E4383DA5B5D828A2FD054C99A62541E9496CD2F037BDA40A9E7178AD6B8266E"
+    },
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/gif-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    },
+    "anim.jpg": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "0BEBA8B597B4127F1BF0E73700491F4FDD37A7997727BC5DFE0FCCBEC9212203"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/gif-Webp",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "anim.gif": "anim.gif"
+  },
+  "run_inputs": [
+   "anim.gif"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\anim.webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "anim.gif": {
+     "size": 303,
+     "mtime_copied": true,
+     "sha256": "5A7AC9D86276E64BA6B05B9DF36D331B79FFFCAC9092DCE66672179C317899CE"
+    },
+    "anim.webp": {
+     "size": 82,
+     "mtime_copied": true,
+     "sha256": "7C9ED74256F62C559B8ECFE5658C8ED2D3794CB165241CA6ED4FD980FA6F545E"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Png",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages (2).png": {
+     "size": 8817,
+     "mtime_copied": true,
+     "sha256": "98FB63CB718879843605A2A09155C972D11B7A008DA6A3921F019D6586D79CD1"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    },
+    "pages.png": {
+     "size": 1244,
+     "mtime_copied": true,
+     "sha256": "FDB31C400603033DFDD6DA38746A53EFFE99013885E920546E08827D8DF5ED57"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages (2).jpg": {
+     "size": 8814,
+     "mtime_copied": true,
+     "sha256": "23871700CA394EF7C4E6F07207C68278FE06B6898A573CC497491881482FB917"
+    },
+    "pages.jpg": {
+     "size": 1792,
+     "mtime_copied": true,
+     "sha256": "04077CCEA41406416E318E0DEDDA4298605A985D1D85B91CAED76DFCD42DFC33"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Webp",
+  "op": "run",
+  "output_type": "Webp",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages (2).webp",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages (2).webp": {
+     "size": 1494,
+     "mtime_copied": true,
+     "sha256": "23FD9CD3BFFBCADAE42A8C77F3A5F10502BD41343B326487ADBC024B5E040DFA"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    },
+    "pages.webp": {
+     "size": 410,
+     "mtime_copied": true,
+     "sha256": "734B19AA4DF4392EBC1A1073C00199C66B49E1F1A22E0F281F2DE30AC9AEF5F4"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Pdf",
+  "op": "run",
+  "output_type": "Pdf",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "Postscript delegate failed `[ghostscript library 10.02] -q -dQUIET -dSAFER -dBATCH -dNOPAUSE -dNOPROMPT -dMaxBitmap=500000000 -dAlignToPixels=0 -dGridFitTT=2 \"-sDEVICE=pngalpha\" -dTextAlphaBits=4 -dGraphicsAlphaBits=4 \"-r0x0\" -dPrinted=false  \"-sOutputFile=C:/users/root/Temp/magick-Lhu5knbloCp-tR1cOLU1VJwPacM4um_h%d\" \"-fC:/users/root/Temp/magick-f6WH_XkD3D7RMM5K7q-_wq6PXHGjWgJ0\" \"-fC:/users/root/Temp/magick-4krjAD-sS37Qfj7icE1FOjbmTAhJnTQx\"': Unrecoverable error: rangecheck in .putdeviceprops\n @ error/ghostscript-private.h/InvokeGhostscriptDelegate/185",
+     "output": "%ROOT%\\pages (2).pdf",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages.ico",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages.ico": {
+     "size": 135342,
+     "mtime_copied": true,
+     "sha256": "BCED08B47D6C462D97B7941FA4B20E60D5345E65CD5C65A1E88EDE9A0A12DDB5"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/pdf-Png-half",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {
+   "ImageScale": "0.5"
+  },
+  "files": {
+   "pages.pdf": "pages.pdf"
+  },
+  "run_inputs": [
+   "pages.pdf"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\pages (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "pages (2).png": {
+     "size": 6408,
+     "mtime_copied": true,
+     "sha256": "EBD36B8129D67D4D5ABA0BD4C2D7B619115082F2C281A6B7E7A0320ED8E3E02A"
+    },
+    "pages.pdf": {
+     "size": 8770,
+     "mtime_copied": true,
+     "sha256": "ED1DD951ADADB454FC27A73387648B8130DAE03B672AFEBC4884FFCF55BDE7FD"
+    },
+    "pages.png": {
+     "size": 845,
+     "mtime_copied": true,
+     "sha256": "86F098A2A655AC8D8E9F3CEC7BE5BE1D9CDC23DEF4AF98A0093558CD4D093472"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/broken-Jpg",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "broken.png": "broken.png"
+  },
+  "run_inputs": [
+   "broken.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "improper image header `C:\\users\\root\\Temp\\oracle\\run\\broken.png' @ error/png.c/ReadPNGImage/3953",
+     "output": "%ROOT%\\broken.jpg",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "broken.png": {
+     "size": 12,
+     "mtime_copied": true,
+     "sha256": "5464533C9647B67EB320C40CCC5959537C09102AE75388F6A7675B433E745C9D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/broken-Mp3",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "broken.wav": "broken.png"
+  },
+  "run_inputs": [
+   "broken.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "[in#0 @ 00007fffff569580] Error opening input: Invalid data found when processing input",
+     "output": "%ROOT%\\broken.mp3",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "broken.wav": {
+     "size": 12,
+     "mtime_copied": true,
+     "sha256": "5464533C9647B67EB320C40CCC5959537C09102AE75388F6A7675B433E745C9D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/broken-Ico",
+  "op": "run",
+  "output_type": "Ico",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "broken.png": "broken.png"
+  },
+  "run_inputs": [
+   "broken.png"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_Ico",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "improper image header `C:\\users\\root\\Temp\\oracle\\run\\broken.png' @ error/png.c/ReadPNGImage/3953",
+     "output": "%ROOT%\\broken.ico",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "broken.png": {
+     "size": 12,
+     "mtime_copied": true,
+     "sha256": "5464533C9647B67EB320C40CCC5959537C09102AE75388F6A7675B433E745C9D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/incompatible",
+  "op": "run",
+  "output_type": "Mp4",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Failed",
+     "state": "Failed",
+     "error": "The input file type is not compatible with the selected output file type.",
+     "output": "",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/collision-existing",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg",
+   "photo.png": null
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).png": {
+     "size": 13938,
+     "mtime_copied": true,
+     "sha256": "29B2DF8C51430B97B92945F658E3FAFFDB178C059E37848ACF1070DB3F787BEA"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.png": {
+     "size": 8,
+     "mtime_copied": true,
+     "sha256": "AFAFB16AC47B9B3DA9825787CE354896FCE376AE6CB1B5A157FA682A122011A1"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/collision-two-inputs",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "a.wav": "tone.wav",
+   "a.flac": "tone.wav"
+  },
+  "run_inputs": [
+   "a.wav",
+   "a.flac"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\a.mp3",
+     "progress": 1
+    },
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "File 'C:\\users\\root\\Temp\\oracle\\run\\a.mp3' already exists. Exiting.",
+     "output": "%ROOT%\\a.mp3",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "a.flac": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    },
+    "a.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/collision-two-images",
+  "op": "run",
+  "output_type": "Png",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "a.jpg": "photo.jpg",
+   "a.bmp": "photo.jpg"
+  },
+  "run_inputs": [
+   "a.jpg",
+   "a.bmp"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\a.png",
+     "progress": 1
+    },
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\a.png",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "a.bmp": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "a.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "a.png": {
+     "size": 13938,
+     "mtime_copied": true,
+     "sha256": "E253DC756E5898BB9A9460DB6643E3626F437ECD333DF497DFFB4E8AC4ED090B"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/same-path-none",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo (2).jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo (2).jpg": {
+     "size": 13258,
+     "mtime_copied": true,
+     "sha256": "F26E312FE9346A236A4124DB5CE2D99FE9A063DC9C9225976BA25BF90F27F626"
+    },
+    "photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/same-path-delete",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "photo.jpg": {
+     "size": 13258,
+     "mtime_copied": true,
+     "sha256": "F26E312FE9346A236A4124DB5CE2D99FE9A063DC9C9225976BA25BF90F27F626"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/same-path-archive",
+  "op": "run",
+  "output_type": "Jpg",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "photo.jpg": "photo.jpg"
+  },
+  "run_inputs": [
+   "photo.jpg"
+  ],
+  "post_action": "MoveInArchiveFolder",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_ImageMagick",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\photo.jpg",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Conversion Archives\\photo.jpg": {
+     "size": 12979,
+     "mtime_copied": true,
+     "sha256": "32D2FC321B7C876E6A559B513D5659DD4158C2178E1B2A5E4148CB36EC248F8F"
+    },
+    "photo.jpg": {
+     "size": 13258,
+     "mtime_copied": true,
+     "sha256": "F26E312FE9346A236A4124DB5CE2D99FE9A063DC9C9225976BA25BF90F27F626"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/archive",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "post_action": "MoveInArchiveFolder",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Conversion Archives\\tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    },
+    "tone.mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/delete",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "tone.mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/delete-failed",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "broken.wav": "broken.png"
+  },
+  "run_inputs": [
+   "broken.wav"
+  ],
+  "post_action": "Delete",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Failed",
+     "error": "[in#0 @ 00007fffff569580] Error opening input: Invalid data found when processing input",
+     "output": "%ROOT%\\broken.mp3",
+     "progress": 0
+    }
+   ],
+   "files": {
+    "broken.wav": {
+     "size": 12,
+     "mtime_copied": true,
+     "sha256": "5464533C9647B67EB320C40CCC5959537C09102AE75388F6A7675B433E745C9D"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/subfolder",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "template": "(p)new/sub\\(f)",
+  "expected": {
+   "exception": "NullReferenceException",
+   "message": "Object reference not set to an instance of an object."
+  }
+ },
+ {
+  "id": "run/subfolder-backslash",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "tone.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "tone.wav"
+  ],
+  "template": "(p)new\\sub\\(f)",
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\new\\sub\\tone.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "new\\sub\\tone.mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    },
+    "tone.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/unicode",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "Blåbær 🎵 (1).wav": "tone.wav"
+  },
+  "run_inputs": [
+   "Blåbær 🎵 (1).wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\Blåbær 🎵 (1).mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "Blåbær 🎵 (1).mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    },
+    "Blåbær 🎵 (1).wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/long-path",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.wav": "tone.wav"
+  },
+  "run_inputs": [
+   "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.wav"
+  ],
+  "expected": {
+   "jobs": [
+    {
+     "job": "ConversionJob_FFMPEG",
+     "prepared": "Ready",
+     "state": "Done",
+     "error": "",
+     "output": "%ROOT%\\dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.mp3",
+     "progress": 1
+    }
+   ],
+   "files": {
+    "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.mp3": {
+     "size": 4416,
+     "mtime_copied": true,
+     "sha256": "F2A85A1FCC0241939C1C0280F2691871F5172AEBD5CB56218D468B81911FCFBC"
+    },
+    "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\\eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\\ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.wav": {
+     "size": 88278,
+     "mtime_copied": true,
+     "sha256": "2C80E6BE546DD4D882F8A423F2F990053106DDF69ED305F223E1C8A4C18FC7FC"
+    }
+   }
+  }
+ },
+ {
+  "id": "run/no-extension-input",
+  "op": "run",
+  "output_type": "Mp3",
+  "inputs": [],
+  "settings": {},
+  "files": {
+   "noext": "tone.wav"
+  },
+  "run_inputs": [
+   "noext"
+  ],
+  "expected": {
+   "exception": "ArgumentOutOfRangeException",
+   "message": "startIndex cannot be larger than length of string. (Parameter 'startIndex')"
+  }
+ }
+]

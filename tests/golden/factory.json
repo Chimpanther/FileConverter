@@ -1,0 +1,2382 @@
+[
+ {
+  "id": "factory/Aac-cda",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Aac-docx",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Aac-DOC",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Aac-odt",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Aac-xlsx",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Aac-ods",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Aac-xls",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Aac-pptx",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Aac-odp",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Aac-ppt",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Aac-png",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Aac-mp4",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Aac-pdf",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Aac-gif",
+  "op": "factory",
+  "output_type": "Aac",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Avi-cda",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Avi-docx",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avi-DOC",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avi-odt",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avi-xlsx",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avi-ods",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avi-xls",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avi-pptx",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avi-odp",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avi-ppt",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avi-png",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Avi-mp4",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Avi-pdf",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Avi-gif",
+  "op": "factory",
+  "output_type": "Avi",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Avif-cda",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Avif-docx",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avif-DOC",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avif-odt",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Avif-xlsx",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avif-ods",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avif-xls",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Avif-pptx",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avif-odp",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avif-ppt",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Avif-png",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Avif-mp4",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Avif-pdf",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Avif-gif",
+  "op": "factory",
+  "output_type": "Avif",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Flac-cda",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Flac-docx",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Flac-DOC",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Flac-odt",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Flac-xlsx",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Flac-ods",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Flac-xls",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Flac-pptx",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Flac-odp",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Flac-ppt",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Flac-png",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Flac-mp4",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Flac-pdf",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Flac-gif",
+  "op": "factory",
+  "output_type": "Flac",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Gif-cda",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Gif-docx",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Gif-DOC",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Gif-odt",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Gif-xlsx",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Gif-ods",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Gif-xls",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Gif-pptx",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Gif-odp",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Gif-ppt",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Gif-png",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_Gif"
+  }
+ },
+ {
+  "id": "factory/Gif-mp4",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_Gif"
+  }
+ },
+ {
+  "id": "factory/Gif-pdf",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_Gif"
+  }
+ },
+ {
+  "id": "factory/Gif-gif",
+  "op": "factory",
+  "output_type": "Gif",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_Gif"
+  }
+ },
+ {
+  "id": "factory/Ico-cda",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Ico-docx",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ico-DOC",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ico-odt",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ico-xlsx",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ico-ods",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ico-xls",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ico-pptx",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ico-odp",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ico-ppt",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ico-png",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_Ico"
+  }
+ },
+ {
+  "id": "factory/Ico-mp4",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_Ico"
+  }
+ },
+ {
+  "id": "factory/Ico-pdf",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_Ico"
+  }
+ },
+ {
+  "id": "factory/Ico-gif",
+  "op": "factory",
+  "output_type": "Ico",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_Ico"
+  }
+ },
+ {
+  "id": "factory/Jpg-cda",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Jpg-docx",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Jpg-DOC",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Jpg-odt",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Jpg-xlsx",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Jpg-ods",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Jpg-xls",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Jpg-pptx",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Jpg-odp",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Jpg-ppt",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Jpg-png",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Jpg-mp4",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Jpg-pdf",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Jpg-gif",
+  "op": "factory",
+  "output_type": "Jpg",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Mkv-cda",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Mkv-docx",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mkv-DOC",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mkv-odt",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mkv-xlsx",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mkv-ods",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mkv-xls",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mkv-pptx",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mkv-odp",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mkv-ppt",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mkv-png",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mkv-mp4",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mkv-pdf",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mkv-gif",
+  "op": "factory",
+  "output_type": "Mkv",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp3-cda",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Mp3-docx",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp3-DOC",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp3-odt",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp3-xlsx",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp3-ods",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp3-xls",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp3-pptx",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp3-odp",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp3-ppt",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp3-png",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp3-mp4",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp3-pdf",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp3-gif",
+  "op": "factory",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp4-cda",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Mp4-docx",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp4-DOC",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp4-odt",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Mp4-xlsx",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp4-ods",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp4-xls",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Mp4-pptx",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp4-odp",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp4-ppt",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Mp4-png",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp4-mp4",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp4-pdf",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Mp4-gif",
+  "op": "factory",
+  "output_type": "Mp4",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogg-cda",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Ogg-docx",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogg-DOC",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogg-odt",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogg-xlsx",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogg-ods",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogg-xls",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogg-pptx",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogg-odp",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogg-ppt",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogg-png",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogg-mp4",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogg-pdf",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogg-gif",
+  "op": "factory",
+  "output_type": "Ogg",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogv-cda",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Ogv-docx",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogv-DOC",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogv-odt",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Ogv-xlsx",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogv-ods",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogv-xls",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Ogv-pptx",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogv-odp",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogv-ppt",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Ogv-png",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogv-mp4",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogv-pdf",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Ogv-gif",
+  "op": "factory",
+  "output_type": "Ogv",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Pdf-cda",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Pdf-docx",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Pdf-DOC",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Pdf-odt",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Pdf-xlsx",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Pdf-ods",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Pdf-xls",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Pdf-pptx",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Pdf-odp",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Pdf-ppt",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Pdf-png",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Pdf-mp4",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Pdf-pdf",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Pdf-gif",
+  "op": "factory",
+  "output_type": "Pdf",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Png-cda",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Png-docx",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Png-DOC",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Png-odt",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Png-xlsx",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Png-ods",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Png-xls",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Png-pptx",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Png-odp",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Png-ppt",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Png-png",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Png-mp4",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Png-pdf",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Png-gif",
+  "op": "factory",
+  "output_type": "Png",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Wav-cda",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Wav-docx",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Wav-DOC",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Wav-odt",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Wav-xlsx",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Wav-ods",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Wav-xls",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Wav-pptx",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Wav-odp",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Wav-ppt",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Wav-png",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Wav-mp4",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Wav-pdf",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Wav-gif",
+  "op": "factory",
+  "output_type": "Wav",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Webm-cda",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Webm-docx",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webm-DOC",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webm-odt",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webm-xlsx",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webm-ods",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webm-xls",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webm-pptx",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webm-odp",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webm-ppt",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webm-png",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Webm-mp4",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Webm-pdf",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Webm-gif",
+  "op": "factory",
+  "output_type": "Webm",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_FFMPEG"
+  }
+ },
+ {
+  "id": "factory/Webp-cda",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.cda",
+  "expected": {
+   "job": "ConversionJob_ExtractCDA"
+  }
+ },
+ {
+  "id": "factory/Webp-docx",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.docx",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webp-DOC",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.DOC",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webp-odt",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.odt",
+  "expected": {
+   "job": "ConversionJob_Word"
+  }
+ },
+ {
+  "id": "factory/Webp-xlsx",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.xlsx",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webp-ods",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.ods",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webp-xls",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.xls",
+  "expected": {
+   "job": "ConversionJob_Excel"
+  }
+ },
+ {
+  "id": "factory/Webp-pptx",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.pptx",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webp-odp",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.odp",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webp-ppt",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.ppt",
+  "expected": {
+   "job": "ConversionJob_PowerPoint"
+  }
+ },
+ {
+  "id": "factory/Webp-png",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.png",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Webp-mp4",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.mp4",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Webp-pdf",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.pdf",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ },
+ {
+  "id": "factory/Webp-gif",
+  "op": "factory",
+  "output_type": "Webp",
+  "inputs": [],
+  "input": "C:\\in\\file.gif",
+  "expected": {
+   "job": "ConversionJob_ImageMagick"
+  }
+ }
+]

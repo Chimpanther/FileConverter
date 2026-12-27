@@ -1,0 +1,324 @@
+[
+ {
+  "id": "parse/normal",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "ffmpeg version 6.0 Copyright (c) 2000-2023 the FFmpeg developers",
+   "  Duration: 00:01:40.00, start: 0.000000, bitrate: 1411 kb/s",
+   "frame=  100 fps=0.0 q=28.0 size=     256kB time=00:00:25.00 bitrate=  83.9kbits/s speed=  50x",
+   "size=    1024kB time=00:00:50.50 bitrate= 166.1kbits/s speed=  50x",
+   "size=N/A time=00:01:15.00 bitrate=N/A speed=  50x",
+   "size=    1024KiB time=00:01:20.00 bitrate= 166.1kbits/s speed=  50x",
+   "Lsize=    2048kB time=00:01:40.00 bitrate= 166.1kbits/s"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0.25,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0.505,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0.505,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0.8,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 1,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/no-duration",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "size=    1024kB time=00:00:50.50 bitrate= 166.1kbits/s"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/duration-na",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "  Duration: N/A, bitrate: N/A",
+   "size=    1kB time=00:00:01.00 bitrate= 1.0kbits/s"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/error",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "[libx264 @ 0x1] Error setting profile"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "[libx264 @ 0x1] Error setting profile",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/error-filename",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\Error Exiting..mp3",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "Input #0, mp3, from 'C:\\oracle\\in\\Error Exiting..mp3':"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/transport",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "Error while decoding stream #0:1: Invalid data found when processing input"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/exiting",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "Exiting."
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "Exiting.",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/dims",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "[libx264 @ 0x1] Unsupported dimensions"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "[libx264 @ 0x1] Unsupported dimensions",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/nofile",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "C:\\nope.wav: No such file or directory"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "C:\\nope.wav: No such file or directory",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/exists",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "File 'x.mp3' already exists. Exiting."
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "File 'x.mp3' already exists. Exiting.",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/lowercase-error",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "error while doing things",
+   "Conversion failed!",
+   "Invalid argument"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    },
+    {
+     "progress": 0,
+     "state": "Ready",
+     "error": "",
+     "threw": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "parse/two-errors",
+  "op": "parse",
+  "output_type": "Mp3",
+  "inputs": [],
+  "input": "C:\\oracle\\in\\a.wav",
+  "output": "C:\\oracle\\out\\a.mp3",
+  "lines": [
+   "First Error",
+   "Second Error"
+  ],
+  "expected": {
+   "steps": [
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "First Error",
+     "threw": null
+    },
+    {
+     "progress": 0,
+     "state": "Failed",
+     "error": "First Error",
+     "threw": null
+    }
+   ]
+  }
+ }
+]
