@@ -1,9 +1,6 @@
-//! Starting programs and opening documents.
+//! Opening documents, URLs and installers.
 
 use std::io;
-use std::os::windows::process::CommandExt;
-use std::path::Path;
-use std::process::{Child, Command};
 
 use windows::Win32::UI::Shell::{
     SEE_MASK_FLAG_DDEWAIT, SEE_MASK_FLAG_NO_UI, SHELLEXECUTEINFOW, ShellExecuteExW,
@@ -42,45 +39,15 @@ fn execute(target: &HSTRING) -> io::Result<()> {
     Ok(())
 }
 
-/// Starts `program` with `arguments` appended to its command line verbatim, as
-/// `ProcessStartInfo.Arguments` without the shell. The child is not tied to the
-/// lifetime of this process; drop the handle to forget it.
-pub fn spawn_with_command_line(program: &Path, arguments: &str) -> io::Result<Child> {
-    Command::new(program).raw_arg(arguments).spawn()
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
     use crate::test_dir::TestDir;
 
     #[test]
-    fn arguments_reach_the_child_unchanged() {
-        let dir = TestDir::new("spawn");
-        let output = dir.join("out.txt");
-        // `cmd` echoes its raw command line, quotes and double spaces included.
-        let arguments = format!(
-            "/d /c echo --conversion-preset  \"A/B c\">\"{}\"",
-            output.display()
-        );
-        let status = spawn_with_command_line(Path::new("cmd.exe"), &arguments)
-            .expect("spawn")
-            .wait()
-            .expect("wait");
-        assert!(status.success());
-        let written = std::fs::read_to_string(&output).expect("output");
-        assert_eq!(written.trim_end(), "--conversion-preset  \"A/B c\"");
-    }
-
-    #[test]
     fn opening_a_missing_file_fails_without_a_dialog() {
         let dir = TestDir::new("open");
         let missing = dir.join("nothing.here");
         assert!(shell_open(&missing.to_string_lossy()).is_err());
-    }
-
-    #[test]
-    fn starting_a_missing_program_fails() {
-        assert!(spawn_with_command_line(Path::new(r"C:\no\such\program.exe"), "").is_err());
     }
 }

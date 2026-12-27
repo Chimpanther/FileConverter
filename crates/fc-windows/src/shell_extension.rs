@@ -28,6 +28,12 @@ pub enum RegistrationError {
     NotElevated,
     #[error("the shell extension {} does not exist", .0.display())]
     MissingExtension(PathBuf),
+    #[error("cannot make {} a full path", .path.display())]
+    UnusablePath {
+        path: PathBuf,
+        #[source]
+        source: std::io::Error,
+    },
     #[error("cannot update the registry: {0}")]
     Registry(#[from] windows::core::Error),
 }
@@ -78,7 +84,14 @@ pub fn unregister_shell_extension(dll: &Path) -> Result<(), RegistrationError> {
     Ok(())
 }
 
-fn register_in(classes: &Key, dll: &Path) -> windows::core::Result<()> {
+fn register_in(classes: &Key, dll: &Path) -> Result<(), RegistrationError> {
+    // `RegAsm /codebase` recorded a full path. Explorer would look a relative
+    // one up in its own search path.
+    let dll = std::path::absolute(dll).map_err(|source| RegistrationError::UnusablePath {
+        path: dll.to_owned(),
+        source,
+    })?;
+
     let class = classes.create(format!(r"CLSID\{SHELL_EXTENSION_CLSID}"))?;
     class.set_string("", CLASS_NAME)?;
 
@@ -102,7 +115,8 @@ fn register_in(classes: &Key, dll: &Path) -> windows::core::Result<()> {
 
     classes
         .create(HANDLER_KEY)?
-        .set_string("", SHELL_EXTENSION_CLSID.to_ascii_lowercase())
+        .set_string("", SHELL_EXTENSION_CLSID.to_ascii_lowercase())?;
+    Ok(())
 }
 
 fn unregister_in(classes: &Key) -> windows::core::Result<()> {
@@ -213,6 +227,16 @@ mod tests {
         seed_managed_registration(&classes);
         unregister_in(&classes).expect("unregister");
         assert_absent(&classes);
+    }
+
+    #[test]
+    fn a_relative_path_is_stored_as_a_full_path() {
+        let classes = TestKey::new("classes-relative");
+        register_in(&classes, Path::new("FileConverterExtension.dll")).expect("register");
+        let full = std::env::current_dir()
+            .expect("current directory")
+            .join("FileConverterExtension.dll");
+        assert_native(&classes, &full.to_string_lossy());
     }
 
     #[test]

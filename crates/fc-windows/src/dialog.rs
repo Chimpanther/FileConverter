@@ -2,8 +2,8 @@
 
 use windows::Win32::UI::Input::KeyboardAndMouse::GetActiveWindow;
 use windows::Win32::UI::WindowsAndMessaging::{
-    IDYES, MB_ICONERROR, MB_ICONEXCLAMATION, MB_ICONINFORMATION, MB_OK, MB_YESNO,
-    MESSAGEBOX_RESULT, MESSAGEBOX_STYLE, MessageBoxW,
+    IDYES, MB_ICONERROR, MB_ICONEXCLAMATION, MB_OK, MB_YESNO, MESSAGEBOX_RESULT, MESSAGEBOX_STYLE,
+    MessageBoxW,
 };
 use windows::core::HSTRING;
 
@@ -18,20 +18,9 @@ fn message_box(title: &str, text: &str, style: MESSAGEBOX_STYLE) -> MESSAGEBOX_R
     unsafe { MessageBoxW((!owner.is_invalid()).then_some(owner), &text, &title, style) }
 }
 
-/// An information box with an OK button.
-pub fn show_info(title: &str, text: &str) {
-    message_box(title, text, MB_OK | MB_ICONINFORMATION);
-}
-
 /// An error box with an OK button.
 pub fn show_error(title: &str, text: &str) {
     message_box(title, text, MB_OK | MB_ICONERROR);
-}
-
-/// A box with no title and no icon, as `System.Windows.Forms.MessageBox.Show(text)`
-/// in the Explorer extension.
-pub fn show_plain(text: &str) {
-    message_box("", text, MB_OK);
 }
 
 /// A warning box with Yes and No buttons, Yes being the default. Returns true

@@ -1,8 +1,9 @@
 //! Everything FileConverter asks of Windows.
 //!
 //! [`WindowsPlatform`] implements [`fc_engine::platform::Platform`] for the
-//! conversion engines. The free functions serve the application and the shell
-//! extension.
+//! conversion engines. The free functions serve the application. The shell
+//! extension does not use this crate: it is loaded into Explorer and reads the
+//! registry and shows its messages itself (`fc-shell`, `com/host.rs`).
 //!
 //! Together with the COM module of `fc-shell`, this is the only crate that may
 //! use `unsafe`. Modules opt in one by one below; the public API is safe.
@@ -47,15 +48,13 @@ mod test_key;
 #[allow(unsafe_code)]
 mod wide;
 
-pub use admin::is_administrator;
 pub use clipboard::set_clipboard_files;
 pub use console::attach_parent_console;
-pub use dialog::{ask_yes_no, show_error, show_info, show_plain};
+pub use dialog::{ask_yes_no, show_error};
 pub use folders::user_data_dir;
 pub use locale::ui_culture_name;
 pub use platform::WindowsPlatform;
-pub use registry::{SettingsKeyMissing, app_path, display_preset_icons};
-pub use shell::{shell_open, spawn_with_command_line};
+pub use shell::shell_open;
 pub use shell_extension::{
     RegistrationError, SHELL_EXTENSION_CLSID, register_shell_extension, unregister_shell_extension,
 };
