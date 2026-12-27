@@ -2,7 +2,9 @@
 
 ## State
 
-Branch `dev/nifty-feynman-s1mygh`, local commits only. Nothing pushed.
+Branch `rust-it` (renamed from `dev/nifty-feynman-s1mygh`), pushed to
+`origin` with the owner's approval of 2026-12-27. No pull request: opening one,
+merging or releasing needs separate approval.
 
 ## Resume
 
