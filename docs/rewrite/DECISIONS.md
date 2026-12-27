@@ -15,6 +15,7 @@ Dates are 2026-12.
 | D7 | Version 3.0.0, same MSI `UpgradeCode` | Windows Installer only upgrades when the version is higher than 2.2.0 |
 | D8 | Keep the shell extension CLSID, and the executable and DLL names | In-place upgrade, existing shortcuts and scripts keep working |
 | D9 | Settings stay in the same XML files and format | Users can roll back to 2.2.0 |
+| D10 | Windows 10 or later only; the installer refuses older versions. 2.2.0 runs wherever .NET Framework 4.8 does, Windows 7 SP1 and 8.1 included, so this drops support (see O4) | Rust's `x86_64-pc-windows` targets require Windows 10 |
 
 ## How defects in the original are treated
 
@@ -37,6 +38,8 @@ behaviour change.
 | K7 | PDF to PDF passes density 0 and fails | Feature does not work |
 | K8 | CD ripping omits the last sector of each track | 13 ms missing per track |
 | K9 | Upper-case extensions skip the compatibility check | Different errors depending on case |
+| K10 | Once the settings window has been closed, a window opened again in the same process shows the old edits and its Save writes none of the new ones | Edits silently lost. Follows from `SettingsViewModel.CloseSettings` and `SettingsService.RevertSettings`; not confirmed on a running original |
+| K11 | ImageMagick expands `%` in output names and folders: `y%d.jpg` is written as `y0.jpg` | Overwrites a file of that name. The job reports its output missing and still applies the input action. The expansion was measured with Magick.NET 14.10.2 under Wine |
 
 ### Intended divergences
 
@@ -61,6 +64,8 @@ behaviour change.
 - O1: The update check reads `version.xml` from `Tichau/FileConverter`. For a
   fork, an upstream 3.x .NET release would be offered as an update to the Rust
   build. Keep the URL, change it, or disable the check by default?
-- O2: Apply fixes K1 to K9 after parity is accepted?
+- O2: Apply fixes K1 to K11 after parity is accepted?
 - O3: The downloaded installer is not signature-checked (original behaviour).
   Add verification?
+- O4: Is it acceptable that 3.0.0 no longer installs on Windows 7 and 8.1 (D10)?
+  An upgrade there is refused and 2.2.0 stays installed.
