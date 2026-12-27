@@ -41,3 +41,12 @@
   and a listener that may be dropped from its own handler.
 - The package was rebuilt and the installer test passed again. `HANDOVER.md`
   lists the release blockers.
+- A fact and completeness check of the documents led to a last round.
+  Cancellation, parallel jobs and colliding names were recorded from the
+  original (66 scenarios) and replayed on the port. One deterministic
+  difference was found and fixed: two image jobs writing one file at the same
+  time both succeeded (D13). The input type categories collapse again, and the
+  intended differences that only code comments described are now V14 to V22.
+  Independent reviews of the round led to further fixes, the last of them a job
+  that would have hung if a shared image conversion panicked. Verified under
+  Wine only.

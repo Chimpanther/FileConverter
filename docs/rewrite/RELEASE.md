@@ -215,6 +215,7 @@ change the registry, so use a disposable `WINEPREFIX`:
 
 ```sh
 FC_BACKENDS='Z:\path\to\backends' cargo test --target x86_64-pc-windows-gnu -p fc-engine --test windows -- --ignored
+FC_BACKENDS='Z:\path\to\backends' cargo test --target x86_64-pc-windows-gnu -p fc-engine --test scenarios -- --ignored
 xvfb-run -a cargo test --target x86_64-pc-windows-gnu -p fc-shell --test explorer -- --ignored
 cargo test --target x86_64-pc-windows-gnu -p fc-windows --lib machine_registration -- --ignored
 ```
@@ -298,6 +299,11 @@ Run on a clean Windows 10 and 11 virtual machine:
    and after choosing to install an update: `Registry.xml` is saved and no
    installer starts.
 10. The update check on a network that needs a PAC script or proxy detection.
+11. Convert two large images with the same name and different extensions (for
+    example `a.jpg` and `a.bmp`) to PNG at the same time, with at least two jobs
+    at once. Where their writing overlaps, one job fails and the other reports
+    success. The port's handling of this rests on Windows share modes, which
+    have only been run under Wine (`DECISIONS.md`, D13 and K2).
 
 ## Note on the directory name
 
