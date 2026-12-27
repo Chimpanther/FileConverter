@@ -2,10 +2,26 @@
 //! taskbar indicator and the countdown before the application exits
 //! (`ConversionJobControl.xaml`, `MainViewModel.cs` and their converters).
 
+use std::sync::mpsc::{Receiver, RecvTimeoutError};
 use std::time::{Duration, Instant};
 
 use fc_engine::{JobFailure, JobState, JobStatus};
 use fc_i18n::{Key, Strings};
+
+/// Hands `show` what arrives while `running`, then whatever is still queued.
+/// This is for the time after the event loop has ended, when nothing posted to
+/// it runs any more: a job's notice must still reach the user and the log.
+pub fn drain<T>(reports: &Receiver<T>, running: impl Fn() -> bool, mut show: impl FnMut(T)) {
+    const POLL: Duration = Duration::from_millis(50);
+    while running() {
+        match reports.recv_timeout(POLL) {
+            Ok(report) => show(report),
+            Err(RecvTimeoutError::Timeout) => {}
+            Err(RecvTimeoutError::Disconnected) => break,
+        }
+    }
+    reports.try_iter().for_each(show);
+}
 
 /// One row of the conversion window.
 #[derive(Debug, Clone, PartialEq)]
@@ -182,6 +198,24 @@ mod tests {
             started_at: None,
             holds_cd_drive: false,
         }
+    }
+
+    #[test]
+    fn drain_delivers_what_arrives_while_running_and_what_is_left() {
+        let (send, receive) = std::sync::mpsc::channel();
+        send.send(1).expect("open");
+        let worker = std::thread::spawn(move || {
+            std::thread::sleep(Duration::from_millis(120));
+            send.send(2).expect("open");
+            std::thread::sleep(Duration::from_millis(120));
+            send.send(3).expect("open");
+            // Kept open, as the job listeners keep theirs.
+            send
+        });
+        let mut seen = Vec::new();
+        drain(&receive, || !worker.is_finished(), |value| seen.push(value));
+        assert_eq!(seen, [1, 2, 3]);
+        drop(worker.join());
     }
 
     #[test]

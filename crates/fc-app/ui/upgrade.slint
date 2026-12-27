@@ -1,5 +1,7 @@
 import { Theme } from "theme.slint";
-import { MarkdownView, MarkdownBlock, ProgressBar } from "widgets.slint";
+import {
+    MarkdownView, MarkdownBlock, ProgressBar, ActivationScope, FocusFrame
+} from "widgets.slint";
 
 export struct UpgradeText {
     title: string,
@@ -42,6 +44,10 @@ component ActionButton inherits Rectangle {
             Text { text: root.description; font-size: 10.667px; wrap: word-wrap; }
         }
     }
+    focus := ActivationScope {
+        activated => { root.clicked(); }
+    }
+    if focus.has-focus: FocusFrame { border-radius: 3px; }
     touch := TouchArea {
         clicked => { root.clicked(); }
     }

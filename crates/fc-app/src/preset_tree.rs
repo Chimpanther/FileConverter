@@ -69,6 +69,27 @@ pub struct TreeRow {
     pub highlighted: bool,
 }
 
+/// The row Page Down or Page Up moves to from `current`: as many rows further as
+/// fit in a page of the given height, and at least one.
+pub fn page_target(heights: &[f32], current: usize, down: bool, page: f32) -> usize {
+    let mut rest = page;
+    let mut target = current;
+    loop {
+        let next = if down {
+            Some(target + 1).filter(|&next| next < heights.len())
+        } else {
+            target.checked_sub(1)
+        };
+        match next {
+            Some(next) if target == current || heights[next] <= rest => {
+                rest -= heights[next];
+                target = next;
+            }
+            _ => return target,
+        }
+    }
+}
+
 /// What validating an output template needs.
 #[derive(Debug, Clone)]
 pub struct SampleContext {
@@ -614,6 +635,17 @@ pub(crate) mod tests {
 
     fn full_names(presets: &[ConversionPreset]) -> Vec<String> {
         presets.iter().map(ConversionPreset::full_name).collect()
+    }
+
+    #[test]
+    fn paging_moves_by_what_fits_and_at_least_one_row() {
+        let heights = [34.0, 25.0, 25.0, 25.0, 34.0];
+        assert_eq!(page_target(&heights, 0, true, 60.0), 2);
+        assert_eq!(page_target(&heights, 4, false, 60.0), 2);
+        assert_eq!(page_target(&heights, 1, true, 1000.0), 4);
+        assert_eq!(page_target(&heights, 1, true, 0.0), 2);
+        assert_eq!(page_target(&heights, 4, true, 60.0), 4);
+        assert_eq!(page_target(&heights, 0, false, 60.0), 0);
     }
 
     #[test]

@@ -19,7 +19,7 @@ use crate::editor::{self, Field, FieldId, OUTPUT_CHOICES, Step};
 use crate::format::NumberStyle;
 use crate::input_types::{self, CheckState, Group};
 use crate::navigation::Page;
-use crate::preset_tree::{DropPosition, NodeId, PresetTree, SampleContext};
+use crate::preset_tree::{DropPosition, NodeId, PresetTree, SampleContext, page_target};
 use crate::session::{CONCURRENCY_RANGE, EXIT_DELAY_STEPS, SettingsSession};
 use crate::startup::{self, chain};
 
@@ -282,7 +282,7 @@ fn connect(window: &ui::SettingsWindow) {
             }
         });
     });
-    window.on_tree_key(|key| with_app(|app| tree_key(app, key)));
+    window.on_tree_key(|key, page| with_app(|app| tree_key(app, key, page)));
     window.on_menu(|entry| with_app(|app| menu(app, entry)));
 
     window.on_name_edited(|value| {
@@ -527,7 +527,7 @@ fn tree_released(app: &Rc<App>) {
     reveal_selection(app);
 }
 
-fn tree_key(app: &Rc<App>, key: i32) {
+fn tree_key(app: &Rc<App>, key: i32, page: f32) {
     if key == 4 {
         menu(app, 5);
         return;
@@ -542,6 +542,10 @@ fn tree_key(app: &Rc<App>, key: i32) {
             return;
         };
         let row = &rows[current];
+        let paged = |down| {
+            let heights: Vec<f32> = rows.iter().map(|row| height(row.is_folder)).collect();
+            page_target(&heights, current, down, page)
+        };
         match key {
             0 if current > 0 => session.select(Some(rows[current - 1].id)),
             1 if current + 1 < rows.len() => session.select(Some(rows[current + 1].id)),
@@ -561,6 +565,9 @@ fn tree_key(app: &Rc<App>, key: i32) {
                     session.select(Some(child));
                 }
             }
+            5 => session.select(rows.first().map(|row| row.id)),
+            6 => session.select(rows.last().map(|row| row.id)),
+            7 | 8 => session.select(Some(rows[paged(key == 8)].id)),
             _ => {}
         }
     });
@@ -889,6 +896,7 @@ fn refresh(app: &App) {
 
 fn refresh_tree(view: &View, session: &SettingsSession) {
     let mut top = 0.0;
+    let mut selected_bottom = 0.0;
     let rows = session.tree.rows();
     let data: Vec<_> = rows
         .iter()
@@ -905,11 +913,15 @@ fn refresh_tree(view: &View, session: &SettingsSession) {
                 selected: session.selected() == Some(row.id),
             };
             top += height;
+            if data.selected {
+                selected_bottom = top;
+            }
             data
         })
         .collect();
     widgets::update(&view.rows, data);
     view.window.set_rows_height(top);
+    view.window.set_selected_bottom(selected_bottom);
 }
 
 fn refresh_preset(app: &App, view: &View, session: &SettingsSession, samples: &SampleContext) {

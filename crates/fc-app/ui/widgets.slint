@@ -1,6 +1,28 @@
 import { LineEdit, ScrollView } from "std-widgets.slint";
 import { Theme } from "theme.slint";
 
+// Makes a clickable element reachable with Tab; Enter and Space activate it,
+// as they do a WPF button.
+export component ActivationScope inherits FocusScope {
+    callback activated;
+
+    x: 0;
+    width: 0;
+    key-pressed(event) => {
+        if (event.text == Key.Return || event.text == " ") {
+            root.activated();
+            return accept;
+        }
+        reject
+    }
+}
+
+// The frame around the element that has the keyboard focus.
+export component FocusFrame inherits Rectangle {
+    border-width: 1px;
+    border-color: Theme.main-dark;
+}
+
 // The default button of CustomStyles.xaml.
 export component PushButton inherits Rectangle {
     in property <string> text;
@@ -23,17 +45,9 @@ export component PushButton inherits Rectangle {
         horizontal-alignment: center;
         vertical-alignment: center;
     }
-    focus := FocusScope {
-        x: 0;
-        width: 0;
+    focus := ActivationScope {
         enabled: root.enabled;
-        key-pressed(event) => {
-            if (event.text == Key.Return || event.text == " ") {
-                root.clicked();
-                return accept;
-            }
-            reject
-        }
+        activated => { root.clicked(); }
     }
     touch := TouchArea {
         enabled: root.enabled;
@@ -65,6 +79,11 @@ export component TileButton inherits Rectangle {
         height: root.image-size;
         opacity: root.enabled ? 1.0 : 0.25;
     }
+    focus := ActivationScope {
+        enabled: root.enabled;
+        activated => { root.clicked(); }
+    }
+    if focus.has-focus: FocusFrame { border-radius: 8px; }
     touch := TouchArea {
         enabled: root.enabled;
         clicked => { root.clicked(); }
@@ -92,6 +111,19 @@ export component Link inherits Rectangle {
         height: 1px;
         background: Theme.main;
     }
+    // A WPF hyperlink follows Enter only.
+    focus := FocusScope {
+        x: 0;
+        width: 0;
+        key-pressed(event) => {
+            if (event.text == Key.Return) {
+                root.clicked();
+                return accept;
+            }
+            reject
+        }
+    }
+    if focus.has-focus: FocusFrame { }
     TouchArea {
         mouse-cursor: pointer;
         clicked => { root.clicked(); }
@@ -330,6 +362,8 @@ export component Dropdown inherits Rectangle {
         y: root.height;
         width: root.width;
         height: min(root.items.length * 22px + 2px, 330px);
+        // Stays open while the scroll bar is used.
+        close-policy: close-on-click-outside;
         Rectangle {
             background: white;
             border-width: 1px;
@@ -355,7 +389,10 @@ export component Dropdown inherits Rectangle {
                         }
                         choose := TouchArea {
                             enabled: !item.header;
-                            clicked => { root.chosen(index); }
+                            clicked => {
+                                root.chosen(index);
+                                popup.close();
+                            }
                         }
                     }
                 }
@@ -552,9 +589,10 @@ export component Group inherits Rectangle {
     }
 }
 
-export component TabHeader inherits Rectangle {
+component TabHeader inherits Rectangle {
     in property <string> text;
     in property <bool> selected;
+    in property <bool> focused;
     callback clicked;
 
     min-width: label.preferred-width + 20px;
@@ -575,7 +613,50 @@ export component TabHeader inherits Rectangle {
         horizontal-alignment: center;
         vertical-alignment: center;
     }
+    if root.focused: FocusFrame { }
     TouchArea {
         clicked => { root.clicked(); }
+    }
+}
+
+// The headers of a tab control: one stop for Tab, on the selected header, and
+// Left and Right choose the neighbouring one.
+export component TabStrip inherits HorizontalLayout {
+    in property <[string]> titles;
+    in property <int> current;
+    callback select(int);
+    // The left edge and width of the header chosen with the keyboard.
+    callback reveal(length, length);
+
+    alignment: start;
+
+    for title[index] in root.titles: TabHeader {
+        text: title;
+        selected: index == root.current;
+        focused: self.selected && focus.has-focus;
+        clicked => { root.select(index); }
+        changed selected => {
+            if (self.selected && focus.has-focus) {
+                root.reveal(self.x, self.width);
+            }
+        }
+    }
+    focus := FocusScope {
+        width: 0;
+        key-pressed(event) => {
+            if (event.text == Key.LeftArrow) {
+                if (root.current > 0) {
+                    root.select(root.current - 1);
+                }
+                return accept;
+            }
+            if (event.text == Key.RightArrow) {
+                if (root.current + 1 < root.titles.length) {
+                    root.select(root.current + 1);
+                }
+                return accept;
+            }
+            reject
+        }
     }
 }

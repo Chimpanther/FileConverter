@@ -2,6 +2,7 @@
 
 use std::rc::Rc;
 use std::sync::Arc;
+use std::sync::mpsc::{Receiver, channel};
 use std::thread::JoinHandle;
 use std::time::{Duration, Instant};
 
@@ -14,12 +15,18 @@ use raw_window_handle::{HasWindowHandle as _, RawWindowHandle};
 use slint::{CloseRequestResponse, ComponentHandle as _, Model as _, Timer, TimerMode, VecModel};
 
 use super::{App, post, ui, widgets, with_app};
-use crate::conversion::{Countdown, CountdownStep, Indicator, Row, taskbar};
+use crate::conversion::{Countdown, CountdownStep, Indicator, Row, drain, taskbar};
 use crate::navigation::Page;
 use crate::startup::chain;
 
 /// How often the rows look at their jobs.
 const REFRESH: Duration = Duration::from_millis(100);
+
+/// What the queue has to tell the user interface.
+enum Report {
+    Notice(JobNotice),
+    Finished(QueueOutcome),
+}
 
 #[derive(Default)]
 struct TaskbarView {
@@ -30,6 +37,9 @@ struct TaskbarView {
 pub struct Conversion {
     handles: Vec<JobHandle>,
     queue: Option<QueueHandle<JobHandle>>,
+    /// Kept here rather than in the posted work, which is dropped once the
+    /// event loop has ended.
+    reports: Receiver<Report>,
     seen: Vec<JobStatus>,
     rows: Rc<VecModel<ui::JobRow>>,
     refresh: Timer,
@@ -132,10 +142,17 @@ pub fn start(app: &Rc<App>, settings: &Settings, jobs: Vec<Job>) {
     let mut options = QueueOptions::from(settings);
     // Whether to copy is decided when the queue ends.
     options.copy_files_to_clipboard = true;
-    let queue = fc_queue::start(jobs, options, |event| match event {
-        QueueEvent::Notice(_, notice) => post(move |app| notify(app, &notice)),
-        QueueEvent::Finished(outcome) => post(move |app| finished(app, outcome)),
-        QueueEvent::Prepared | QueueEvent::Started(_) | QueueEvent::Changed(_) => {}
+    let (report, reports) = channel();
+    let queue = fc_queue::start(jobs, options, move |event| {
+        let message = match event {
+            QueueEvent::Notice(_, notice) => Report::Notice(notice),
+            QueueEvent::Finished(outcome) => Report::Finished(outcome),
+            QueueEvent::Prepared | QueueEvent::Started(_) | QueueEvent::Changed(_) => return,
+        };
+        // Fails only once the application has finished waiting for the queue.
+        if report.send(message).is_ok() {
+            post(deliver);
+        }
     });
     let queue = match queue {
         Ok(queue) => Some(queue),
@@ -152,6 +169,7 @@ pub fn start(app: &Rc<App>, settings: &Settings, jobs: Vec<Job>) {
     *app.conversion.borrow_mut() = Some(Conversion {
         handles,
         queue,
+        reports,
         seen,
         rows,
         refresh: refresh_timer,
@@ -209,6 +227,21 @@ fn refresh(app: &App) {
         // Cosmetic; a failure changes nothing else.
         let _ = list.set(hwnd, indicator, value);
         conversion.taskbar.shown = Some(state);
+    }
+}
+
+/// Handles the oldest report. Only one is taken, as a message box runs an event
+/// loop that delivers the next.
+fn deliver(app: &Rc<App>) {
+    let report = app
+        .conversion
+        .borrow()
+        .as_ref()
+        .and_then(|conversion| conversion.reports.try_recv().ok());
+    match report {
+        Some(Report::Notice(notice)) => notify(app, &notice),
+        Some(Report::Finished(outcome)) => finished(app, outcome),
+        None => {}
     }
 }
 
@@ -318,6 +351,17 @@ pub fn wait(app: &App) {
     conversion.refresh.stop();
     conversion.exit_timer.stop();
     if let Some(queue) = conversion.queue.take() {
+        // The window was closed with jobs still running: show their notices.
+        drain(
+            &conversion.reports,
+            || !queue.is_finished(),
+            |report| {
+                // The end of the queue is handled below.
+                if let Report::Notice(notice) = report {
+                    notify(app, &notice);
+                }
+            },
+        );
         let outcome = queue.wait();
         let copy = app
             .settings

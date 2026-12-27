@@ -309,18 +309,14 @@ impl App {
             |error| self.error(&error.message, error.code),
         );
 
-        // The backend must exist before other threads post work to it.
-        if let Err(error) = slint::BackendSelector::new()
-            .backend_name("winit".into())
-            .select()
-        {
-            self.error(&chain(&error), None);
-            self.ending.set(true);
-            return;
-        }
-
+        // Only the launches that open windows choose a graphics backend: the
+        // installer runs the others as SYSTEM, where that might not work.
         match launch {
-            Launch::Help => self.show(Page::Help),
+            Launch::Help => {
+                if self.select_backend() {
+                    self.show(Page::Help);
+                }
+            }
             Launch::PostInstallInit => {
                 self.post_install();
                 self.shutdown();
@@ -339,14 +335,20 @@ impl App {
             }
             Launch::Abort => self.shutdown(),
             Launch::UnknownOption { settings, verbose } => {
-                if settings {
-                    self.show(Page::Settings);
-                }
-                if verbose {
-                    self.show(Page::Diagnostics);
+                if (settings || verbose) && self.select_backend() {
+                    if settings {
+                        self.show(Page::Settings);
+                    }
+                    if verbose {
+                        self.show(Page::Diagnostics);
+                    }
                 }
             }
-            Launch::Run(request) => self.run_request(request),
+            Launch::Run(request) => {
+                if self.select_backend() {
+                    self.run_request(request);
+                }
+            }
         }
 
         // The original stayed resident without any window here; end once a
@@ -354,6 +356,24 @@ impl App {
         if !self.navigator.borrow().any_open() && !self.checking_upgrade.get() {
             self.shutdown();
         }
+    }
+
+    /// Sets up the user interface; it must exist before other threads post
+    /// work to it. A failure ends the application with a non-zero exit code.
+    fn select_backend(&self) -> bool {
+        let selected = slint::BackendSelector::new()
+            .backend_name("winit".into())
+            .select();
+        let Err(error) = selected else {
+            return true;
+        };
+        self.error(&chain(&error), None);
+        // Nothing was done, so this must not pass for success.
+        if self.first_error.get() == 0 {
+            self.first_error.set(1);
+        }
+        self.ending.set(true);
+        false
     }
 
     /// `RunConversions`, then the windows the request asks for.
@@ -454,7 +474,7 @@ impl App {
             RegistrationError::MissingExtension(_) => {
                 self.error(&english::extension_missing(path), None);
             }
-            RegistrationError::Registry(cause) => {
+            cause @ (RegistrationError::Registry(_) | RegistrationError::UnusablePath { .. }) => {
                 let message = if register {
                     english::extension_failed_to_register(path)
                 } else {

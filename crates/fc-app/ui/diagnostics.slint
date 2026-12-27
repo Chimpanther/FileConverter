@@ -1,6 +1,6 @@
 import { ScrollView, TextEdit } from "std-widgets.slint";
 import { Theme } from "theme.slint";
-import { TabHeader } from "widgets.slint";
+import { TabStrip } from "widgets.slint";
 
 export component DiagnosticsWindow inherits Window {
     in property <string> window-title;
@@ -38,14 +38,18 @@ export component DiagnosticsWindow inherits Window {
         VerticalLayout {
             padding: 5px;
             vertical-stretch: 1;
-            ScrollView {
+            tab-view := ScrollView {
                 height: 34px;
-                HorizontalLayout {
-                    alignment: start;
-                    for tab[index] in root.tabs: TabHeader {
-                        text: tab;
-                        selected: index == root.current;
-                        clicked => { root.select(index); }
+                TabStrip {
+                    titles: root.tabs;
+                    current: root.current;
+                    select(index) => { root.select(index); }
+                    reveal(left, width) => {
+                        if (left + tab-view.content-x < 0) {
+                            tab-view.content-x = -left;
+                        } else if (left + width + tab-view.content-x > tab-view.visible-width) {
+                            tab-view.content-x = tab-view.visible-width - left - width;
+                        }
                     }
                 }
             }

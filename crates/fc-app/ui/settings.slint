@@ -2,7 +2,7 @@ import { ScrollView, LineEdit } from "std-widgets.slint";
 import { Theme } from "theme.slint";
 import {
     PushButton, Link, Check, ValidatedEdit, DropItem, Dropdown, TickSlider,
-    MarkdownView, MarkdownBlock, Group, TabHeader
+    MarkdownView, MarkdownBlock, Group, TabStrip, ActivationScope, FocusFrame
 } from "widgets.slint";
 
 export struct SettingsText {
@@ -105,6 +105,7 @@ component ConditionalLabel inherits Text {
 
 component FieldRow inherits VerticalLayout {
     in property <FieldData> field;
+    in property <string> help-text;
     callback choose(int);
     callback slide(float);
     callback step(int);
@@ -243,7 +244,7 @@ component FieldRow inherits VerticalLayout {
             padding-left: 130px;
             alignment: start;
             Link {
-                text: root.field.codec;
+                text: root.help-text;
                 clicked => { root.help(); }
             }
         }
@@ -265,8 +266,11 @@ component PresetTree inherits Rectangle {
     callback dragged(length);
     callback released;
     callback double-pressed(length, length);
-    // 0 up, 1 down, 2 left, 3 right, 4 delete.
-    callback key(int);
+    // Where the context menu key opens the menu: under the selected row.
+    in property <length> selected-bottom;
+    // 0 up, 1 down, 2 left, 3 right, 4 delete, 5 home, 6 end, 7 page up,
+    // 8 page down; with the height of a page.
+    callback key(int, length);
     // 0 new folder, 1 new preset, 2 duplicate, 3 import, 4 export, 5 delete.
     callback menu(int);
 
@@ -285,15 +289,28 @@ component PresetTree inherits Rectangle {
     focus := FocusScope {
         key-pressed(event) => {
             if (event.text == Key.Delete) {
-                root.key(4);
+                root.key(4, view.visible-height);
             } else if (event.text == Key.UpArrow) {
-                root.key(0);
+                root.key(0, view.visible-height);
             } else if (event.text == Key.DownArrow) {
-                root.key(1);
+                root.key(1, view.visible-height);
             } else if (event.text == Key.LeftArrow) {
-                root.key(2);
+                root.key(2, view.visible-height);
             } else if (event.text == Key.RightArrow) {
-                root.key(3);
+                root.key(3, view.visible-height);
+            } else if (event.text == Key.Home) {
+                root.key(5, view.visible-height);
+            } else if (event.text == Key.End) {
+                root.key(6, view.visible-height);
+            } else if (event.text == Key.PageUp) {
+                root.key(7, view.visible-height);
+            } else if (event.text == Key.PageDown) {
+                root.key(8, view.visible-height);
+            } else if (event.text == Key.Menu || (event.modifiers.shift && event.text == Key.F10)) {
+                menu.show({
+                    x: 24px,
+                    y: clamp(root.selected-bottom + view.content-y, 0px, view.visible-height)
+                });
             } else {
                 return reject;
             }
@@ -470,7 +487,8 @@ export component SettingsWindow inherits Window {
     callback tree-dragged(length);
     callback tree-released;
     callback tree-double-pressed(length, length);
-    callback tree-key(int);
+    in property <length> selected-bottom;
+    callback tree-key(int, length);
     callback menu(int);
 
     in-out property <string> name;
@@ -572,24 +590,11 @@ export component SettingsWindow inherits Window {
                 vertical-alignment: center;
             }
         }
-        HorizontalLayout {
-            alignment: start;
+        TabStrip {
             spacing: 2px;
-            TabHeader {
-                text: root.text.tab-presets;
-                selected: root.tab == 0;
-                clicked => { root.tab = 0; }
-            }
-            TabHeader {
-                text: root.text.tab-application;
-                selected: root.tab == 1;
-                clicked => { root.tab = 1; }
-            }
-            TabHeader {
-                text: root.text.tab-about;
-                selected: root.tab == 2;
-                clicked => { root.tab = 2; }
-            }
+            titles: [root.text.tab-presets, root.text.tab-application, root.text.tab-about];
+            current: root.tab;
+            select(index) => { root.tab = index; }
         }
         Rectangle {
             vertical-stretch: 1;
@@ -622,7 +627,8 @@ export component SettingsWindow inherits Window {
                         dragged(y) => { root.tree-dragged(y); }
                         released => { root.tree-released(); }
                         double-pressed(x, y) => { root.tree-double-pressed(x, y); }
-                        key(key) => { root.tree-key(key); }
+                        selected-bottom: root.selected-bottom;
+                        key(key, page) => { root.tree-key(key, page); }
                         menu(entry) => { root.menu(entry); }
                     }
                     HorizontalLayout {
@@ -697,6 +703,7 @@ export component SettingsWindow inherits Window {
                                             }
                                             for field[index] in root.fields: FieldRow {
                                                 field: field;
+                                                help-text: root.text.help;
                                                 choose(option) => { root.field-choose(index, option); }
                                                 slide(fraction) => { root.field-slide(index, fraction); }
                                                 step(step) => { root.field-step(index, step); }
@@ -980,6 +987,10 @@ export component SettingsWindow inherits Window {
                                     vertical-alignment: center;
                                 }
                             }
+                            donate-focus := ActivationScope {
+                                activated => { root.open-page(4); }
+                            }
+                            if donate-focus.has-focus: FocusFrame { border-radius: 15px; }
                             donate := TouchArea {
                                 clicked => { root.open-page(4); }
                             }
@@ -1022,6 +1033,10 @@ export component SettingsWindow inherits Window {
                                 height: 41px;
                                 source: entry.image;
                             }
+                            focus := ActivationScope {
+                                activated => { root.open-page(5 + index); }
+                            }
+                            if focus.has-focus: FocusFrame { border-radius: 8px; }
                             touch := TouchArea {
                                 clicked => { root.open-page(5 + index); }
                             }
