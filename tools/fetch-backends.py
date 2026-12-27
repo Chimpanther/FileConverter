@@ -26,6 +26,18 @@ MIDDLEWARE = REPOSITORY_ROOT / "Middleware"
 LOCK = REPOSITORY_ROOT / "tools" / "imagemagick.lock.json"
 
 
+# Libraries whose own dependencies are not shipped (graphviz, libuhdr, Python),
+# so they cannot be loaded. None serves an input or output type of the product,
+# and nothing shipped imports them. The .la files announce the coder modules.
+UNLOADABLE = {
+    "dot.dll",
+    "dot.la",
+    "uhdr.dll",
+    "uhdr.la",
+    "libPyImath_Python3_14-3_2.dll",
+}
+
+
 def sha256(path):
     digest = hashlib.sha256()
     with open(path, "rb") as stream:
@@ -51,6 +63,8 @@ def fetch(repository, package, cache):
 def wanted(relative):
     """Runtime files only: no headers, import libraries, docs or tools."""
     parts = relative.parts
+    if relative.name in UNLOADABLE:
+        return False
     if parts[0] == "bin":
         return relative.suffix.lower() == ".dll" or relative.name == "magick.exe"
     if parts[0] == "lib" and len(parts) > 1 and parts[1].startswith(("ImageMagick", "libheif")):
@@ -61,7 +75,7 @@ def wanted(relative):
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
         raise SystemExit(__doc__)
     output = pathlib.Path(sys.argv[1]).resolve()
     output.mkdir(parents=True, exist_ok=True)
